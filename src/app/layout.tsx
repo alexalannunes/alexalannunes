@@ -10,6 +10,7 @@ const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://alexalannunes.com"),
   title: "Alex Alan Nunes",
   description: "Alex Alan Nunes' resume",
   alternates: {
@@ -24,6 +25,12 @@ export const metadata: Metadata = {
         url: banner.src,
         width: banner.width,
         height: banner.height,
+      },
+      {
+        url: "/alexalannunes.jpg",
+        width: 800,
+        height: 800,
+        alt: "Alex Alan Nunes",
       },
     ],
   },

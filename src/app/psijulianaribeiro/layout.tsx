@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import { Poppins } from "next/font/google";
 
 const poppins = Poppins({
@@ -110,8 +109,7 @@ export default function JulianaLayout({
 }) {
   return (
     <>
-      <Script
-        id="juliana-jsonld"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
