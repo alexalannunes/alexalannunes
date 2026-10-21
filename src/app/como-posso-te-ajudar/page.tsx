@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Como posso te ajudar | Alex Alan Nunes",
@@ -49,25 +48,6 @@ const BENEFITS = [
   },
 ] as const;
 
-const CASES = [
-  {
-    title: "Pra oficinas mecânicas",
-    description:
-      "Página com serviços, horário, localização e WhatsApp. Feita pra quem procura 'oficina perto de mim' no Google.",
-    href: "/oficinas",
-    img: "/oficina/hero.jpg",
-    gradient: "from-blue-500 to-indigo-600",
-  },
-  {
-    title: "Pra psicólogos(as)",
-    description:
-      "Página que transmite confiança, com especialidades e um caminho simples pra agendar a primeira consulta.",
-    href: "/psijulianaribeiro",
-    img: "/psicologa/hero.jpg",
-    gradient: "from-purple-500 to-pink-600",
-  },
-] as const;
-
 const STEPS = [
   {
     step: "1",
@@ -103,7 +83,7 @@ const FAQ = [
   },
   {
     q: "Atende oficinas mecânicas e psicólogos?",
-    a: "Sim. Esses são os dois nichos que mais trabalho. Já tenho exemplos de como a página fica pra cada um, pode dar uma olhada na seção acima.",
+    a: "Sim. Esses são os dois nichos que mais trabalho. O design e o texto saem sob medida pro seu negócio, com seu nome e suas fotos.",
   },
   {
     q: "Preciso ter domínio próprio?",
@@ -231,60 +211,6 @@ export default function ComoPossoTeAjudar() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* PÁGINAS CONCEITO */}
-      <section className="bg-white px-5 py-16 dark:bg-neutral-950 sm:px-6 sm:py-20">
-        <div className="mx-auto max-w-4xl">
-          <div className="mb-10 text-center sm:mb-12">
-            <span className="mb-4 inline-block rounded-full bg-indigo-100 px-4 py-1.5 text-xs font-semibold text-indigo-600 dark:bg-indigo-900/30 dark:text-indigo-400 sm:text-sm">
-              Veja exemplos reais
-            </span>
-            <h2 className="text-2xl font-extrabold sm:text-3xl lg:text-4xl">
-              Como fica a página do seu negócio
-            </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base text-gray-600 dark:text-gray-400 sm:text-lg">
-              Escolha seu nicho e veja como a página fica pronta:
-            </p>
-          </div>
-          <div className="grid gap-5 sm:grid-cols-2">
-            {CASES.map((c) => (
-              <div
-                key={c.title}
-                className="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition-shadow hover:shadow-lg dark:border-neutral-800 dark:bg-neutral-950"
-              >
-                <Link
-                  href={c.href}
-                  className="block"
-                >
-                  <div
-                    className={`flex h-44 items-center justify-center bg-cover bg-[position:center_30%] sm:h-48 bg-gradient-to-br ${c.gradient}`}
-                    style={(c.img as string) ? { backgroundImage: `url(${c.img})` } : undefined}
-                  >
-                    <span className="rounded-xl bg-white/90 px-5 py-2 text-lg font-bold text-gray-800">
-                      {c.title}
-                    </span>
-                  </div>
-                  <div className="p-5 sm:p-6">
-                    <h3 className="mb-2 text-lg font-bold sm:text-xl">
-                      {c.title}
-                    </h3>
-                    <p className="mb-4 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
-                      {c.description}
-                    </p>
-                    <span className="inline-block rounded-xl bg-gray-900 px-5 py-2.5 text-sm font-semibold text-white transition-all hover:scale-105 hover:bg-gray-800 dark:bg-white dark:text-gray-900 dark:hover:bg-gray-100">
-                      Quero uma página assim →
-                    </span>
-                  </div>
-                </Link>
-              </div>
-            ))}
-          </div>
-          <p className="mt-6 text-center text-sm text-gray-500 dark:text-gray-400">
-            O design e o texto final saem sob medida pro seu negócio, com seu
-            nome, suas fotos e o que faz sentido pra seus clientes.
-          </p>
         </div>
       </section>
 
