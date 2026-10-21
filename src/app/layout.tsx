@@ -4,22 +4,23 @@ import banner from "../../public/banner.png";
 import "./globals.css";
 import Script from "next/script";
 import { cn } from "@/lib/utils";
+import { SITE_DESCRIPTION, SITE_URL } from "@/lib/site";
 
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://alexalannunes.com"),
-  title: "Alex Alan Nunes",
-  description: "Alex Alan Nunes' resume",
-  alternates: {
-    canonical: "https://alexalannunes.com",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Alex Alan Nunes | Desenvolvedor Web",
+    template: "%s | Alex Alan Nunes",
   },
+  description: SITE_DESCRIPTION,
   openGraph: {
     type: "profile",
-    title: "Alex Alan Nunes",
-    description: "Alex Alan Nunes' resume",
+    title: "Alex Alan Nunes | Desenvolvedor Web",
+    description: SITE_DESCRIPTION,
     images: [
       {
         url: banner.src,
@@ -33,6 +34,11 @@ export const metadata: Metadata = {
         alt: "Alex Alan Nunes",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Alex Alan Nunes | Desenvolvedor Web",
+    description: SITE_DESCRIPTION,
   },
   robots: {
     index: true,
@@ -53,8 +59,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={cn("font-sans", geist.variable)}>
+    <html
+      lang="pt-BR"
+      className={cn("font-sans", geist.variable)}
+      suppressHydrationWarning
+    >
       <body className={inter.className}>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.classList.add('js')",
+          }}
+        />
         <Script
           id="gtag_src"
           strategy="beforeInteractive"

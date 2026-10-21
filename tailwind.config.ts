@@ -33,6 +33,24 @@ const config: Config = {
         },
         border: "var(--border)",
         ring: "var(--ring)",
+        pf: {
+          bg: "rgb(var(--pf-bg) / <alpha-value>)",
+          surface: {
+            DEFAULT: "rgb(var(--pf-surface) / <alpha-value>)",
+            2: "rgb(var(--pf-surface-2) / <alpha-value>)",
+          },
+          line: "rgb(var(--pf-border) / <alpha-value>)",
+          content: "rgb(var(--pf-text) / <alpha-value>)",
+          muted: "rgb(var(--pf-muted) / <alpha-value>)",
+          accent: {
+            DEFAULT: "rgb(var(--pf-accent) / <alpha-value>)",
+            strong: "rgb(var(--pf-accent-strong) / <alpha-value>)",
+            deep: "rgb(var(--pf-accent-deep) / <alpha-value>)",
+          },
+        },
+      },
+      fontFamily: {
+        display: ["var(--font-display)", "ui-sans-serif", "system-ui", "sans-serif"],
       },
     },
   },

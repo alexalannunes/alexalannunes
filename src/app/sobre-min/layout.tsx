@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import banner from "../../../public/banner.png";
+import { SOCIAL_LINKS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Sobre mim | Alex Alan Nunes",
   description:
     "Desenvolvedor Front-end especializado em React, performance e escalabilidade.",
   alternates: {
-    canonical: "https://alexalannunes.com/sobre-min",
+    canonical: "/sobre-min",
   },
   openGraph: {
     type: "profile",
@@ -14,6 +16,20 @@ export const metadata: Metadata = {
     description:
       "Desenvolvedor Front-end especializado em React, performance e escalabilidade.",
     url: "https://alexalannunes.com/sobre-min",
+    images: [
+      {
+        url: banner.src,
+        width: banner.width,
+        height: banner.height,
+        alt: "Alex Alan Nunes",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Alex Alan Nunes",
+    description:
+      "Desenvolvedor Front-end especializado em React, performance e escalabilidade.",
   },
 };
 
@@ -22,7 +38,7 @@ const person = {
   "@id": "https://alexalannunes.com/sobre-min#person",
   name: "Alex Alan Nunes de Lima",
   alternateName: "Alex Alan Nunes",
-  url: "https://alexalannunes.com/sobre-min",
+  url: "https://alexalannunes.com",
   jobTitle: "Desenvolvedor Front-end",
   description:
     "Software Engineer especializado em desenvolvimento Frontend, com mais de 9 anos de experiência construindo aplicações web escaláveis e de alta performance utilizando React, Next.js e TypeScript. Foco em interfaces orientadas a dados, dashboards interativos, performance, escalabilidade e experiência do usuário.",
@@ -35,10 +51,7 @@ const person = {
     addressRegion: "CE",
     addressCountry: "BR",
   },
-  sameAs: [
-    "https://github.com/alexalannunes",
-    "https://linkedin.com/in/alexalannunes",
-  ],
+  sameAs: SOCIAL_LINKS.map((social) => social.href),
   knowsAbout: [
     "React",
     "Next.js",
