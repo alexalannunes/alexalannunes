@@ -86,7 +86,16 @@ export function Hero() {
             priority
             sizes="(max-width: 640px) 320px, (max-width: 1024px) 384px, 420px"
             className="h-auto w-full select-none drop-shadow-[0_30px_60px_rgba(0,0,0,0.55)]"
+            style={{
+              WebkitMaskImage:
+                "linear-gradient(to right, transparent, black 12%, black 88%, transparent), linear-gradient(to bottom, transparent, black 12%, black 88%, transparent)",
+              WebkitMaskComposite: "source-in",
+              maskImage:
+                "linear-gradient(to right, transparent, black 12%, black 88%, transparent), linear-gradient(to bottom, transparent, black 12%, black 88%, transparent)",
+              maskComposite: "intersect",
+            }}
           />
+          <div className="absolute w-full h-full top-0"></div>
         </div>
       </div>
     </section>
