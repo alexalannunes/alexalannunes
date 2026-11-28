@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import type { ReactNode } from "react";
-import banner from "../../../../public/banner.png";
 import { cn } from "@/lib/utils";
 import { SITE_URL } from "@/lib/site";
 
@@ -28,24 +27,25 @@ export const metadata: Metadata = {
     canonical: "/portfolio/gestor-de-trafego",
   },
   openGraph: {
-    type: "profile",
+    type: "website",
+    siteName: "Alex Alan Nunes",
     locale: "pt_BR",
     url: `${SITE_URL}/portfolio/gestor-de-trafego`,
-    title: "Alex Alan Nunes | Gestor de Tráfego Pago",
+    title: "Gestor de Tráfego Pago | Alex Alan Nunes",
     description,
-    images: [
-      {
-        url: banner.src,
-        width: banner.width,
-        height: banner.height,
-        alt: "Alex Alan Nunes",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alex Alan Nunes | Gestor de Tráfego Pago",
+    title: "Gestor de Tráfego Pago | Alex Alan Nunes",
     description,
+    images: [
+      {
+        url: `${SITE_URL}/portfolio/gestor-de-trafego/opengraph-image`,
+        width: 1200,
+        height: 630,
+        alt: "Alex Alan Nunes — Gestor de Tráfego Pago",
+      },
+    ],
   },
 };
 
