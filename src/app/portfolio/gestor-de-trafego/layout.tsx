@@ -20,7 +20,9 @@ const description =
   "Portfólio profissional de Alex Alan Nunes em performance marketing: campanhas de Meta Ads, mensuração, automação de vendas e resultados.";
 
 export const metadata: Metadata = {
-  title: "Gestor de Tráfego Pago | Alex Alan Nunes",
+  title: {
+    absolute: "Gestor de Tráfego Pago | Alex Alan Nunes",
+  },
   description,
   alternates: {
     canonical: "/portfolio/gestor-de-trafego",

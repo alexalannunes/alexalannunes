@@ -64,7 +64,7 @@ export function SiteNav() {
           onClick={() => setOpen(false)}
           className="font-display text-[15px] font-semibold text-[#1d1d1f]"
         >
-          A<span className="text-[#0066cc]">.</span> Alex Alan Nunes
+          Alex Alan Nunes
         </SmoothLink>
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Seções da página">
