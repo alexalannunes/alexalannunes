@@ -66,15 +66,6 @@ export const WHATSAPP_CAMPAIGNS = [
   },
 ] as const;
 
-export const VIDEO_METRICS = [
-  { label: "Conversas iniciadas", value: "46" },
-  { label: "Custo por conversa", value: "R$ 3,03" },
-  {
-    label: "Reproduções de vídeo de 3 segundos por impressão",
-    value: "35,81%",
-  },
-] as const;
-
 export const X1_RESULTS = [
   { value: "3.000+", label: "Leads iniciados no WhatsApp" },
   { value: "536", label: "Vendas registradas como pagas" },

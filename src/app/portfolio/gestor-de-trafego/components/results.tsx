@@ -3,7 +3,6 @@ import { FadeUp, Stagger, StaggerItem } from "@/components/animations";
 import {
   META_TOTALS,
   SITE_CAMPAIGNS,
-  VIDEO_METRICS,
   WHATSAPP_CAMPAIGNS,
   X1_OPERATION_STEPS,
   X1_RESULTS,
@@ -156,38 +155,16 @@ function MetaAdsGroup() {
           />
 
           <FadeUp className="mt-6">
-            <div className="rounded-2xl border border-[#e5e5e7] bg-[#fbfbfc] p-6 sm:p-8">
-              <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <h6 className="font-display text-lg font-semibold text-[#1d1d1f]">
-                  COZINHA SAUDÁVEL VIDEO 9
-                </h6>
-                <p className="text-xs uppercase text-[#6e6e73]">
-                  Métricas adicionais de conversa e vídeo
-                </p>
-              </div>
-              <dl className="mt-7 grid gap-6 sm:grid-cols-3">
-                {VIDEO_METRICS.map((metric) => (
-                  <div key={metric.label}>
-                    <dt className="text-xs leading-snug text-[#6e6e73]">
-                      {metric.label}
-                    </dt>
-                    <dd className="mt-2 font-display text-2xl font-semibold text-[#1d1d1f]">
-                      {metric.value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-              <Notice
-                variant="info"
-                size="compact"
-                icon="message"
-                title="Importante sobre as conversões"
-                className="mt-6 max-w-2xl"
-              >
-                Conversas iniciadas são eventos de conversa, não compras ou
-                vendas confirmadas.
-              </Notice>
-            </div>
+            <Notice
+              variant="info"
+              size="compact"
+              icon="message"
+              title="Importante sobre as conversões"
+              className="max-w-2xl"
+            >
+              Conversas iniciadas são eventos de conversa, não compras ou
+              vendas confirmadas.
+            </Notice>
           </FadeUp>
         </div>
       </div>
@@ -207,18 +184,6 @@ function MetaAdsGroup() {
         </div>
       </FadeUp>
 
-      <FadeUp className="mt-10">
-        <Notice
-          variant="info"
-          icon="info"
-          title="Sobre a mensuração das compras"
-          className="max-w-4xl"
-        >
-          Os números de compras representam eventos reportados pelo Meta conforme
-          sua atribuição e configuração de mensuração. Não representam
-          necessariamente vendas individualmente confirmadas no caixa.
-        </Notice>
-      </FadeUp>
     </div>
   );
 }
