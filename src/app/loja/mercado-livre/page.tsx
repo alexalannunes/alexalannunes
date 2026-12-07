@@ -7,7 +7,7 @@ import LojaReviews from "@/components/reviews/loja-reviews";
 export const metadata: Metadata = {
   title: "Reviews de produtos: os mais vendidos do Mercado Livre",
   description:
-    "Reviews em português dos produtos tech mais vendidos do Mercado Livre — fones, mouse, monitores e notebooks. Preço verificado, prós e contras, comparativo e veredito direto, sem enrolação.",
+    "Reviews em português dos produtos tech mais vendidos do Mercado Livre, como fones, mouse, monitores e notebooks. Preço verificado, prós e contras, comparativo e veredito direto, sem enrolação.",
   alternates: {
     canonical: "/loja/mercado-livre",
   },
@@ -62,13 +62,12 @@ export default function ReviewsPage() {
             Reviews: o que vale comprar no Mercado Livre
           </h1>
           <p className="mt-3 text-base leading-relaxed text-[#44474e]">
-            Só produto tech que vende de verdade — e que eu compraria ou indicaria para
+            Só produto tech que vende de verdade e que eu compraria ou indicaria para
             alguém montar o setup de trabalho. Cada review tem preço verificado no
             Mercado Livre, prós e contras de verdade, comparativo e um veredito curto.
-            Nada de teste inventado: quando não testei o produto, está escrito.
           </p>
           <p className="mt-3 text-sm text-[#44474e]">
-            Os preços mudam todo dia. A data da verificação está em cada produto — confira
+            Os preços mudam todo dia. A data da verificação está em cada produto, então confira
             no anúncio antes de fechar a compra.
           </p>
         </header>
@@ -81,23 +80,9 @@ export default function ReviewsPage() {
           <h2 className="text-base font-medium text-[#1b1b1f]">Como funciona esta página</h2>
           <p className="mt-2">
             Os reviews são baseados em especificações do fabricante e em avaliações de
-            quem comprou no Mercado Livre — não em teste prático deste site. A nota de
-            0 a 10 é editorial, minha. A avaliação com estrelas é a média do Mercado
-            Livre, quando o anúncio informa.
-          </p>
-          <p className="mt-2">
-            Ao comprar pelo botão “Ver no Mercado Livre”, o site pode receber uma
-            comissão, sem custo extra para você. Isso não muda a nota nem o veredito.
-          </p>
-          <p className="mt-2">
-            Quer a lista para usar em outro lugar?{" "}
-            <a href="/produtos.json" className="font-medium text-[#0b57d0] hover:underline">
-              Baixar em JSON
-            </a>{" "}
-            ·{" "}
-            <a href="/produtos.csv" className="font-medium text-[#0b57d0] hover:underline">
-              Baixar em CSV
-            </a>
+            quem comprou no Mercado Livre. A nota de 0 a 10 é editorial, minha. A
+            avaliação com estrelas é a média do Mercado Livre, quando o anúncio
+            informa.
           </p>
         </footer>
       </div>

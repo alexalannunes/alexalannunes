@@ -162,13 +162,12 @@ export default async function ReviewProdutoPage({
         </div>
 
         <p className="mt-6 text-sm leading-relaxed text-[#44474e]">
-          Este review é baseado em especificações e reviews publicados, não em teste
-          prático. Preços verificados em {formatDataBR(p.precoVerificadoEm)} e podem
-          mudar. Ao comprar pelo link, o site pode receber comissão, sem custo extra
-          para você.
+          Este review é baseado em especificações do fabricante e em avaliações de
+          quem comprou no Mercado Livre. Preços verificados em
+          {formatDataBR(p.precoVerificadoEm)} e podem mudar.
         </p>
 
-        <h2 className="mt-10 text-2xl font-medium">Para quem é — e para quem não é</h2>
+        <h2 className="mt-10 text-2xl font-medium">Para quem é e para quem não é</h2>
         <p className="mt-3 leading-relaxed">
           <strong>Vale a pena se:</strong> {p.paraQuem}
         </p>
