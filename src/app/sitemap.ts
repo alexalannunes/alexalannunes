@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
+import { products } from "@/lib/products";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
@@ -17,5 +18,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: `${SITE_URL}/reviews`,
+      lastModified: new Date("2026-12-07"),
+      changeFrequency: "daily",
+      priority: 0.9,
+    },
+    ...products.map((p) => ({
+      url: `${SITE_URL}/reviews/${p.slug}`,
+      lastModified: new Date(p.atualizadoEm),
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+    })),
   ];
 }

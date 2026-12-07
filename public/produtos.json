@@ -1,0 +1,544 @@
+[
+  {
+    "atualizadoEm": "2026-12-07",
+    "avaliacaoML": 4.9,
+    "categoria": "Notebooks",
+    "comparativo": {
+      "colunas": [
+        "MacBook Air M4 (2025)",
+        "MacBook Air M5 (2026)"
+      ],
+      "linhas": [
+        {
+          "a": "M4, CPU de 10 núcleos",
+          "b": "M5, CPU de 10 núcleos, acelerador de IA em cada núcleo de GPU",
+          "rotulo": "Chip"
+        },
+        {
+          "a": "256 GB",
+          "b": "512 GB, SSD cerca de 2x mais rápido",
+          "rotulo": "Armazenamento base"
+        },
+        {
+          "a": "120 GB/s",
+          "b": "153 GB/s",
+          "rotulo": "Memória"
+        },
+        {
+          "a": "Wi-Fi 6E, Bluetooth 5.3",
+          "b": "Wi-Fi 7, Bluetooth 6",
+          "rotulo": "Conexão sem fio"
+        },
+        {
+          "a": "Até 18 h de vídeo",
+          "b": "Até 18 h de vídeo",
+          "rotulo": "Bateria"
+        },
+        {
+          "a": "US$ 999 no lançamento",
+          "b": "US$ 1.299",
+          "rotulo": "Preço de lista (13\", EUA)"
+        }
+      ],
+      "resumo": "Comprando novo, vá de M5. Se já tem o M4, fique com ele — o upgrade é modesto para o uso do dia a dia.",
+      "titulo": "MacBook Air M5 vs MacBook Air M4"
+    },
+    "contras": [
+      "Tela continua 60 Hz, não 120 Hz",
+      "Sem ventoinha: perde desempenho em cargas pesadas e contínuas",
+      "O modelo base de 13\" tem GPU de 8 núcleos, não a de 10",
+      "RAM e armazenamento não podem ser ampliados depois da compra",
+      "Só US$ 100 mais caro que o M4 no lançamento, mas o M4 está mais barato em promoção"
+    ],
+    "dataPublicacao": "2026-12-05",
+    "descricaoCurta": "O notebook mais seguro para comprar em 2026 para a maioria das pessoas: silencioso, leve, com bateria para o dia todo e 512 GB já no modelo base.",
+    "faq": [
+      {
+        "pergunta": "O MacBook Air M5 é bom para programar?",
+        "resposta": "Sim. CPU de 10 núcleos, 16 GB, SSD rápido e silêncio total servem para código, servidores locais, Docker e vários monitores. Para builds muito longos ou VMs pesadas, considere 24 GB ou um MacBook Pro."
+      },
+      {
+        "pergunta": "Quanto dura a bateria do MacBook Air M5?",
+        "resposta": "A Apple promete até 18 h de vídeo e 15 h de navegação. Testes independentes mediram cerca de 15,5 h navegando."
+      },
+      {
+        "pergunta": "O MacBook Air M5 é melhor que o M4?",
+        "resposta": "Sim, mas com moderação: mais rápido, o dobro de armazenamento, SSD mais veloz, Wi-Fi 7. O resto é praticamente igual."
+      },
+      {
+        "pergunta": "O MacBook Air M5 tem ventoinha?",
+        "resposta": "Não. É silencioso, mas pode reduzir o ritmo em trabalho pesado e contínuo — diferente do MacBook Pro, que tem ventoinha."
+      }
+    ],
+    "imagem": "https://stok.io/media/7668ea8a1c1089b94cc0264480fa3824f91fe643642c8e53fde126fd45442661.jpg",
+    "imagemAlt": "MacBook Air 13 polegadas com chip M5 na cor Meia-noite, aberto sobre fundo branco",
+    "linkAfiliado": "https://meli.la/2ckCDW8",
+    "marca": "Apple",
+    "nome": "MacBook Air M5 13\" (16 GB, 512 GB, Meia-noite)",
+    "nota": 9.0,
+    "palavrasChave": [
+      "macbook air m5",
+      "macbook air m5 preço",
+      "macbook air m5 mercado livre",
+      "notebook para programar",
+      "macbook air 2026"
+    ],
+    "paraQuem": "Para quem quer um notebook leve para trabalho, estudo, programação e viagem; usa Mac todo dia e quer bateria o dia inteiro sem ventoinha; edita fotos, escreve, abre muitas abas ou faz edição leve de vídeo 4K.",
+    "paraQuemNao": "Para quem já tem um Air M4 e não precisa do upgrade de armazenamento e IA; faz renderização 3D, exportações longas de vídeo ou jogos competitivos; quer tela de 120 Hz ou mais portas.",
+    "precoAntigoBRL": null,
+    "precoBRL": 9199,
+    "precoVerificadoEm": "2026-12-04",
+    "pros": [
+      "Chip M5 rápido, com acelerador de IA em cada núcleo de GPU",
+      "512 GB de base — o dobro do M4 — com SSD cerca de 2x mais rápido",
+      "Bateria para o dia todo; silencioso, sem ventoinha, 1,24 kg",
+      "Wi-Fi 7 e Bluetooth 6, duas Thunderbolt 4 e suporte a dois monitores externos",
+      "Câmera 12 MP boa para chamadas do dia a dia"
+    ],
+    "slug": "macbook-air-m5",
+    "specs": [
+      {
+        "rotulo": "Chip",
+        "valor": "Apple M5, CPU de 10 núcleos; GPU de 8 núcleos no base / 10 núcleos opcional"
+      },
+      {
+        "rotulo": "Memória",
+        "valor": "16 GB base (24 GB ou 32 GB opcionais); 153 GB/s"
+      },
+      {
+        "rotulo": "Armazenamento",
+        "valor": "SSD de 512 GB base (até 4 TB), cerca de 2x mais rápido que o do M4"
+      },
+      {
+        "rotulo": "Tela",
+        "valor": "13,6\" Liquid Retina, 2560 x 1664, 500 nits, 60 Hz"
+      },
+      {
+        "rotulo": "Bateria",
+        "valor": "Até 18 h de vídeo (Apple); cerca de 15,5 h de navegação em teste independente"
+      },
+      {
+        "rotulo": "Conexões",
+        "valor": "Wi-Fi 7, Bluetooth 6, 2x Thunderbolt 4, MagSafe 3, fone 3,5 mm"
+      },
+      {
+        "rotulo": "Câmera",
+        "valor": "12 MP Center Stage"
+      },
+      {
+        "rotulo": "Peso",
+        "valor": "1,24 kg"
+      },
+      {
+        "rotulo": "Sistema",
+        "valor": "macOS Tahoe"
+      },
+      {
+        "rotulo": "Preço de lista (EUA)",
+        "valor": "US$ 1.299"
+      }
+    ],
+    "totalAvaliacoesML": 984,
+    "urlMercadoLivre": null,
+    "vendidos": "+1.000 vendidos",
+    "veredito": "O Air M5 não reinventa o Air. Ele corrige a maior fraqueza do modelo anterior — o armazenamento base — e soma velocidade, IA e conectividade para seguir sendo o notebook padrão para a maioria em 2026."
+  },
+  {
+    "atualizadoEm": "2026-12-07",
+    "avaliacaoML": 4.9,
+    "categoria": "Fones de ouvido",
+    "comparativo": {
+      "colunas": [
+        "Soundcore P20i",
+        "Redmi Buds 6 Play"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 120,00 (02/12/2026)",
+          "b": "R$ 78,99 (23/11/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "4,8",
+          "b": "4,8",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "+50 mil",
+          "b": "+100 mil",
+          "rotulo": "Vendidos"
+        },
+        {
+          "a": "Até 30 h com o estojo",
+          "b": "Consulte o anúncio",
+          "rotulo": "Bateria total"
+        },
+        {
+          "a": "Sim, 22 EQs",
+          "b": "Não",
+          "rotulo": "App com equalizador"
+        }
+      ],
+      "resumo": "O Redmi Buds 6 Play é mais barato e vende mais. O P20i custa um pouco mais e devolve em app com equalizador, estojo com cordão e 30 h de bateria total.",
+      "titulo": "Soundcore P20i vs Redmi Buds 6 Play"
+    },
+    "contras": [
+      "Sem cancelamento ativo de ruído (ANC)",
+      "Som puxado para o grave — quem prefere som neutro vai precisar ajustar o EQ",
+      "Microfone bom para chamadas, mas não é o forte do fone em lugar barulhento",
+      "Sem carregamento sem fio no estojo"
+    ],
+    "dataPublicacao": "2026-12-07",
+    "descricaoCurta": "O fone sem fio mais vendido do Mercado Livre: grave forte, 30 horas de bateria com o estojo e app com equalizador, por pouco mais de R$ 100.",
+    "faq": [
+      {
+        "pergunta": "O Soundcore P20i tem cancelamento de ruído?",
+        "resposta": "Não. Ele não tem ANC — só isola pelo encaixe das borrachinhas. Os dois microfones com IA melhoram a sua voz nas chamadas, não o ruído que você ouve."
+      },
+      {
+        "pergunta": "Quanto dura a bateria do Soundcore P20i?",
+        "resposta": "Até 10 horas nos fones e até 30 horas somando as cargas do estojo, segundo a Soundcore. Com 10 minutos na tomada, dá para ouvir cerca de 2 horas."
+      },
+      {
+        "pergunta": "O Soundcore P20i é bom para academia?",
+        "resposta": "Sim, para treino leve: tem IPX5 contra suor e chuva, pesa 3,7 g por fone e o estojo tem cordão. Só não é feito para mergulhar."
+      },
+      {
+        "pergunta": "Qual é um bom preço para o Soundcore P20i?",
+        "resposta": "Nos últimos 30 dias até 02/12/2026, a média no Mercado Livre foi R$ 122,53 e o menor preço registrado foi R$ 80,00. Perto de R$ 80 é um ótimo preço; acima da média, vale esperar."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_998902-MLB95299252364_102025-R-fone-ouvido-sem-fio-soundcore-p20i-bluetooth-53-bateria-30h.webp",
+    "imagemAlt": "Fone de ouvido sem fio Soundcore P20i preto com estojo de carregamento",
+    "linkAfiliado": "https://meli.la/12j9oVe",
+    "marca": "soundcore by Anker",
+    "nome": "Fone de Ouvido Soundcore by Anker P20i Bluetooth 5.3",
+    "nota": 8.5,
+    "palavrasChave": [
+      "soundcore p20i",
+      "fone soundcore p20i preço",
+      "fone bluetooth mais vendido mercado livre",
+      "fone barato bom",
+      "anker p20i"
+    ],
+    "paraQuem": "Para quem quer um fone sem fio barato para música, ônibus, treino leve e chamadas; gosta de grave reforçado; quer bateria longa sem ficar carregando o estojo toda hora.",
+    "paraQuemNao": "Para quem precisa isolar o barulho do ambiente — ele não tem cancelamento ativo de ruído; para quem quer codecs avançados ou microfone de nível profissional.",
+    "precoAntigoBRL": 299,
+    "precoBRL": 120,
+    "precoVerificadoEm": "2026-12-07",
+    "pros": [
+      "Grave forte com drivers de 10 mm e BassUp",
+      "Até 10 h no fone e 30 h com o estojo; 10 min de carga dão 2 h de uso",
+      "App Soundcore com 22 equalizações prontas e função de localizar os fones",
+      "Bluetooth 5.3 estável e 2 microfones com IA para chamadas",
+      "IPX5: aguenta suor e chuva; estojo compacto com cordão"
+    ],
+    "slug": "soundcore-p20i",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "Soundcore P20i (A3949)"
+      },
+      {
+        "rotulo": "Bluetooth",
+        "valor": "5.3, alcance de até 10 m"
+      },
+      {
+        "rotulo": "Drivers",
+        "valor": "Dinâmicos de 10 mm com BassUp"
+      },
+      {
+        "rotulo": "Bateria",
+        "valor": "Até 10 h nos fones, até 30 h com o estojo"
+      },
+      {
+        "rotulo": "Carga rápida",
+        "valor": "10 min de carga = cerca de 2 h de uso"
+      },
+      {
+        "rotulo": "Resistência",
+        "valor": "IPX5 (resistente a suor e chuva)"
+      },
+      {
+        "rotulo": "Microfones",
+        "valor": "2, com IA para chamadas"
+      },
+      {
+        "rotulo": "Codecs",
+        "valor": "AAC / SBC"
+      },
+      {
+        "rotulo": "App",
+        "valor": "Soundcore, com 22 equalizações e Find My Earbuds"
+      },
+      {
+        "rotulo": "Peso",
+        "valor": "3,7 g cada fone; cabo USB-C incluso"
+      }
+    ],
+    "totalAvaliacoesML": 272,
+    "urlMercadoLivre": "https://produto.mercadolivre.com.br/MLB-4076555527-fone-ouvido-sem-fio-soundcore-p20i-bluetooth-53-bateria-30h-_JM",
+    "vendidos": "+1.000 vendidos",
+    "veredito": "Pelo que custa, o P20i acerta no básico que importa: som com grave marcado, bateria que dura o dia e um app que deixa ajustar o som do seu jeito. Não tem cancelamento ativo de ruído — e é bom saber disso antes de comprar."
+  },
+  {
+    "atualizadoEm": "2026-12-07",
+    "avaliacaoML": 4.9,
+    "categoria": "Mouse",
+    "comparativo": {
+      "colunas": [
+        "MX Master 3S",
+        "MX Master 4"
+      ],
+      "linhas": [
+        {
+          "a": "Maio de 2022",
+          "b": "Setembro de 2025",
+          "rotulo": "Lançamento"
+        },
+        {
+          "a": "US$ 99,99",
+          "b": "US$ 119,99",
+          "rotulo": "Preço de lista (EUA)"
+        },
+        {
+          "a": "8.000 DPI Darkfield",
+          "b": "8.000 DPI Darkfield",
+          "rotulo": "Sensor"
+        },
+        {
+          "a": "500 mAh, 70 dias",
+          "b": "650 mAh, 70 dias",
+          "rotulo": "Bateria"
+        },
+        {
+          "a": "Quiet Clicks, MagSpeed",
+          "b": "Háptica, Actions Ring, menos borracha",
+          "rotulo": "Extras"
+        }
+      ],
+      "resumo": "O 3S é o caminho mais barato para o mesmo sensor, a mesma roda e a mesma bateria. Pague a diferença pelo 4 só se háptica e o Actions Ring pesarem para você.",
+      "titulo": "MX Master 3S vs MX Master 4"
+    },
+    "contras": [
+      "Pesado, 141 g — não é mouse de viagem nem de jogo",
+      "Taxa de 125 Hz: fora de cogitação para jogo competitivo",
+      "O revestimento emborrachado tem histórico de desgaste com o tempo",
+      "O MX Master 4 já existe, com háptica e bateria maior"
+    ],
+    "dataPublicacao": "2026-12-07",
+    "descricaoCurta": "O mouse de produtividade que devs e quem vive no computador mais recomendam: ergonomia para o dia inteiro, roda MagSpeed e sensor que funciona até no vidro.",
+    "faq": [
+      {
+        "pergunta": "O Logitech MX Master 3S é bom para programar?",
+        "resposta": "Sim. Formato ergonômico, cliques silenciosos, rolagem precisa e o Flow entre vários monitores e computadores combinam com sessões longas de código. Não foi feito para jogos."
+      },
+      {
+        "pergunta": "O MX Master 3S funciona no vidro?",
+        "resposta": "Sim. O sensor Darkfield funciona em vidro com pelo menos 4 mm de espessura e em praticamente qualquer outra superfície."
+      },
+      {
+        "pergunta": "Quanto dura a bateria do MX Master 3S?",
+        "resposta": "A Logitech fala em até 70 dias por carga. Um minuto no USB-C dá cerca de 3 horas de uso."
+      },
+      {
+        "pergunta": "Vale mais o MX Master 3S ou o MX Master 4?",
+        "resposta": "O 4 não é melhor — é mais novo. Mantém o mesmo sensor e soma háptica, bateria maior e o Actions Ring. O 3S vence no preço, principalmente em promoção."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_662169-MLA117742964682_102026-O.webp",
+    "imagemAlt": "Mouse sem fio Logitech MX Master 3S grafite em fundo branco",
+    "linkAfiliado": "https://meli.la/25EU5Dm",
+    "marca": "Logitech",
+    "nome": "Mouse Sem Fio Logitech MX Master 3S Bluetooth Grafite",
+    "nota": 8.8,
+    "palavrasChave": [
+      "logitech mx master 3s",
+      "mx master 3s preço",
+      "mouse para programar",
+      "mouse ergonômico home office",
+      "mx master 3s mercado livre"
+    ],
+    "paraQuem": "Para quem programa, escreve ou trabalha em planilhas o dia todo; usa dois ou três monitores; divide o escritório e quer cliques silenciosos; quer um mouse só para até três computadores.",
+    "paraQuemNao": "Para quem joga competitivamente — a taxa de 125 Hz é baixa demais; para quem viaja leve — 141 g pesam na mochila; para quem quer vibração háptica — isso é território do MX Master 4.",
+    "precoAntigoBRL": 599.9,
+    "precoBRL": 485.4,
+    "precoVerificadoEm": "2026-12-07",
+    "pros": [
+      "Sensor Darkfield de 8.000 DPI que funciona até no vidro",
+      "Cliques silenciosos, cerca de 90% mais quietos que o MX Master 3",
+      "Roda MagSpeed: até 1.000 linhas por segundo",
+      "Até 70 dias de bateria; 1 min de carga dá cerca de 3 h de uso",
+      "Conecta em até 3 dispositivos, com Logitech Flow entre computadores"
+    ],
+    "slug": "logitech-mx-master-3s",
+    "specs": [
+      {
+        "rotulo": "Preço no Pix",
+        "valor": "R$ 436,86 (verificado em 07/12/2026)"
+      },
+      {
+        "rotulo": "Sensor",
+        "valor": "Darkfield óptico, 200–8.000 DPI; funciona no vidro (mín. 4 mm)"
+      },
+      {
+        "rotulo": "Dimensões / peso",
+        "valor": "124,9 × 84,3 × 51 mm; 141 g"
+      },
+      {
+        "rotulo": "Botões",
+        "valor": "7, personalizáveis no Logi Options+"
+      },
+      {
+        "rotulo": "Rolagem",
+        "valor": "Roda eletromagnética MagSpeed (até 1.000 linhas/s) + roda lateral"
+      },
+      {
+        "rotulo": "Conexão",
+        "valor": "Bluetooth LE + Logi Bolt 2,4 GHz; até 3 dispositivos; Logitech Flow"
+      },
+      {
+        "rotulo": "Bateria",
+        "valor": "500 mAh, até 70 dias; USB-C, 1 min de carga ≈ 3 h"
+      },
+      {
+        "rotulo": "Cliques",
+        "valor": "Quiet Clicks, cerca de 90% mais silenciosos que o MX Master 3"
+      },
+      {
+        "rotulo": "Preço de lançamento",
+        "valor": "US$ 99,99 (maio de 2022)"
+      }
+    ],
+    "totalAvaliacoesML": 6433,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/mouse-sem-fio-logitech-mx-master-3s-grafite/p/MLB57724955",
+    "vendidos": "+10 mil vendidos",
+    "veredito": "O MX Master 3S continua sendo o mouse de produtividade a bater em 2026. O formato, a roda MagSpeed e os 8.000 DPI fazem diferença real em sessões longas de código e planilha. Não é mouse gamer — e nem tenta ser."
+  },
+  {
+    "atualizadoEm": "2026-12-07",
+    "avaliacaoML": 4.9,
+    "categoria": "Monitores",
+    "comparativo": {
+      "colunas": [
+        "LG 24MS500-B",
+        "Samsung Essential S3 24\""
+      ],
+      "linhas": [
+        {
+          "a": "R$ 649,00 (27/11/2026)",
+          "b": "R$ 483,17 (27/11/2026, Black Friday)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "4,9",
+          "b": "4,8",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "20.143",
+          "b": "Mais de 5.200",
+          "rotulo": "Avaliações"
+        },
+        {
+          "a": "23,8\" IPS Full HD 100 Hz",
+          "b": "24\" Full HD",
+          "rotulo": "Tela"
+        },
+        {
+          "a": "HDMI",
+          "b": "Consulte o anúncio",
+          "rotulo": "Entradas"
+        }
+      ],
+      "resumo": "O Samsung saiu mais barato na Black Friday. O LG compensa com nota maior, muito mais avaliações e 100 Hz confirmados — para uso de escritório, é a escolha mais segura.",
+      "titulo": "LG 24MS500-B vs Samsung Essential S3 24\""
+    },
+    "contras": [
+      "Só entrada HDMI — sem DisplayPort",
+      "Base sem ajuste de altura, só inclinação",
+      "Tela de 23,8 polegadas, não 24 exatas",
+      "Full HD em 2026: para 27 polegadas ou mais, já pede QHD"
+    ],
+    "dataPublicacao": "2026-12-07",
+    "descricaoCurta": "O monitor 24 polegadas que mais aparece nas listas de mais vendidos: IPS, Full HD e 100 Hz por um preço que cabe na mesa de trabalho — e no bolso.",
+    "faq": [
+      {
+        "pergunta": "O monitor LG 24MS500-B é bom para trabalhar?",
+        "resposta": "Sim. O painel IPS tem cores fiéis e bom ângulo de visão, e os 100 Hz deixam a rolagem de texto e páginas mais fluida. É o uso para o qual ele foi feito."
+      },
+      {
+        "pergunta": "O LG 24MS500-B tem 24 polegadas mesmo?",
+        "resposta": "O título diz 24, mas a ficha informa 23,8 polegadas — medida comum nessa faixa. Na prática, é o monitor 24\" padrão de mesa."
+      },
+      {
+        "pergunta": "Dá para usar o LG 24MS500-B com suporte articulado?",
+        "resposta": "Sim, ele tem furos VESA 75 × 75 mm. A base original não tem ajuste de altura, então o suporte resolve isso."
+      },
+      {
+        "pergunta": "O LG 24MS500-B serve para jogos?",
+        "resposta": "Para jogos casuais, sim. Para competitivo, não é o ideal: são 100 Hz e 5 ms, sem os 144 Hz ou mais que os monitores gamer entregam."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_921982-MLA99962503055_112025-O.webp",
+    "imagemAlt": "Monitor LG 24MS500-B preto com tela ligada mostrando painel de dados e jogo",
+    "linkAfiliado": "https://meli.la/2waC7w3",
+    "marca": "LG",
+    "nome": "Monitor LG 24MS500-B IPS Full HD 100 Hz 23,8\"",
+    "nota": 8.7,
+    "palavrasChave": [
+      "monitor lg 24ms500-b",
+      "monitor 24 polegadas barato",
+      "monitor ips full hd 100hz",
+      "monitor home office",
+      "monitor mais vendido mercado livre"
+    ],
+    "paraQuem": "Para quem monta o home office ou o setup de estudos; quer uma segunda tela para o notebook; trabalha com texto, planilhas e chamadas o dia todo.",
+    "paraQuemNao": "Para quem joga competitivo e precisa de 144 Hz ou mais; para quem edita foto e vídeo e precisa de cobertura de cor calibrada; para quem quer ajustar a altura sem comprar um suporte.",
+    "precoAntigoBRL": 790,
+    "precoBRL": 624.1,
+    "precoVerificadoEm": "2026-12-07",
+    "pros": [
+      "Painel IPS Full HD com cores fiéis e bom ângulo de visão",
+      "100 Hz: rolagem e movimento mais fluidos que os 60 Hz comuns",
+      "Nota 4,9 no Mercado Livre, com mais de 20 mil avaliações",
+      "Furos VESA para usar com suporte ou braço articulado",
+      "Preço de entrada para um monitor 24\" de marca conhecida"
+    ],
+    "slug": "monitor-lg-24ms500-b",
+    "specs": [
+      {
+        "rotulo": "Tela",
+        "valor": "23,8 polegadas (vendida como 24\"), painel IPS"
+      },
+      {
+        "rotulo": "Resolução",
+        "valor": "Full HD 1920 × 1080"
+      },
+      {
+        "rotulo": "Taxa de atualização",
+        "valor": "100 Hz"
+      },
+      {
+        "rotulo": "Tempo de resposta",
+        "valor": "5 ms GTG"
+      },
+      {
+        "rotulo": "Entradas",
+        "valor": "HDMI"
+      },
+      {
+        "rotulo": "Suporte",
+        "valor": "Furos VESA 75 × 75 mm; base sem ajuste de altura"
+      },
+      {
+        "rotulo": "Avaliação no ML",
+        "valor": "4,9 com 20.143 avaliações (em 10/11/2026)"
+      }
+    ],
+    "totalAvaliacoesML": 15352,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/monitor-pc-gamer-lg-24-ips-full-hd-100hz-hdmi-preto-24ms500-b/p/MLB38017111",
+    "vendidos": "+100 mil vendidos",
+    "veredito": "Para trabalho e estudo, o 24MS500-B entrega o que a maioria precisa: tela IPS com cores fiéis, 100 Hz que deixam a rolagem mais fluida e um preço bem abaixo dos monitores gamer. Não tem ajuste de altura nem DisplayPort — e, por esse preço, está tudo bem."
+  }
+]
