@@ -19,13 +19,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${SITE_URL}/reviews`,
+      url: `${SITE_URL}/loja/mercado-livre`,
       lastModified: new Date("2026-12-07"),
       changeFrequency: "daily",
       priority: 0.9,
     },
     ...products.map((p) => ({
-      url: `${SITE_URL}/reviews/${p.slug}`,
+      url: `${SITE_URL}/loja/mercado-livre/${p.slug}`,
       lastModified: new Date(p.atualizadoEm),
       changeFrequency: "weekly" as const,
       priority: 0.7,

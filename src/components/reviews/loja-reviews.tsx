@@ -209,7 +209,7 @@ export default function LojaReviews({
               key={p.slug}
               className="flex flex-col overflow-hidden rounded-3xl border border-[#e0e3e7] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.12),0_2px_8px_rgba(0,0,0,0.08)] transition-shadow hover:shadow-[0_2px_4px_rgba(0,0,0,0.14),0_8px_20px_rgba(0,0,0,0.12)]"
             >
-              <Link href={`/reviews/${p.slug}`} className="block bg-[#f2f0ed]">
+              <Link href={`/loja/mercado-livre/${p.slug}`} className="block bg-[#f2f0ed]">
                 <img
                   src={p.imagem}
                   alt={p.imagemAlt}
@@ -227,7 +227,7 @@ export default function LojaReviews({
                   </span>
                 </div>
                 <h2 className="mt-3 text-lg font-medium leading-snug text-[#1b1b1f]">
-                  <Link href={`/reviews/${p.slug}`} className="hover:text-[#0b57d0] hover:underline">
+                  <Link href={`/loja/mercado-livre/${p.slug}`} className="hover:text-[#0b57d0] hover:underline">
                     {p.nome}
                   </Link>
                 </h2>
@@ -257,7 +257,7 @@ export default function LojaReviews({
                 </p>
                 <div className="mt-5 flex gap-2">
                   <Link
-                    href={`/reviews/${p.slug}`}
+                    href={`/loja/mercado-livre/${p.slug}`}
                     className="flex h-11 flex-1 items-center justify-center rounded-full border border-[#0b57d0] px-4 text-sm font-medium text-[#0b57d0] hover:bg-[#e8eef7]"
                   >
                     Ler review
