@@ -540,5 +540,432 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/monitor-pc-gamer-lg-24-ips-full-hd-100hz-hdmi-preto-24ms500-b/p/MLB38017111",
     "vendidos": "+100 mil vendidos",
     "veredito": "Para trabalho e estudo, o 24MS500-B entrega o que a maioria precisa: tela IPS com cores fiéis, 100 Hz que deixam a rolagem mais fluida e um preço bem abaixo dos monitores gamer. Não tem ajuste de altura nem DisplayPort e, por esse preço, está tudo bem."
+  },
+  {
+    "atualizadoEm": "2026-12-08",
+    "avaliacaoML": 4.9,
+    "categoria": "Smartphones",
+    "comparativo": {
+      "colunas": [
+        "Galaxy A17 4G",
+        "Galaxy A16 5G"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 1.349,10 no Pix (08/12/2026)",
+          "b": "R$ 1.269,20 (10/11/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "4G LTE",
+          "b": "5G",
+          "rotulo": "Rede móvel"
+        },
+        {
+          "a": "Helio G99",
+          "b": "Exynos 1330",
+          "rotulo": "Processador"
+        },
+        {
+          "a": "256 GB",
+          "b": "128 GB",
+          "rotulo": "Armazenamento"
+        },
+        {
+          "a": "6,7 polegadas AMOLED, 90 Hz",
+          "b": "6,7 polegadas AMOLED, 90 Hz",
+          "rotulo": "Tela"
+        },
+        {
+          "a": "5.000 mAh",
+          "b": "5.000 mAh",
+          "rotulo": "Bateria"
+        }
+      ],
+      "resumo": "O A16 5G leva o 5G e o chip da Samsung. O A17 4G devolve com o dobro de armazenamento e o preço menor no Pix. Se o 5G não pesar na sua decisão, o A17 4G entrega mais pelo que custa.",
+      "titulo": "Galaxy A17 4G vs Galaxy A16 5G"
+    },
+    "contras": [
+      "Sem 5G: a rede móvel é 4G LTE",
+      "Chip Helio G99, intermediário, não é o mais forte da faixa",
+      "Sem entrada para fone de ouvido de 3,5 mm",
+      "Sem carregamento sem fio",
+      "O anúncio traz informações divergentes sobre a RAM: o título diz 8 GB e a ficha técnica lista 4 GB"
+    ],
+    "dataPublicacao": "2026-12-08",
+    "descricaoCurta": "O celular mais vendido da Samsung no Mercado Livre: tela AMOLED de 6,7 polegadas com 90 Hz, 256 GB de espaço e bateria de 5.000 mAh, por menos de R$ 1.400 no Pix.",
+    "faq": [
+      {
+        "pergunta": "O Galaxy A17 4G tem 5G?",
+        "resposta": "Não. Este modelo usa rede 4G LTE. Quem precisa de 5G deve olhar o Galaxy A17 5G ou o Galaxy A16 5G."
+      },
+      {
+        "pergunta": "Quantos GB de RAM tem o Galaxy A17 4G?",
+        "resposta": "O título do anúncio informa 8 GB, mas a ficha técnica do mesmo anúncio lista 4 GB. Vale conferir com o vendedor antes de fechar a compra, porque os dois valores aparecem no anúncio."
+      },
+      {
+        "pergunta": "O Galaxy A17 4G é bom para jogos?",
+        "resposta": "Para jogos leves e do dia a dia, sim. O Helio G99 com a tela de 90 Hz dá conta de jogos casuais, mas não é o chip mais forte da faixa para jogos pesados."
+      },
+      {
+        "pergunta": "A bateria do Galaxy A17 4G dura o dia todo?",
+        "resposta": "Sim, para uso normal. São 5.000 mAh com carregamento rápido, e a tela AMOLED ajuda a economizar energia em uso leve."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_617918-MLA96431049734_102025-O.webp",
+    "imagemAlt": "Celular Samsung Galaxy A17 4G cinza com tela ligada",
+    "linkAfiliado": "https://meli.la/1V4QCSh",
+    "marca": "Samsung",
+    "nome": "Celular Samsung Galaxy A17 4G 256 GB Cinza",
+    "nota": 8.7,
+    "palavrasChave": [
+      "samsung galaxy a17",
+      "galaxy a17 4g preço",
+      "galaxy a17 mercado livre",
+      "celular samsung barato",
+      "galaxy a17 256gb"
+    ],
+    "paraQuem": "Para quem quer um celular Samsung com tela grande, muito armazenamento e bateria longa, sem pagar preço de intermediário premium; para uso diário com redes sociais, fotos, vídeos e jogos leves.",
+    "paraQuemNao": "Para quem faz questão de 5G, porque este modelo é 4G; para quem joga pesado e quer o chip mais forte da faixa; para quem prefere celular compacto, porque a tela de 6,7 polegadas é grande.",
+    "precoAntigoBRL": 2099,
+    "precoBRL": 1349.1,
+    "precoVerificadoEm": "2026-12-08",
+    "pros": [
+      "Tela Super AMOLED de 6,7 polegadas com 90 Hz, brilho e cores fortes",
+      "256 GB de armazenamento, com cartão microSD de até 2 TB",
+      "Bateria de 5.000 mAh com carregamento rápido",
+      "Nota 4,9 no Mercado Livre, com mais de 125 mil avaliações",
+      "NFC, IP54, desbloqueio digital e facial, e Android 15 com One UI 7.0"
+    ],
+    "slug": "samsung-galaxy-a17-4g",
+    "specs": [
+      {
+        "rotulo": "Tela",
+        "valor": "Super AMOLED de 6,7 polegadas, Full HD+ 1080 x 2340, 90 Hz"
+      },
+      {
+        "rotulo": "Processador",
+        "valor": "MediaTek Helio G99, octa-core de 2,2 GHz"
+      },
+      {
+        "rotulo": "Memória RAM",
+        "valor": "8 GB segundo o título do anúncio (a ficha técnica do mesmo anúncio lista 4 GB)"
+      },
+      {
+        "rotulo": "Armazenamento",
+        "valor": "256 GB, com microSD de até 2 TB"
+      },
+      {
+        "rotulo": "Câmeras",
+        "valor": "Traseira tripla 50 MP + 5 MP + 2 MP, frontal de 13 MP, zoom digital de 10x"
+      },
+      {
+        "rotulo": "Bateria",
+        "valor": "5.000 mAh, com carregamento rápido, sem carregamento sem fio"
+      },
+      {
+        "rotulo": "Sistema",
+        "valor": "Android 15 com One UI 7.0"
+      },
+      {
+        "rotulo": "Rede",
+        "valor": "4G LTE, Dual SIM Nano-SIM, NFC, Wi-Fi, GPS e Bluetooth"
+      },
+      {
+        "rotulo": "Resistência",
+        "valor": "IP54, contra poeira e salpicos"
+      },
+      {
+        "rotulo": "Dimensões e peso",
+        "valor": "164,4 x 77,9 x 7,5 mm; 190 g"
+      },
+      {
+        "rotulo": "Preço no Pix",
+        "valor": "R$ 1.349,10 (verificado em 08/12/2026); R$ 1.499 em 18x sem juros no cartão"
+      }
+    ],
+    "totalAvaliacoesML": 125976,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a17-com-ia-256gb-8gb-ram-cam-de-50mp-tela-de-67-nfc-ip54-cinza/p/MLB54984333",
+    "vendidos": "+50 mil vendidos",
+    "veredito": "O Galaxy A17 4G é o intermediário que acerta no que a maioria usa todo dia: tela grande e fluida, muito espaço para fotos e apps, e bateria que passa o dia longe da tomada. Ele não tem 5G, e quem faz questão da rede mais nova precisa olhar o A17 5G ou o A16 5G. Fora isso, pelo preço no Pix, é difícil achar um pacote tão redondo."
+  },
+  {
+    "atualizadoEm": "2026-12-08",
+    "avaliacaoML": 4.8,
+    "categoria": "Caixas de som",
+    "comparativo": {
+      "colunas": [
+        "JBL Go 3",
+        "JBL Go 4"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 244,15 (08/12/2026)",
+          "b": "Consulte o anúncio",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "Até 5 horas",
+          "b": "Até 7 horas",
+          "rotulo": "Bateria"
+        },
+        {
+          "a": "IP67",
+          "b": "IP67",
+          "rotulo": "Resistência"
+        },
+        {
+          "a": "5.1",
+          "b": "Consulte o anúncio",
+          "rotulo": "Bluetooth"
+        },
+        {
+          "a": "8,6 x 4 x 6,9 cm, 209 g",
+          "b": "Consulte o anúncio",
+          "rotulo": "Tamanho"
+        }
+      ],
+      "resumo": "A Go 4 é a evolução, com 2 horas a mais de bateria. A Go 3 custa menos e entrega o mesmo tamanho, a mesma proteção IP67 e o som JBL. Para uso de bolso, a Go 3 segue sendo o melhor custo.",
+      "titulo": "JBL Go 3 vs JBL Go 4"
+    },
+    "contras": [
+      "Bateria de 5 horas, abaixo das caixas maiores da marca",
+      "Só 4,2 W de potência: som alto não é o forte dela",
+      "Som mono, com um canal só",
+      "Carregamento leva 2,5 horas, metade do tempo de uso",
+      "Produto internacional, com entrega a partir de 17 de dezembro"
+    ],
+    "dataPublicacao": "2026-12-08",
+    "descricaoCurta": "A caixinha de bolso mais vendida da JBL: som com assinatura da marca, proteção IP67 contra água e poeira, e tamanho que cabe em qualquer mochila, por menos de R$ 250.",
+    "faq": [
+      {
+        "pergunta": "A JBL Go 3 pode molhar?",
+        "resposta": "Sim. Ela tem IP67, que protege contra poeira e mergulho rápido em água. Dá para usar na praia e na piscina, mas não é feita para ficar submersa por muito tempo."
+      },
+      {
+        "pergunta": "Quanto dura a bateria da JBL Go 3?",
+        "resposta": "Até 5 horas de música, segundo a JBL. A carga completa leva cerca de 2,5 horas."
+      },
+      {
+        "pergunta": "A JBL Go 3 conecta com o celular por Bluetooth?",
+        "resposta": "Sim, ela conecta por Bluetooth com Android e iPhone. Não tem Wi-Fi."
+      },
+      {
+        "pergunta": "Vale mais a pena a JBL Go 3 ou a Go 4?",
+        "resposta": "A Go 4 é mais nova e tem 2 horas a mais de bateria. A Go 3 custa menos e tem o mesmo tamanho e a mesma proteção. Se o preço pesar, a Go 3 resolve."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_841270-MLA91652305152_092025-O.webp",
+    "imagemAlt": "Caixa de som Bluetooth JBL Go 3 turquesa",
+    "linkAfiliado": "https://meli.la/1DZ2Fdz",
+    "marca": "JBL",
+    "nome": "Caixa de Som Bluetooth JBL Go 3 Turquesa",
+    "nota": 8.4,
+    "palavrasChave": [
+      "jbl go 3",
+      "jbl go 3 preço",
+      "caixa de som bluetooth pequena",
+      "caixa de som jbl barata",
+      "jbl go 3 mercado livre"
+    ],
+    "paraQuem": "Para quem quer uma caixa de som pequena para levar na mochila, na praia ou na piscina; para ouvir música no quarto, no banho ou no churrasco sem ocupar espaço.",
+    "paraQuemNao": "Para quem quer som alto para festa grande, porque são 4,2 W em um canal só; para quem precisa de bateria para o dia inteiro sem recarregar; para quem quer usar a caixa como viva-voz em chamadas longas.",
+    "precoAntigoBRL": 358.85,
+    "precoBRL": 244.15,
+    "precoVerificadoEm": "2026-12-08",
+    "pros": [
+      "Som com assinatura JBL em um corpo de 209 g",
+      "IP67: aguenta água e poeira, dá para usar na praia e na piscina",
+      "Pequena e leve, com alça integrada para prender na mochila",
+      "Nota 4,8 no Mercado Livre, com mais de 17 mil avaliações",
+      "Bluetooth estável, com cabo USB incluso na caixa"
+    ],
+    "slug": "jbl-go-3",
+    "specs": [
+      {
+        "rotulo": "Potência",
+        "valor": "4,2 W RMS, 1.0 canal"
+      },
+      {
+        "rotulo": "Bluetooth",
+        "valor": "5.1"
+      },
+      {
+        "rotulo": "Resposta de frequência",
+        "valor": "110 Hz a 20 kHz"
+      },
+      {
+        "rotulo": "Bateria",
+        "valor": "Até 5 horas de uso, carga de 2,5 horas"
+      },
+      {
+        "rotulo": "Resistência",
+        "valor": "IP67, contra água e poeira"
+      },
+      {
+        "rotulo": "Dimensões e peso",
+        "valor": "8,6 x 4 x 6,9 cm; 209 g"
+      },
+      {
+        "rotulo": "Cor",
+        "valor": "Azul turquesa"
+      },
+      {
+        "rotulo": "Conexões",
+        "valor": "Bluetooth 5.1, USB, sem Wi-Fi"
+      },
+      {
+        "rotulo": "Conteúdo da caixa",
+        "valor": "Caixa Go 3, cabo USB e carregador de 5 V"
+      }
+    ],
+    "totalAvaliacoesML": 17245,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/alto-falante-portatil-jbl-go-3-bluetooth-impermeavel-cor-turquesa-voltagem-dupla/p/MLB16592328",
+    "vendidos": "+1000 vendidos",
+    "veredito": "A Go 3 é pequena no tamanho e grande no que importa para uma caixinha de bolso: som limpo, construção resistente e um preço que não assusta. A bateria de 5 horas é o limite dela, então leve o cabo se o passeio for longo. Para praia, piscina, quarto e mochila, ela cumpre o que promete."
+  },
+  {
+    "atualizadoEm": "2026-12-08",
+    "avaliacaoML": 4.9,
+    "categoria": "Teclados",
+    "comparativo": {
+      "colunas": [
+        "Redragon Kumara K552",
+        "Redragon Kumara Pro"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 199 (08/12/2026)",
+          "b": "Consulte o anúncio",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "Com fio",
+          "b": "Sem fio (Bluetooth e 2,4 GHz) e com fio",
+          "rotulo": "Conexão"
+        },
+        {
+          "a": "Outemu Brown",
+          "b": "Outemu Brown",
+          "rotulo": "Switch"
+        },
+        {
+          "a": "Vermelha",
+          "b": "RGB tecla a tecla",
+          "rotulo": "Iluminação"
+        },
+        {
+          "a": "Consulte o anúncio",
+          "b": "Sim, hot-swap",
+          "rotulo": "Switch removível"
+        },
+        {
+          "a": "TKL, ABNT2",
+          "b": "TKL, ABNT2",
+          "rotulo": "Formato"
+        }
+      ],
+      "resumo": "O Pro é o K552 sem fio, com RGB e switch removível. O K552 com fio custa bem menos e entrega a mesma digitação. Pague a diferença pelo Pro só se o sem fio pesar para você.",
+      "titulo": "Redragon Kumara K552 vs Kumara Pro"
+    },
+    "contras": [
+      "Só com fio, sem opção sem fio",
+      "Luz vermelha apenas, sem RGB colorido",
+      "Sem teclado numérico, por ser TKL",
+      "Sem descanso de pulso incluso",
+      "Cabo de 1,8 m não é removível"
+    ],
+    "dataPublicacao": "2026-12-08",
+    "descricaoCurta": "O teclado mecânico que muita gente compra como primeiro teclado gamer: ABNT2, switch Brown tátil e construção sólida por menos de R$ 200.",
+    "faq": [
+      {
+        "pergunta": "O Redragon Kumara K552 é bom para digitar?",
+        "resposta": "Sim. O switch Brown é tátil e mais silencioso que o azul, e o layout ABNT2 tem o Ç no lugar certo. Ele serve para digitar o dia todo e para jogar."
+      },
+      {
+        "pergunta": "O Kumara K552 tem teclado numérico?",
+        "resposta": "Não. Ele é TKL, sem o bloco numérico, o que deixa mais espaço para o mouse na mesa."
+      },
+      {
+        "pergunta": "O Kumara K552 funciona no notebook?",
+        "resposta": "Sim, ele conecta por USB e funciona em Windows e em outros sistemas com suporte a teclado USB. Não precisa instalar nada para usar o básico."
+      },
+      {
+        "pergunta": "Qual a diferença do Kumara K552 para o Kumara Pro?",
+        "resposta": "O Pro é sem fio, com RGB tecla a tecla e switch removível. O K552 é com fio, com luz vermelha, e custa menos. A digitação é parecida nos dois."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_815949-MLA99963738371_112025-O.webp",
+    "imagemAlt": "Teclado mecânico gamer Redragon Kumara K552-2 preto com luz vermelha",
+    "linkAfiliado": "https://meli.la/2EFz4iY",
+    "marca": "Redragon",
+    "nome": "Teclado Mecânico Gamer Redragon Kumara K552-2 ABNT2",
+    "nota": 8.7,
+    "palavrasChave": [
+      "redragon kumara k552",
+      "teclado mecânico redragon",
+      "kumara k552 preço",
+      "teclado gamer abnt2",
+      "teclado mecânico barato"
+    ],
+    "paraQuem": "Para quem joga no PC e quer o primeiro teclado mecânico; para quem digita muito em português e precisa do Ç no lugar certo; para quem quer um teclado sólido sem pagar preço de modelo sem fio.",
+    "paraQuemNao": "Para quem quer teclado sem fio, porque o K552-2 é só com fio; para quem precisa do teclado numérico, porque o formato é TKL; para quem quer RGB colorido, porque a luz dele é vermelha.",
+    "precoAntigoBRL": null,
+    "precoBRL": 199,
+    "precoVerificadoEm": "2026-12-08",
+    "pros": [
+      "Switch Outemu Brown tátil, com sensação mecânica sem o clique alto do azul",
+      "Layout ABNT2, com Ç e acentos no lugar certo",
+      "Anti-ghosting e N-Key Rollover: registra várias teclas ao mesmo tempo",
+      "Estrutura sólida, com 1,06 kg, que não desliza na mesa",
+      "Nota 4,9 no Mercado Livre, com selo de mais vendido"
+    ],
+    "slug": "redragon-kumara-k552",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "Redragon Kumara K552-2"
+      },
+      {
+        "rotulo": "Switch",
+        "valor": "Outemu Brown, tátil"
+      },
+      {
+        "rotulo": "Layout",
+        "valor": "ABNT2, QWERTY, português Brasil"
+      },
+      {
+        "rotulo": "Formato",
+        "valor": "TKL, sem teclado numérico"
+      },
+      {
+        "rotulo": "Iluminação",
+        "valor": "Vermelha"
+      },
+      {
+        "rotulo": "Recursos",
+        "valor": "Anti-ghosting e N-Key Rollover"
+      },
+      {
+        "rotulo": "Resistência",
+        "valor": "Resistente a salpicos"
+      },
+      {
+        "rotulo": "Cabo",
+        "valor": "1,8 m, não removível"
+      },
+      {
+        "rotulo": "Dimensões e peso",
+        "valor": "35 x 12,4 x 3,8 cm; 1,06 kg"
+      },
+      {
+        "rotulo": "Extras",
+        "valor": "Sem descanso de pulso"
+      }
+    ],
+    "totalAvaliacoesML": 583,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/teclado-gamer-redragon-kumara-preto-com-rgb-vermelho-mecanico-abnt2-switch-brown-k552-2/p/MLB16064697",
+    "vendidos": "+1000 vendidos",
+    "veredito": "O Kumara K552 é o teclado mecânico de entrada que virou clássico por um motivo simples: ele entrega a sensação mecânica de verdade, com layout brasileiro e switch tátil que não incomoda quem digita o dia todo. Ele é com fio, tem luz vermelha só, e não tem descanso de pulso. Fora isso, é difícil achar um mecânico ABNT2 tão honesto por esse preço."
   }
 ]
