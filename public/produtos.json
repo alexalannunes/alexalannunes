@@ -967,5 +967,453 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/teclado-gamer-redragon-kumara-preto-com-rgb-vermelho-mecanico-abnt2-switch-brown-k552-2/p/MLB16064697",
     "vendidos": "+1000 vendidos",
     "veredito": "O Kumara K552 é o teclado mecânico de entrada que virou clássico por um motivo simples: ele entrega a sensação mecânica de verdade, com layout brasileiro e switch tátil que não incomoda quem digita o dia todo. Ele é com fio, tem luz vermelha só, e não tem descanso de pulso. Fora isso, é difícil achar um mecânico ABNT2 tão honesto por esse preço."
+  },
+  {
+    "atualizadoEm": "2026-12-09",
+    "avaliacaoML": 4.9,
+    "categoria": "Smartwatches",
+    "comparativo": {
+      "colunas": [
+        "Amazfit Bip 6",
+        "Redmi Watch 5 Active"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 514,28 no Pix (09/12/2026)",
+          "b": "Consulte o anúncio",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "Até 14 dias",
+          "b": "Até 18 dias, segundo a Xiaomi",
+          "rotulo": "Bateria"
+        },
+        {
+          "a": "Sim, GPS próprio",
+          "b": "Consulte o anúncio",
+          "rotulo": "GPS"
+        },
+        {
+          "a": "AMOLED de 1,97 polegada",
+          "b": "Consulte o anúncio",
+          "rotulo": "Tela"
+        },
+        {
+          "a": "Sim, Alexa embutida",
+          "b": "Consulte o anúncio",
+          "rotulo": "Assistente de voz"
+        },
+        {
+          "a": "5 ATM, até 50 m",
+          "b": "Consulte o anúncio",
+          "rotulo": "Resistência à água"
+        }
+      ],
+      "resumo": "O Redmi Watch 5 Active é mais barato e tem bateria mais longa. O Bip 6 devolve com tela AMOLED maior, GPS próprio e Alexa embutida. Para treino ao ar livre com o mapa no pulso, o Bip 6 leva vantagem.",
+      "titulo": "Amazfit Bip 6 vs Redmi Watch 5 Active"
+    },
+    "contras": [
+      "Sem NFC, então não dá para pagar por aproximação com o relógio",
+      "Navegação nos menus mais lenta que a dos relógios mais caros",
+      "Tela de 1,97 polegada em caixa de 46 mm: quem prefere relógio discreto pode achar grande",
+      "Os 14 dias de bateria valem para uso leve, com GPS ligado a duração cai bastante",
+      "O anúncio exibia o selo de última unidade na verificação de 09/12/2026, então vale conferir o estoque antes de fechar"
+    ],
+    "dataPublicacao": "2026-12-09",
+    "descricaoCurta": "O smartwatch com GPS e Alexa que mais vende no Mercado Livre: tela AMOLED de 1,97 polegada e bateria de até 14 dias por pouco mais de R$ 500 no Pix.",
+    "faq": [
+      {
+        "pergunta": "O Amazfit Bip 6 tem GPS?",
+        "resposta": "Sim. Ele tem GPS próprio, então registra corrida e caminhada sem precisar levar o celular junto."
+      },
+      {
+        "pergunta": "Quanto dura a bateria do Amazfit Bip 6?",
+        "resposta": "Até 14 dias em uso típico, segundo a Amazfit, com a bateria de 340 mAh. Com GPS ligado direto, a duração cai bastante."
+      },
+      {
+        "pergunta": "O Amazfit Bip 6 pode molhar?",
+        "resposta": "Sim. Ele tem resistência de 5 ATM, até 50 metros, então aguenta chuva, suor e banho de piscina. Não é feito para mergulho profundo."
+      },
+      {
+        "pergunta": "O Amazfit Bip 6 funciona com iPhone?",
+        "resposta": "O anúncio lista compatibilidade com Android. O app Zepp, que acompanha o relógio, também existe para iPhone, mas vale conferir a compatibilidade com o seu modelo antes de comprar."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_907248-MLA121749502019_112026-O.webp",
+    "imagemAlt": "Smartwatch Amazfit Bip 6 preto com tela AMOLED ligada",
+    "linkAfiliado": "https://meli.la/2qtRgj3",
+    "marca": "Amazfit",
+    "nome": "Smartwatch Amazfit Bip 6 Global com GPS, Alexa e Tela AMOLED 1,97\" Preto",
+    "nota": 8.6,
+    "palavrasChave": [
+      "amazfit bip 6",
+      "amazfit bip 6 preço",
+      "smartwatch amazfit mais vendido",
+      "smartwatch com gps barato",
+      "bip 6 mercado livre"
+    ],
+    "paraQuem": "Para quem corre, pedala ou caminha e quer GPS no pulso sem pagar preço de relógio premium; para quem quer bateria de semanas e tela grande para ler as notificações; para quem usa Android e quer Alexa no relógio.",
+    "paraQuemNao": "Para quem quer pagar por aproximação com o relógio, porque ele não tem NFC; para quem prefere relógio pequeno e discreto, porque a caixa tem 46 mm; para quem quer responder mensagens e atender ligações direto do pulso com a fluidez dos modelos mais caros.",
+    "precoAntigoBRL": 559,
+    "precoBRL": 514.28,
+    "precoVerificadoEm": "2026-12-09",
+    "pros": [
+      "Tela AMOLED de 1,97 polegada, grande e fácil de ler no sol",
+      "Bateria de até 14 dias, sem precisar carregar toda semana",
+      "GPS próprio, útil para treinar na rua sem depender do celular",
+      "Alexa embutida para comandos de voz e controle da casa",
+      "Resistência de 5 ATM, aguenta chuva, suor e piscina"
+    ],
+    "slug": "amazfit-bip-6",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "Amazfit Bip 6 (A2435), linha BIP"
+      },
+      {
+        "rotulo": "Tela",
+        "valor": "AMOLED de 1,97 polegada"
+      },
+      {
+        "rotulo": "Caixa",
+        "valor": "46 mm, em titânio; pulseira de silicone preta"
+      },
+      {
+        "rotulo": "Bateria",
+        "valor": "340 mAh, duração de até 2 semanas (14 dias)"
+      },
+      {
+        "rotulo": "GPS",
+        "valor": "Sim, GPS próprio"
+      },
+      {
+        "rotulo": "Resistência",
+        "valor": "5 ATM, até 50 m de profundidade"
+      },
+      {
+        "rotulo": "Conexões",
+        "valor": "Wi-Fi e Bluetooth"
+      },
+      {
+        "rotulo": "Assistente",
+        "valor": "Alexa embutida"
+      },
+      {
+        "rotulo": "Compatibilidade",
+        "valor": "Android, segundo o anúncio"
+      },
+      {
+        "rotulo": "Cor",
+        "valor": "Preto"
+      },
+      {
+        "rotulo": "Preço no Pix",
+        "valor": "R$ 514,28 (verificado em 09/12/2026); R$ 559 em 18x sem juros no cartão"
+      }
+    ],
+    "totalAvaliacoesML": 9565,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/smartwatch-amazfit-bip-6-global-com-gps-alexa-e-tela-amoled-197-esportivo/p/MLB57802650",
+    "vendidos": "+10 mil vendidos",
+    "veredito": "O Bip 6 é o smartwatch de entrada que mais acerta no básico de quem treina: tela grande e nítida, GPS próprio e bateria que dura semanas. Ele não tem NFC e a navegação não é a mais rápida, mas pelo preço no Pix é difícil achar um pacote tão completo para corrida e uso diário."
+  },
+  {
+    "atualizadoEm": "2026-12-09",
+    "avaliacaoML": 4.9,
+    "categoria": "Tablets",
+    "comparativo": {
+      "colunas": [
+        "Redmi Pad 2",
+        "Galaxy Tab A11"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 1.613,10 no Pix (09/12/2026)",
+          "b": "Consulte o anúncio",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "11 polegadas, 2560 x 1600 (2.5K)",
+          "b": "8,7 polegadas",
+          "rotulo": "Tela"
+        },
+        {
+          "a": "8 GB",
+          "b": "Consulte o anúncio",
+          "rotulo": "Memória RAM"
+        },
+        {
+          "a": "256 GB, expansível até 2 TB",
+          "b": "64 GB",
+          "rotulo": "Armazenamento"
+        },
+        {
+          "a": "9.000 mAh",
+          "b": "5.100 mAh",
+          "rotulo": "Bateria"
+        },
+        {
+          "a": "Android 15",
+          "b": "Android 15",
+          "rotulo": "Sistema"
+        }
+      ],
+      "resumo": "O Tab A11 é menor, mais leve e mais barato, e cabe melhor na bolsa. O Redmi Pad 2 devolve com tela maior e mais nítida, o dobro de memória e bateria bem maior. Para vídeo, estudo e leitura, o Redmi Pad 2 entrega mais pelo que custa.",
+      "titulo": "Redmi Pad 2 vs Galaxy Tab A11"
+    },
+    "contras": [
+      "Caneta vendida à parte, não acompanha o tablet",
+      "Chip intermediário: jogos pesados rodam, mas não no máximo",
+      "Sem leitor de digital, o desbloqueio é por senha, PIN ou reconhecimento facial",
+      "Peso de 510 g, então segurar com uma mão por muito tempo cansa",
+      "A versão verificada é só Wi-Fi, sem 4G"
+    ],
+    "dataPublicacao": "2026-12-09",
+    "descricaoCurta": "O tablet mais vendido do Brasil em 2026: tela de 11 polegadas com resolução 2.5K, 8 GB de RAM, 256 GB de espaço e bateria de 9.000 mAh por cerca de R$ 1.600 no Pix.",
+    "faq": [
+      {
+        "pergunta": "O Redmi Pad 2 é bom para estudar?",
+        "resposta": "Sim. A tela de 11 polegadas com resolução 2.5K deixa o texto nítido, os 8 GB de RAM aguentam vários apps abertos e a bateria de 9.000 mAh passa o dia. A caneta é vendida à parte."
+      },
+      {
+        "pergunta": "O Redmi Pad 2 tem taxa de atualização de 90 Hz?",
+        "resposta": "A ficha do anúncio não informa a taxa de atualização, só a resolução de 2560 x 1600. Outras fontes citam 90 Hz, mas vale conferir no anúncio antes de comprar."
+      },
+      {
+        "pergunta": "Dá para expandir o armazenamento do Redmi Pad 2?",
+        "resposta": "Sim. Ele tem 256 GB internos e aceita cartão microSD de até 2 TB."
+      },
+      {
+        "pergunta": "O Redmi Pad 2 acompanha caneta?",
+        "resposta": "Não. A caneta é vendida à parte. O tablet funciona com toque e com teclado Bluetooth, que também é acessório separado."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_832304-MLA87216780377_072025-O.webp",
+    "imagemAlt": "Tablet Xiaomi Redmi Pad 2 cinza grafite com tela ligada",
+    "linkAfiliado": "https://meli.la/15a5yDA",
+    "marca": "Xiaomi",
+    "nome": "Tablet Xiaomi Redmi Pad 2 11\" 256 GB 8 GB RAM Cinza Grafite",
+    "nota": 8.6,
+    "palavrasChave": [
+      "xiaomi redmi pad 2",
+      "redmi pad 2 preço",
+      "tablet xiaomi mais vendido",
+      "tablet 11 polegadas barato",
+      "redmi pad 2 mercado livre"
+    ],
+    "paraQuem": "Para quem quer um tablet grande para vídeo, estudo e leitura sem pagar preço de iPad; para quem precisa de muita bateria e espaço para apps, fotos e arquivos; para quem usa Android e quer tela nítida por um preço justo.",
+    "paraQuemNao": "Para quem quer tablet compacto de bolsa, porque a tela de 11 polegadas é grande; para quem precisa de 4G, porque a versão verificada é só Wi-Fi; para quem joga pesado e quer o chip mais forte da faixa.",
+    "precoAntigoBRL": 1698,
+    "precoBRL": 1613.1,
+    "precoVerificadoEm": "2026-12-09",
+    "pros": [
+      "Tela de 11 polegadas com resolução 2.5K, nítida para vídeo e leitura",
+      "Bateria de 9.000 mAh, para o dia inteiro longe da tomada",
+      "8 GB de RAM e 256 GB de espaço, expansível até 2 TB",
+      "Nota 4,9 no Mercado Livre, com mais de 26 mil avaliações",
+      "Android 15, com Wi-Fi e Bluetooth e câmeras de 8 MP e 5 MP"
+    ],
+    "slug": "xiaomi-redmi-pad-2",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "Xiaomi Redmi Pad 2, linha Redmi Pad"
+      },
+      {
+        "rotulo": "Tela",
+        "valor": "11 polegadas, resolução 2560 x 1600 (2.5K)"
+      },
+      {
+        "rotulo": "Processador",
+        "valor": "MediaTek Helio G100-Ultra, octa-core de 2,2 GHz, GPU Mali-G57"
+      },
+      {
+        "rotulo": "Memória RAM",
+        "valor": "8 GB"
+      },
+      {
+        "rotulo": "Armazenamento",
+        "valor": "256 GB, expansível até 2 TB com microSD"
+      },
+      {
+        "rotulo": "Bateria",
+        "valor": "9.000 mAh"
+      },
+      {
+        "rotulo": "Câmeras",
+        "valor": "Traseira de 8 MP, frontal de 5 MP"
+      },
+      {
+        "rotulo": "Sistema",
+        "valor": "Android 15"
+      },
+      {
+        "rotulo": "Conexões",
+        "valor": "Wi-Fi e Bluetooth"
+      },
+      {
+        "rotulo": "Dimensões e peso",
+        "valor": "25,46 x 16,6 cm, 7,36 mm de espessura; 510 g"
+      },
+      {
+        "rotulo": "Cor",
+        "valor": "Cinza Grafite no título; variação verificada no anúncio: Preto"
+      },
+      {
+        "rotulo": "Preço no Pix",
+        "valor": "R$ 1.613,10 (verificado em 09/12/2026); R$ 1.698 em 18x sem juros no cartão"
+      }
+    ],
+    "totalAvaliacoesML": 26928,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/tablet-xiaomi-redmi-pad-2-11-256gb-8-ram-cinza-grafite/p/MLB52018739",
+    "vendidos": "+10 mil vendidos",
+    "veredito": "O Redmi Pad 2 virou o tablet mais vendido do país por um motivo claro: tela grande e nítida, bateria enorme e memória de sobra por um preço que os tablets da Samsung e da Apple não alcançam nessa faixa. Ele não tem caneta na caixa nem 4G, e o chip é intermediário. Fora isso, para vídeo, estudo e leitura, é a compra mais redonda da categoria hoje."
+  },
+  {
+    "atualizadoEm": "2026-12-09",
+    "avaliacaoML": 4.8,
+    "categoria": "Assistentes virtuais",
+    "comparativo": {
+      "colunas": [
+        "Echo Dot 5ª geração",
+        "Echo Pop"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 439 (09/12/2026)",
+          "b": "Consulte o anúncio",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "1,73 polegada, 15 W, som de 360°",
+          "b": "Menor, consulte o anúncio",
+          "rotulo": "Alto-falante"
+        },
+        {
+          "a": "Sim, sensor de temperatura",
+          "b": "Não",
+          "rotulo": "Sensor de temperatura"
+        },
+        {
+          "a": "Sim, detecção de movimento por ultrassom",
+          "b": "Não",
+          "rotulo": "Sensor de presença"
+        },
+        {
+          "a": "Não",
+          "b": "Não",
+          "rotulo": "Hub Zigbee embutido"
+        },
+        {
+          "a": "10 x 10 x 10 cm",
+          "b": "Consulte o anúncio",
+          "rotulo": "Tamanho"
+        }
+      ],
+      "resumo": "O Pop é a porta de entrada mais barata da linha Echo. O Dot 5 custa um pouco mais e devolve em som melhor, sensor de temperatura e detecção de presença. Para o primeiro Echo da casa, o Dot 5 segue sendo a escolha mais completa.",
+      "titulo": "Echo Dot 5ª geração vs Echo Pop"
+    },
+    "contras": [
+      "Sem tela, então não mostra relógio nem vídeo",
+      "Precisa ficar na tomada, não tem bateria",
+      "Som bom para o tamanho, mas não substitui uma caixa maior",
+      "Sem hub Zigbee embutido, então alguns aparelhos precisam de hub próprio",
+      "O preço varia bastante entre as opções do catálogo, então vale conferir a opção antes de fechar"
+    ],
+    "dataPublicacao": "2026-12-09",
+    "descricaoCurta": "A Alexa mais vendida do Brasil: som de 360 graus, sensor de temperatura e rotinas para a casa conectada, por R$ 439 no Mercado Livre.",
+    "faq": [
+      {
+        "pergunta": "O Echo Dot 5ª geração precisa de internet?",
+        "resposta": "Sim. Ele funciona por Wi-Fi e precisa de internet para responder aos comandos da Alexa, tocar música e controlar os aparelhos da casa."
+      },
+      {
+        "pergunta": "Dá para ouvir música no Echo Dot 5?",
+        "resposta": "Sim. Ele toca música por streaming, como Spotify e Amazon Music, e também recebe áudio do celular por Bluetooth."
+      },
+      {
+        "pergunta": "O Echo Dot 5 funciona sem o celular por perto?",
+        "resposta": "Sim, depois de configurado. O celular só é necessário na configuração inicial e para ajustar as rotinas no app Alexa."
+      },
+      {
+        "pergunta": "Qual a diferença do Echo Dot 5 para o Echo Pop?",
+        "resposta": "O Pop é menor e mais barato, e é a porta de entrada da linha. O Dot 5 tem som melhor, sensor de temperatura e detecção de presença, e por isso é a escolha mais completa para a maioria."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_637100-MLA115120170192_092025-O.webp",
+    "imagemAlt": "Amazon Echo Dot 5ª geração preto com Alexa",
+    "linkAfiliado": "https://meli.la/2Ct6Fk5",
+    "marca": "Amazon",
+    "nome": "Amazon Echo Dot 5ª Geração Smart Speaker com Alexa Preto",
+    "nota": 8.8,
+    "palavrasChave": [
+      "echo dot 5",
+      "echo dot 5ª geração preço",
+      "alexa echo dot mercado livre",
+      "caixa de som com alexa",
+      "echo dot mais vendido"
+    ],
+    "paraQuem": "Para quem quer a primeira Alexa da casa; para quem já tem lâmpadas e tomadas inteligentes e quer controlar tudo por voz; para quem quer música, timer, alarme e notícias no quarto, na cozinha ou no escritório.",
+    "paraQuemNao": "Para quem quer som alto para festa, porque o alto-falante de 1,73 polegada é pequeno; para quem quer tela para ver vídeo e relógio, porque o Dot 5 não tem tela; para quem quer levar a caixa para fora de casa, porque ela precisa ficar na tomada.",
+    "precoAntigoBRL": null,
+    "precoBRL": 439,
+    "precoVerificadoEm": "2026-12-09",
+    "pros": [
+      "Alexa em português, com rotinas e controle da casa conectada",
+      "Som de 360 graus com alto-falante de 1,73 polegada e 15 W",
+      "Sensor de temperatura e detecção de movimento por ultrassom",
+      "Multi-room: toca a mesma música em vários Echo ao mesmo tempo",
+      "Nota 4,8 no Mercado Livre, com quase 200 mil avaliações"
+    ],
+    "slug": "echo-dot-5-geracao",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "Amazon Echo Dot 5th Gen (B09B94RL1R), linha Dot"
+      },
+      {
+        "rotulo": "Assistente",
+        "valor": "Alexa, em português"
+      },
+      {
+        "rotulo": "Alto-falante",
+        "valor": "1,73 polegada, 15 W, som de 360°"
+      },
+      {
+        "rotulo": "Sensores",
+        "valor": "Temperatura e detecção de movimento por ultrassom"
+      },
+      {
+        "rotulo": "Conexões",
+        "valor": "Wi-Fi 2.4/5 GHz e Bluetooth; multi-room"
+      },
+      {
+        "rotulo": "Câmera",
+        "valor": "Não tem"
+      },
+      {
+        "rotulo": "Tela",
+        "valor": "Não tem tela de exibição"
+      },
+      {
+        "rotulo": "Alimentação",
+        "valor": "Corrente elétrica, bivolt 127/220 V; sem bateria"
+      },
+      {
+        "rotulo": "Dimensões e peso",
+        "valor": "10 x 10 x 10 cm; 304 g"
+      },
+      {
+        "rotulo": "Cor",
+        "valor": "Preto"
+      },
+      {
+        "rotulo": "Preço",
+        "valor": "R$ 439, melhor preço verificado em 09/12/2026; 18x de R$ 29,02 no cartão"
+      }
+    ],
+    "totalAvaliacoesML": 198392,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/p/MLB19795010",
+    "vendidos": "+100 mil vendidos",
+    "veredito": "O Echo Dot 5 é a Alexa que virou padrão no Brasil por um motivo simples: ele faz tudo o que a maioria precisa, música, rotinas, controle da casa e respostas rápidas, em um formato pequeno e por um preço que cabe no bolso. Ele não tem tela nem bateria, e o som é modesto para festa. Para a primeira Alexa da casa, continua sendo a compra mais segura da categoria."
   }
 ]
