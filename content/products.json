@@ -1415,5 +1415,431 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/p/MLB19795010",
     "vendidos": "+100 mil vendidos",
     "veredito": "O Echo Dot 5 é a Alexa que virou padrão no Brasil por um motivo simples: ele faz tudo o que a maioria precisa, música, rotinas, controle da casa e respostas rápidas, em um formato pequeno e por um preço que cabe no bolso. Ele não tem tela nem bateria, e o som é modesto para festa. Para a primeira Alexa da casa, continua sendo a compra mais segura da categoria."
+  },
+  {
+    "atualizadoEm": "2026-12-11",
+    "avaliacaoML": 4.9,
+    "categoria": "TVs",
+    "comparativo": {
+      "colunas": [
+        "Philco P43VIK 43\"",
+        "TCL 43S5K 43\""
+      ],
+      "linhas": [
+        {
+          "a": "R$ 1.599 no Pix (11/12/2026)",
+          "b": "R$ 1.649 (11/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "LED Full HD, 60 Hz",
+          "b": "QLED Full HD",
+          "rotulo": "Tela"
+        },
+        {
+          "a": "Roku TV",
+          "b": "Google TV",
+          "rotulo": "Sistema"
+        },
+        {
+          "a": "Não",
+          "b": "Sim",
+          "rotulo": "Bluetooth"
+        },
+        {
+          "a": "3 HDMI e 2 USB",
+          "b": "2 HDMI e 1 USB",
+          "rotulo": "Entradas"
+        },
+        {
+          "a": "4,9 com 11.541 avaliações",
+          "b": "4,8 com 16.113 avaliações",
+          "rotulo": "Avaliação no ML"
+        }
+      ],
+      "resumo": "A TCL leva a tela QLED, o Google TV e o Bluetooth. A Philco devolve com preço menor no Pix, mais entradas HDMI e USB e nota um pouco maior. Para quarto e sala pequena, a Philco resolve bem gastando menos.",
+      "titulo": "Philco P43VIK vs TCL 43S5K"
+    },
+    "contras": [
+      "Resolução Full HD, não 4K, então não é a TV para quem faz questão de 4K",
+      "Sem Bluetooth, o que limita fone e caixa de som sem fio direto na TV",
+      "Tela de 60 Hz, padrão da faixa, sem os 120 Hz das TVs mais caras",
+      "O preço de R$ 1.599 é no Pix, no cartão o parcelado sai mais caro no total"
+    ],
+    "dataPublicacao": "2026-12-11",
+    "descricaoCurta": "Smart TV de 43 polegadas com Roku, Full HD e HDR por R$ 1.599 no Pix, com nota 4,9 e mais de 10 mil vendidos no Mercado Livre.",
+    "faq": [
+      {
+        "pergunta": "A Philco P43VIK é 4K?",
+        "resposta": "Não. Ela é Full HD, com resolução de 1920 x 1080. Para 43 polegadas em quarto ou sala pequena, o Full HD dá conta, mas quem quer 4K precisa olhar outro modelo."
+      },
+      {
+        "pergunta": "A Philco P43VIK tem Bluetooth?",
+        "resposta": "Não, a ficha do anúncio informa que ela não tem Bluetooth. Ela tem Wi-Fi, cabo de rede, 3 entradas HDMI e 2 USB."
+      },
+      {
+        "pergunta": "Dá para assistir Netflix e YouTube na Philco P43VIK?",
+        "resposta": "Sim. Ela é Smart TV com sistema Roku TV e Wi-Fi, então roda os aplicativos de streaming direto na TV, sem precisar de aparelho extra."
+      },
+      {
+        "pergunta": "A Philco P43VIK é bivolt?",
+        "resposta": "Sim, a voltagem informada no anúncio é 110/220, ou seja, bivolt. O consumo informado é de 75 W."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_871310-MLA99931859553_112025-F.webp",
+    "imagemAlt": "Smart TV Philco P43VIK de 43 polegadas com Roku",
+    "linkAfiliado": "https://meli.la/1ipNm5D",
+    "marca": "Philco",
+    "nome": "Smart TV Philco 43\" P43VIK Roku LED Full HD HDR",
+    "nota": 8.4,
+    "palavrasChave": [
+      "smart tv philco 43",
+      "philco p43vik",
+      "tv 43 polegadas barata",
+      "smart tv roku",
+      "philco p43vik preço"
+    ],
+    "paraQuem": "Para quem quer uma TV de 43 polegadas para quarto, sala pequena ou escritório, com streaming direto no Roku e preço abaixo das TVs 4K; para quem liga videogame, TV box e pendrive ao mesmo tempo, porque são 3 HDMI e 2 USB.",
+    "paraQuemNao": "Para quem faz questão de resolução 4K ou de tela de 120 Hz para jogos, e para quem quer conectar fone Bluetooth direto na TV, porque ela não tem Bluetooth.",
+    "precoAntigoBRL": 1799,
+    "precoBRL": 1599,
+    "precoVerificadoEm": "2026-12-11",
+    "pros": [
+      "Roku TV simples de usar, com os aplicativos de streaming direto na TV",
+      "3 entradas HDMI e 2 USB, mais que muita TV da mesma faixa",
+      "Nota 4,9 no Mercado Livre, com 11.541 avaliações e mais de 10 mil vendidos",
+      "Som de 20 W com Dolby Audio, acima do básico para o tamanho",
+      "Bivolt e leve, com 6,5 kg, fácil de instalar na parede ou no móvel"
+    ],
+    "slug": "smart-tv-philco-43-p43vik",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "Philco P43VIK, linha Philco Roku TV, ano de lançamento 2025"
+      },
+      {
+        "rotulo": "Tela",
+        "valor": "43 polegadas, LED, Full HD 1920 x 1080, 60 Hz, HDR"
+      },
+      {
+        "rotulo": "Sistema",
+        "valor": "Roku TV, com Wi-Fi e entrada para cabo de rede"
+      },
+      {
+        "rotulo": "Bluetooth",
+        "valor": "Não tem"
+      },
+      {
+        "rotulo": "Entradas",
+        "valor": "3 HDMI, 2 USB, Ethernet, saída de áudio digital e entrada de áudio e vídeo"
+      },
+      {
+        "rotulo": "Som",
+        "valor": "Alto-falantes de 20 W com Dolby Audio"
+      },
+      {
+        "rotulo": "Dimensões e peso",
+        "valor": "95,5 x 8,9 x 55,9 cm; 6,5 kg"
+      },
+      {
+        "rotulo": "Energia",
+        "valor": "Bivolt 110/220, consumo de 75 W"
+      },
+      {
+        "rotulo": "Na caixa",
+        "valor": "Controle remoto, manual, cabo de força e pés da TV"
+      },
+      {
+        "rotulo": "Preço no Pix",
+        "valor": "R$ 1.599 (verificado em 11/12/2026); 12x de R$ 148,25 sem juros no cartão Mercado Pago"
+      }
+    ],
+    "totalAvaliacoesML": 11541,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/smart-tv-43-philco-p43vik-roku-led-dolby-audio-wi-fi-hdmi-hdr-full-hd-110220v/p/MLB63040715",
+    "vendidos": "+10 mil vendidos",
+    "veredito": "A P43VIK é a TV de entrada que acerta no uso real: 43 polegadas, Roku fácil de mexer, entradas de sobra e um preço no Pix abaixo das rivais 4K. Ela não é 4K e não tem Bluetooth, e é bom saber disso antes. Para quarto, sala pequena e streaming do dia a dia, pelo preço verificado, é uma compra bem redonda."
+  },
+  {
+    "atualizadoEm": "2026-12-11",
+    "avaliacaoML": 4.9,
+    "categoria": "Controles para videogame",
+    "comparativo": {
+      "colunas": [
+        "DualSense Midnight Black",
+        "DualSense Branco"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 428 (11/12/2026)",
+          "b": "R$ 474,90 no Pix (11/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "Preto Midnight Black",
+          "b": "Branco",
+          "rotulo": "Cor"
+        },
+        {
+          "a": "CFI-ZCT1",
+          "b": "CFI-ZCT1W",
+          "rotulo": "Modelo na ficha"
+        },
+        {
+          "a": "1º Mais vendido em Joysticks",
+          "b": "2º Mais vendido em Joysticks",
+          "rotulo": "Selo no ML"
+        },
+        {
+          "a": "4,9 com 75.165 avaliações",
+          "b": "4,9 com 38.858 avaliações",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "Mais de 100 mil",
+          "b": "Mais de 100 mil",
+          "rotulo": "Vendidos"
+        }
+      ],
+      "resumo": "É o mesmo controle DualSense, muda a cor e o vendedor. O preto estava mais barato na verificação, e o branco era vendido pela loja oficial PlayStation. Escolha pela cor e confira o vendedor antes de fechar.",
+      "titulo": "DualSense Midnight Black vs DualSense Branco"
+    },
+    "contras": [
+      "A oferta mais barata verificada não era da loja oficial PlayStation, então vale conferir vendedor e garantia antes de fechar",
+      "Acessórios incluídos listados no anúncio: só o manual",
+      "Sem função turbo, segundo a ficha do anúncio",
+      "Bateria interna de 1.560 mAh, sem pilha removível para trocar na hora"
+    ],
+    "dataPublicacao": "2026-12-11",
+    "descricaoCurta": "O controle mais vendido do Mercado Livre: o DualSense original do PS5 na cor Midnight Black, com nota 4,9 e mais de 100 mil vendidos.",
+    "faq": [
+      {
+        "pergunta": "O DualSense Midnight Black é o controle original do PS5?",
+        "resposta": "Sim, é o controle sem fio da Sony para PlayStation 5, modelo CFI-ZCT1, linha DualSense, na cor preta Midnight Black."
+      },
+      {
+        "pergunta": "O DualSense funciona sem fio?",
+        "resposta": "Sim. Ele conecta por Bluetooth e também por USB-C, segundo a ficha do anúncio."
+      },
+      {
+        "pergunta": "Qual a diferença do DualSense preto para o branco?",
+        "resposta": "A cor e o vendedor da oferta. Na verificação de 11/12/2026, o preto estava R$ 428 e o branco, na loja oficial PlayStation, estava R$ 474,90 no Pix. Os dois têm nota 4,9 e mais de 100 mil vendidos."
+      },
+      {
+        "pergunta": "O DualSense tem vibração e sensor de movimento?",
+        "resposta": "Sim. A ficha do anúncio informa sistema de vibração, detecção de movimento e luz LED."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_966858-MLA54945798257_042023-F.webp",
+    "imagemAlt": "Controle sem fio Sony DualSense do PlayStation 5 na cor Midnight Black",
+    "linkAfiliado": "https://meli.la/215Fjiz",
+    "marca": "Sony PlayStation",
+    "nome": "Controle Sem Fio Sony DualSense PS5 Midnight Black",
+    "nota": 9.0,
+    "palavrasChave": [
+      "dualsense midnight black",
+      "controle ps5 preto",
+      "dualsense preço",
+      "controle playstation 5 original",
+      "dualsense mercado livre"
+    ],
+    "paraQuem": "Para quem tem PS5 e quer um segundo controle para jogar de dois ou repor o que veio no console; para quem prefere a cor preta, que disfarça mais o uso do dia a dia.",
+    "paraQuemNao": "Para quem só compra na loja oficial, porque a oferta mais barata verificada era de outro vendedor e a opção da loja oficial PlayStation custava R$ 474,90 no Pix; para quem quer função turbo, que ele não tem.",
+    "precoAntigoBRL": null,
+    "precoBRL": 428,
+    "precoVerificadoEm": "2026-12-11",
+    "pros": [
+      "Controle original da Sony para PS5, com vibração e detecção de movimento",
+      "1º mais vendido em Joysticks no Mercado Livre, com mais de 100 mil vendidos",
+      "Nota 4,9, com 75.165 avaliações",
+      "Sem fio, com Bluetooth e USB-C",
+      "Cor Midnight Black, que combina com qualquer setup e disfarça marcas de uso"
+    ],
+    "slug": "controle-dualsense-ps5-midnight-black",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "Sony DualSense CFI-ZCT1, cor Midnight Black"
+      },
+      {
+        "rotulo": "Compatibilidade",
+        "valor": "PlayStation 5, segundo a ficha do anúncio"
+      },
+      {
+        "rotulo": "Conexão",
+        "valor": "Sem fio, Bluetooth e USB-C"
+      },
+      {
+        "rotulo": "Recursos",
+        "valor": "Vibração, detecção de movimento e luz LED; sem função turbo"
+      },
+      {
+        "rotulo": "Botões",
+        "valor": "14 botões de ação e 5 botões de comando"
+      },
+      {
+        "rotulo": "Bateria",
+        "valor": "Interna de íon de lítio, 1.560 mAh"
+      },
+      {
+        "rotulo": "Peso",
+        "valor": "280 g"
+      },
+      {
+        "rotulo": "Na caixa",
+        "valor": "Manual, segundo o anúncio"
+      },
+      {
+        "rotulo": "Preço",
+        "valor": "R$ 428 (verificado em 11/12/2026); 14x de R$ 30,57 sem juros no cartão Mercado Pago"
+      }
+    ],
+    "totalAvaliacoesML": 75165,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto/p/MLB18010993",
+    "vendidos": "+100 mil vendidos",
+    "veredito": "O DualSense preto é o controle que a maioria dos donos de PS5 acaba comprando como segundo controle, e os números mostram isso: mais de 100 mil vendidos e nota 4,9. O cuidado é só um, conferir o vendedor, porque a oferta mais barata verificada não era da loja oficial. Feito isso, pelo preço verificado, é a escolha segura para jogar de dois."
+  },
+  {
+    "atualizadoEm": "2026-12-11",
+    "avaliacaoML": 4.9,
+    "categoria": "Câmeras de segurança",
+    "comparativo": {
+      "colunas": [
+        "Tapo C200",
+        "Tapo C210"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 143,89 no Pix (11/12/2026)",
+          "b": "R$ 191,43 no Pix (11/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "Full HD 1080p, 2 MP",
+          "b": "2K, 3 MP",
+          "rotulo": "Resolução"
+        },
+        {
+          "a": "360 graus, motorizada",
+          "b": "360 graus, motorizada",
+          "rotulo": "Rotação"
+        },
+        {
+          "a": "Até 9 m",
+          "b": "Até 9 m",
+          "rotulo": "Visão noturna"
+        },
+        {
+          "a": "Não citada na ficha",
+          "b": "Sim, detecção de choro",
+          "rotulo": "Detecção de choro de bebê"
+        },
+        {
+          "a": "4,9 com 105.986 avaliações",
+          "b": "4,9 com 20.541 avaliações",
+          "rotulo": "Avaliação no ML"
+        }
+      ],
+      "resumo": "A C210 entrega imagem 2K e detecção de choro, e custa mais. A C200 entrega o essencial, Full HD, rotação de 360 graus e visão noturna, por bem menos. Para vigiar a casa e usar como babá eletrônica, a C200 segue sendo o melhor custo.",
+      "titulo": "Tapo C200 vs Tapo C210"
+    },
+    "contras": [
+      "Uso interno, segundo a ficha, então não é câmera para área externa descoberta",
+      "Wi-Fi só de 2,4 GHz, sem banda de 5 GHz",
+      "Para gravar no local precisa de cartão microSD, vendido à parte",
+      "Resolução Full HD, abaixo dos 2K da Tapo C210",
+      "Funciona ligada na tomada, sem bateria"
+    ],
+    "dataPublicacao": "2026-12-11",
+    "descricaoCurta": "A câmera interna que mais vende no Brasil: Full HD, rotação de 360 graus, visão noturna e nota 4,9, por R$ 143,89 no Pix.",
+    "faq": [
+      {
+        "pergunta": "A Tapo C200 gira 360 graus?",
+        "resposta": "Sim. Ela é motorizada, com ângulo de visão de 360 graus, então dá para girar a câmera pelo aplicativo e acompanhar o ambiente todo."
+      },
+      {
+        "pergunta": "A Tapo C200 funciona como babá eletrônica?",
+        "resposta": "Sim, a ficha do anúncio lista a função de babá eletrônica, com microfone e sensor de movimento. A detecção de choro de bebê aparece na ficha da C210, não na da C200."
+      },
+      {
+        "pergunta": "A Tapo C200 grava sem internet?",
+        "resposta": "Ela aceita cartão microSD de até 512 GB para gravar no local. O cartão é vendido à parte e o acesso pelo celular usa o Wi-Fi da casa."
+      },
+      {
+        "pergunta": "A Tapo C200 pode ficar do lado de fora de casa?",
+        "resposta": "A ficha informa uso interno, com montagem em teto ou parede. Para área externa descoberta, procure um modelo feito para isso."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_611925-MLA100016831743_122025-F.webp",
+    "imagemAlt": "Câmera de segurança Wi-Fi TP-Link Tapo C200 branca",
+    "linkAfiliado": "https://meli.la/1jfm5NQ",
+    "marca": "TP-Link",
+    "nome": "Câmera de Segurança Wi-Fi TP-Link Tapo C200 Full HD 360°",
+    "nota": 8.7,
+    "palavrasChave": [
+      "tapo c200",
+      "câmera tp-link tapo c200 preço",
+      "câmera de segurança wifi barata",
+      "babá eletrônica wifi",
+      "tapo c200 mercado livre"
+    ],
+    "paraQuem": "Para quem quer vigiar a casa, o quarto do bebê ou o pet pelo celular gastando pouco; para quem quer uma câmera que gira e cobre o ambiente todo sem precisar de duas ou três câmeras fixas.",
+    "paraQuemNao": "Para quem precisa de câmera externa, porque o uso dela é interno; para quem quer a imagem mais nítida da linha, porque a C210 grava em 2K; para quem não tem tomada perto do ponto de instalação, porque ela não tem bateria.",
+    "precoAntigoBRL": 199,
+    "precoBRL": 143.89,
+    "precoVerificadoEm": "2026-12-11",
+    "pros": [
+      "Rotação motorizada de 360 graus, cobre o ambiente todo com uma câmera só",
+      "Nota 4,9 no Mercado Livre, com 105.986 avaliações e mais de 100 mil vendidos",
+      "Visão noturna de até 9 m e sensor de movimento",
+      "Microfone e função de babá eletrônica",
+      "Aceita microSD de até 512 GB para gravar no local"
+    ],
+    "slug": "tp-link-tapo-c200",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "TP-Link Tapo C200, cor branca"
+      },
+      {
+        "rotulo": "Resolução",
+        "valor": "Full HD 1080p, 2 MP"
+      },
+      {
+        "rotulo": "Rotação",
+        "valor": "Motorizada, ângulo de visão de 360 graus"
+      },
+      {
+        "rotulo": "Visão noturna",
+        "valor": "Sim, alcance de até 9 m"
+      },
+      {
+        "rotulo": "Conexão",
+        "valor": "Wi-Fi de 2,4 GHz"
+      },
+      {
+        "rotulo": "Recursos",
+        "valor": "Microfone, sensor de movimento e função de babá eletrônica"
+      },
+      {
+        "rotulo": "Armazenamento",
+        "valor": "Cartão microSD de até 512 GB, vendido à parte"
+      },
+      {
+        "rotulo": "Instalação",
+        "valor": "Uso interno, teto ou parede; suporte e parafusos inclusos"
+      },
+      {
+        "rotulo": "Dimensões e peso",
+        "valor": "8,5 x 8,5 x 11,7 cm; 200 g"
+      },
+      {
+        "rotulo": "Preço no Pix",
+        "valor": "R$ 143,89 (verificado em 11/12/2026); 8x de R$ 23,98 sem juros no cartão Mercado Pago"
+      }
+    ],
+    "totalAvaliacoesML": 105986,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/tp-link-tapo-c200-camera-de-seguranca-wifi-1080p-360-pantilt/p/MLB18593981",
+    "vendidos": "+100 mil vendidos",
+    "veredito": "A Tapo C200 virou a câmera interna padrão do Brasil porque entrega o que a maioria precisa por pouco dinheiro: gira 360 graus, enxerga no escuro, avisa movimento e funciona como babá eletrônica. Ela é só para uso interno e grava em Full HD, não em 2K. Pelo preço no Pix, para casa, quarto do bebê e pet, é difícil achar algo tão completo."
   }
 ]
