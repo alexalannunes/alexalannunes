@@ -9,6 +9,7 @@ type Props = {
   label?: ReactNode;
   className?: string;
   variant?: "solid" | "outline";
+  href?: string;
 };
 
 export function WhatsAppCta({
@@ -16,9 +17,10 @@ export function WhatsAppCta({
   label = "Vamos conversar",
   className = "",
   variant = "solid",
+  href = WHATSAPP_URL,
 }: Props) {
   const base =
-    "group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-all duration-200";
+    "group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-all duration-300";
 
   const styles =
     variant === "solid"
@@ -27,7 +29,7 @@ export function WhatsAppCta({
 
   return (
     <a
-      href={WHATSAPP_URL}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
       onClick={() =>
@@ -35,7 +37,7 @@ export function WhatsAppCta({
       }
       className={`${base} ${styles} ${className}`}
     >
-      <BrandIcon name="whatsapp" className="h-4 w-4" />
+      <BrandIcon name="whatsapp" className="h-4 w-4 transition-transform duration-300 group-hover:scale-110" />
       {label}
     </a>
   );
