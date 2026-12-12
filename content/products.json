@@ -1993,5 +1993,153 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/power-bank-basike-20000mah-preto-carga-rapida-225w-para-iphone-e-samsung-com-cabos-embutidos-e-display/p/MLB50592250?pdp_filters=item_id:MLB6306405776",
     "vendidos": "+50 mil vendidos",
     "veredito": "O Basike de 20.000 mAh virou o power bank mais vendido da categoria porque junta o que a maioria procura: capacidade grande, carga rápida anunciada de 22.5W, display e um preço bem abaixo dos modelos de marca premium. Ele não carrega sem fio e o anúncio traz divergências sobre os cabos e o número de portas, então vale conferir esses pontos antes de comprar. Fora isso, para viagem, rua e emergência, é uma compra bem redonda pelo preço."
+  },
+  {
+    "atualizadoEm": "2026-12-12",
+    "avaliacaoML": 4.9,
+    "categoria": "SSDs",
+    "comparativo": {
+      "colunas": [
+        "Kingston NV3 500 GB",
+        "Kingston NV2 500 GB"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 698 no link verificado (12/12/2026)",
+          "b": "R$ 751,11 (12/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "5.000 MB/s",
+          "b": "3.500 MB/s",
+          "rotulo": "Leitura máxima"
+        },
+        {
+          "a": "3.000 MB/s",
+          "b": "2.800 MB/s",
+          "rotulo": "Gravação máxima"
+        },
+        {
+          "a": "4,9 com 6.252 opiniões",
+          "b": "4,9 com 7.887 opiniões",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "+10 mil vendidos, 4º em HDs e SSDs",
+          "b": "+10 mil vendidos, 20º em HDs e SSDs Kingston",
+          "rotulo": "Vendidos e selo"
+        },
+        {
+          "a": "Não, segundo a ficha",
+          "b": "Sim, segundo a ficha",
+          "rotulo": "Adequado para RAID"
+        }
+      ],
+      "resumo": "Os dois têm 500 GB, formato M.2 2280, nota 4,9 e mais de 10 mil vendidos. O NV3 lê e grava mais rápido e apareceu mais barato na verificação de 12/12/2026, então para a maioria das pessoas ele é a compra mais redonda dos dois.",
+      "titulo": "Kingston NV3 500 GB vs Kingston NV2 500 GB"
+    },
+    "contras": [
+      "Não acompanha dissipador de calor, e a ficha informa que ele não tem dissipador",
+      "A garantia não estava informada em texto no anúncio verificado",
+      "O preço varia bastante entre vendedores: R$ 698 no link verificado, R$ 755 no anúncio principal aberto e ofertas a partir de R$ 647,38",
+      "A ficha lista sistemas suportados de forma estreita, com Windows 10 Pro, Chrome OS, Linux e MacOS, sem citar o Windows 11",
+      "Sem acessórios na caixa, segundo a ficha do anúncio"
+    ],
+    "dataPublicacao": "2026-12-12",
+    "descricaoCurta": "O SSD NVMe mais vendido da Kingston no Mercado Livre: 500 GB, leitura de até 5.000 MB/s e formato M.2 2280 por R$ 698 no link verificado em 12/12/2026.",
+    "faq": [
+      {
+        "pergunta": "O Kingston NV3 de 500 GB serve no meu notebook?",
+        "resposta": "Ele é um SSD interno M.2 2280 com interface NVMe PCIe 4.0, e o anúncio destaca que é adequado para notebook. Antes de comprar, confira se o seu notebook tem slot M.2 2280 livre e suporte a NVMe, porque nem todo modelo antigo aceita esse formato."
+      },
+      {
+        "pergunta": "Qual a diferença do Kingston NV3 para o NV2?",
+        "resposta": "Na ficha dos anúncios verificados em 12/12/2026, o NV3 lê até 5.000 MB/s e grava até 3.000 MB/s, contra 3.500 MB/s e 2.800 MB/s do NV2. Os dois têm 500 GB, formato M.2 2280 e nota 4,9 no Mercado Livre."
+      },
+      {
+        "pergunta": "O Kingston NV3 vem com dissipador de calor?",
+        "resposta": "Não. A ficha do anúncio informa que ele não tem dissipador e não inclui acessórios. Se o seu uso esquenta muito o SSD, vale considerar um dissipador vendido à parte."
+      },
+      {
+        "pergunta": "Por que o preço do NV3 muda de um anúncio para outro?",
+        "resposta": "Porque vários vendedores anunciam o mesmo modelo. Em 12/12/2026, o link verificado mostrava R$ 698 em 15x de R$ 46,53 sem juros com cartão Mercado Pago, o anúncio principal aberto mostrava R$ 755 e havia ofertas a partir de R$ 647,38. Confira o vendedor e o valor final antes de fechar."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_619875-MLA100020191169_122025-F.webp",
+    "imagemAlt": "SSD Kingston NV3 de 500 GB em formato M.2 2280",
+    "linkAfiliado": "https://meli.la/1L2cStj",
+    "marca": "Kingston",
+    "nome": "SSD Kingston NV3 500 GB M.2 2280 NVMe PCIe 4.0",
+    "nota": 8.6,
+    "palavrasChave": [
+      "ssd kingston nv3 500gb",
+      "kingston nv3 preço",
+      "ssd nvme 500gb mais vendido",
+      "ssd m.2 2280 pcie 4.0",
+      "kingston nv3 mercado livre"
+    ],
+    "paraQuem": "Para quem quer deixar o PC ou o notebook mais rápido com um SSD NVMe de marca conhecida; para quem trabalha, estuda ou joga e precisa de 500 GB para sistema, programas e jogos; para quem tem slot M.2 2280 livre e quer uma opção com nota alta e muitas vendas.",
+    "paraQuemNao": "Para quem precisa de mais de 500 GB, porque a capacidade dele é essa; para quem o computador só aceita SSD SATA de 2,5 polegadas, porque o formato aqui é M.2 2280 NVMe; para quem quer dissipador já incluso, porque ele não acompanha.",
+    "precoAntigoBRL": null,
+    "precoBRL": 698,
+    "precoVerificadoEm": "2026-12-12",
+    "pros": [
+      "Leitura de até 5.000 MB/s e gravação de até 3.000 MB/s, segundo a ficha do anúncio",
+      "Selo de mais vendido, em 4º lugar em HDs e SSDs na verificação de 12/12/2026",
+      "Nota 4,9 no Mercado Livre, com 6.252 opiniões e mais de 10 mil vendidos",
+      "Formato M.2 2280, o padrão mais comum em notebooks e placas atuais",
+      "Tecnologia 3D NAND e peso de só 7 g"
+    ],
+    "slug": "ssd-kingston-nv3-500gb",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "Kingston NV3 SNV3S/500G"
+      },
+      {
+        "rotulo": "Capacidade",
+        "valor": "500 GB"
+      },
+      {
+        "rotulo": "Formato",
+        "valor": "M.2 2280, SSD interno"
+      },
+      {
+        "rotulo": "Interface",
+        "valor": "NVMe PCIe 4.0 x4"
+      },
+      {
+        "rotulo": "Velocidades",
+        "valor": "Leitura de até 5.000 MB/s e gravação de até 3.000 MB/s"
+      },
+      {
+        "rotulo": "Tecnologia",
+        "valor": "3D NAND"
+      },
+      {
+        "rotulo": "Dissipador",
+        "valor": "Não acompanha dissipador de calor"
+      },
+      {
+        "rotulo": "Sistemas listados na ficha",
+        "valor": "Chrome OS, Linux, MacOS e Windows 10 Pro"
+      },
+      {
+        "rotulo": "Dimensões e peso",
+        "valor": "8 x 2,2 x 0,23 cm; 7 g"
+      },
+      {
+        "rotulo": "Cor",
+        "valor": "Azul-aço"
+      },
+      {
+        "rotulo": "Preço verificado",
+        "valor": "R$ 698 em 15x de R$ 46,53 sem juros com cartão Mercado Pago no link verificado em 12/12/2026; o anúncio principal aberto mostrava R$ 755 e havia ofertas a partir de R$ 647,38. O anúncio não rotula o valor como preço no Pix"
+      }
+    ],
+    "totalAvaliacoesML": 6252,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/ssd-kingston-nv3-500gb-m2-2280-nvme-pcie-40-5000mbs/p/MLB39410080",
+    "vendidos": "+10 mil vendidos",
+    "veredito": "O NV3 é o SSD de 500 GB que faz sentido para a maioria: rápido no papel, com leitura de até 5.000 MB/s, nota 4,9 e o selo de mais vendido no Mercado Livre. Ele não traz dissipador e o preço muda conforme o vendedor, então confira o valor final antes de fechar. Com o preço perto dos R$ 698 verificados em 12/12/2026, ele entrega mais que o NV2 custando o mesmo ou menos."
   }
 ]
