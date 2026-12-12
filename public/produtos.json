@@ -1841,5 +1841,157 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/tp-link-tapo-c200-camera-de-seguranca-wifi-1080p-360-pantilt/p/MLB18593981",
     "vendidos": "+100 mil vendidos",
     "veredito": "A Tapo C200 virou a câmera interna padrão do Brasil porque entrega o que a maioria precisa por pouco dinheiro: gira 360 graus, enxerga no escuro, avisa movimento e funciona como babá eletrônica. Ela é só para uso interno e grava em Full HD, não em 2K. Pelo preço no Pix, para casa, quarto do bebê e pet, é difícil achar algo tão completo."
+  },
+  {
+    "atualizadoEm": "2026-12-12",
+    "avaliacaoML": 4.8,
+    "categoria": "Power banks",
+    "comparativo": {
+      "colunas": [
+        "Basike 20000mAh 22.5W",
+        "i2GO Turbo 20000mAh 20W"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 144,96 (12/12/2026)",
+          "b": "R$ 169,90 (12/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "4,8 com 22.558 avaliações",
+          "b": "4,9 com 9.303 avaliações",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "+50 mil vendidos",
+          "b": "+10 mil vendidos",
+          "rotulo": "Vendidos"
+        },
+        {
+          "a": "20.000 mAh",
+          "b": "20.000 mAh",
+          "rotulo": "Capacidade"
+        },
+        {
+          "a": "22.5W, segundo o título do anúncio",
+          "b": "20W, segundo o título do anúncio",
+          "rotulo": "Potência"
+        },
+        {
+          "a": "Sim, display LED",
+          "b": "Sim, display digital",
+          "rotulo": "Display"
+        }
+      ],
+      "resumo": "Os dois têm 20.000 mAh e display. O i2GO tem nota um pouco maior e custa mais. O Basike custa menos, vende bem mais e anuncia potência maior, então para quem quer capacidade grande gastando pouco, ele leva vantagem.",
+      "titulo": "Basike 20000mAh vs i2GO Turbo 20000mAh"
+    },
+    "contras": [
+      "O título diz que tem cabos embutidos, mas a ficha técnica informa que não inclui cabo",
+      "Os destaques falam em carregar até 4 aparelhos ao mesmo tempo, mas a ficha lista 3 portas de carga",
+      "Sem carregamento sem fio",
+      "Tamanho de 15 x 7 x 3 cm, então pesa e ocupa espaço no bolso",
+      "O anúncio não rotula o preço de R$ 144,96 como preço no Pix"
+    ],
+    "dataPublicacao": "2026-12-12",
+    "descricaoCurta": "O power bank mais vendido da categoria no Mercado Livre: 20.000 mAh, carga rápida de 22.5W e display LED por R$ 144,96.",
+    "faq": [
+      {
+        "pergunta": "Quantas cargas o power bank Basike de 20000mAh faz?",
+        "resposta": "A capacidade anunciada é de 20.000 mAh. Na prática, o número de cargas depende da bateria do seu celular e das perdas naturais do carregamento, então conte com algumas cargas completas em um celular comum."
+      },
+      {
+        "pergunta": "O power bank Basike carrega iPhone e Samsung?",
+        "resposta": "Sim. O título cita iPhone e Samsung, e a ficha técnica também lista Motorola entre as marcas compatíveis."
+      },
+      {
+        "pergunta": "O Basike 20000mAh vem com cabos embutidos?",
+        "resposta": "O título do anúncio diz que sim, mas a ficha técnica do mesmo anúncio informa que não inclui cabo. Vale conferir com o vendedor antes de fechar a compra, porque os dois dados aparecem no anúncio."
+      },
+      {
+        "pergunta": "Ele carrega sem fio?",
+        "resposta": "Não. A ficha técnica informa que não é carregador sem fio, então o carregamento é por cabo, com conector USB-C."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_719636-MLA99381510294_112025-O.webp",
+    "imagemAlt": "Power bank Basike de 20000mAh preto com display",
+    "linkAfiliado": "https://meli.la/1j7FrUj",
+    "marca": "Basike",
+    "nome": "Power Bank Basike 20000mAh Preto Carga Rápida 22.5W com Display",
+    "nota": 8.5,
+    "palavrasChave": [
+      "power bank basike 20000mah",
+      "power bank 20000mah preço",
+      "carregador portátil mais vendido",
+      "power bank carga rápida 22.5w",
+      "basike 20000mah mercado livre"
+    ],
+    "paraQuem": "Para quem passa o dia fora de casa, viaja ou trabalha na rua e precisa de bateria reserva para o celular; para quem quer capacidade grande, display para acompanhar a carga e preço baixo.",
+    "paraQuemNao": "Para quem quer carregamento sem fio, porque ele carrega só por cabo; para quem prefere um power bank pequeno de bolso, porque 20.000 mAh ocupam espaço; para quem faz questão de marca premium com suporte mais conhecido.",
+    "precoAntigoBRL": 213.88,
+    "precoBRL": 144.96,
+    "precoVerificadoEm": "2026-12-12",
+    "pros": [
+      "Capacidade de 20.000 mAh, boa para vários dias de uso moderado",
+      "Carga rápida de 22.5W anunciada, com tecnologia QC",
+      "Display LED para acompanhar o nível da bateria",
+      "Selo de mais vendido e primeiro lugar em Carregadores no anúncio",
+      "Nota 4,8 no Mercado Livre, com 22.558 avaliações e mais de 50 mil vendidos"
+    ],
+    "slug": "power-bank-basike-20000mah",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "Basike Ba-POW079, cor preta"
+      },
+      {
+        "rotulo": "Capacidade",
+        "valor": "20.000 mAh, segundo o título e os destaques do anúncio"
+      },
+      {
+        "rotulo": "Potência",
+        "valor": "22.5W com tecnologia QC, segundo os destaques do anúncio"
+      },
+      {
+        "rotulo": "Display",
+        "valor": "Sim, display LED"
+      },
+      {
+        "rotulo": "Conector",
+        "valor": "USB-C; 3 portas de carga segundo a ficha técnica"
+      },
+      {
+        "rotulo": "Bateria",
+        "valor": "Íon de lítio, com proteção contra sobrecarga"
+      },
+      {
+        "rotulo": "Voltagem de saída",
+        "valor": "5/12V"
+      },
+      {
+        "rotulo": "Compatibilidade",
+        "valor": "Samsung, Motorola e iPhone, segundo a ficha técnica"
+      },
+      {
+        "rotulo": "Carregamento sem fio",
+        "valor": "Não"
+      },
+      {
+        "rotulo": "Dimensões",
+        "valor": "15 x 7 x 3 cm, segundo os destaques do anúncio"
+      },
+      {
+        "rotulo": "Homologação",
+        "valor": "Anatel 15772515167"
+      },
+      {
+        "rotulo": "Preço verificado",
+        "valor": "R$ 144,96 em 12/12/2026, sem rótulo de preço no Pix no anúncio; em 18x de R$ 9,79 com cartão Mercado Pago"
+      }
+    ],
+    "totalAvaliacoesML": 22558,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/power-bank-basike-20000mah-preto-carga-rapida-225w-para-iphone-e-samsung-com-cabos-embutidos-e-display/p/MLB50592250?pdp_filters=item_id:MLB6306405776",
+    "vendidos": "+50 mil vendidos",
+    "veredito": "O Basike de 20.000 mAh virou o power bank mais vendido da categoria porque junta o que a maioria procura: capacidade grande, carga rápida anunciada de 22.5W, display e um preço bem abaixo dos modelos de marca premium. Ele não carrega sem fio e o anúncio traz divergências sobre os cabos e o número de portas, então vale conferir esses pontos antes de comprar. Fora isso, para viagem, rua e emergência, é uma compra bem redonda pelo preço."
   }
 ]
