@@ -2890,5 +2890,149 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/impressora-multifuncional-cor-epson-ecotank-l3250/p/MLB34229008",
     "vendidos": "+250 mil vendidos",
     "veredito": "A L3250 é a impressora que a maioria compra quando quer tanque de tinta com Wi-Fi, e os números do anúncio mostram o motivo: nota 4,9, 70.826 opiniões e mais de 250 mil vendidos. Ela imprime, digitaliza e copia, manda impressão pelo celular e vem com garrafas de tinta. Só confira a voltagem na hora de fechar e as divergências da ficha sobre alimentador automático e dimensões, principalmente se esses pontos pesarem na sua decisão."
+  },
+  {
+    "atualizadoEm": "2026-12-14",
+    "avaliacaoML": 4.9,
+    "categoria": "Consoles",
+    "comparativo": {
+      "colunas": [
+        "PS5 Slim Digital",
+        "PS5 Slim Disk 1 TB"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 4.369,90 no Pix (14/12/2026)",
+          "b": "R$ 4.844,90 no Pix (14/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "4,9 com 12.861 avaliações",
+          "b": "4,9 com 8.031 avaliações",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "+50 mil vendidos, 1º em Consoles",
+          "b": "+10 mil vendidos, 2º em Consoles",
+          "rotulo": "Vendidos"
+        },
+        {
+          "a": "825 GB",
+          "b": "1 TB",
+          "rotulo": "Armazenamento"
+        },
+        {
+          "a": "Só jogos digitais",
+          "b": "Disk no título, para jogos em disco",
+          "rotulo": "Formato dos jogos"
+        },
+        {
+          "a": "4,1 kg",
+          "b": "4,9 kg",
+          "rotulo": "Peso"
+        }
+      ],
+      "resumo": "Os dois vêm com Astro Bot e Gran Turismo 7 e têm nota 4,9. O Digital custa menos e é o mais vendido da categoria. O Disk tem 1 TB e serve para quem compra jogo em disco ou quer revender depois. Se a sua biblioteca é digital, o Slim Digital entrega o essencial por menos.",
+      "titulo": "PlayStation 5 Slim Digital vs PS5 Slim Disk 1 TB"
+    },
+    "contras": [
+      "Só aceita jogos digitais, sem leitor de disco para mídia física",
+      "825 GB de armazenamento, menos que o 1 TB da versão Disk",
+      "Vem com um controle só, o segundo DualSense é compra à parte",
+      "A ficha do anúncio traz itens que não batem com o console, como conectividade 4G e capacidade de bateria, então vale conferir os detalhes com a loja antes de fechar",
+      "O título diz Slim Digital, mas a ficha informa edição Standard"
+    ],
+    "dataPublicacao": "2026-12-14",
+    "descricaoCurta": "O console mais vendido do Mercado Livre: PS5 Slim Digital com Astro Bot e Gran Turismo 7 na caixa, nota 4,9 e mais de 50 mil vendidos, por R$ 4.369,90 no Pix.",
+    "faq": [
+      {
+        "pergunta": "O PlayStation 5 Slim Digital aceita jogos em disco?",
+        "resposta": "Não. O formato de jogos informado no anúncio é digital, então os jogos vêm por download e pelos vouchers inclusos. Quem compra mídia física precisa olhar a versão Disk."
+      },
+      {
+        "pergunta": "Quais jogos vêm com este PS5 Slim Digital?",
+        "resposta": "O pacote inclui vouchers de Astro Bot e Gran Turismo 7, além do console, um controle DualSense, cabo HDMI, cabo de alimentação, cabo USB-C e suporte horizontal."
+      },
+      {
+        "pergunta": "Quanto de armazenamento tem o PS5 Slim Digital?",
+        "resposta": "A ficha do anúncio informa 825 GB de capacidade de memória. A versão Disk do mesmo pacote informa 1 TB."
+      },
+      {
+        "pergunta": "Vale mais o PS5 Slim Digital ou o Disk?",
+        "resposta": "Em 14/12/2026, o Digital custava R$ 4.369,90 no Pix, com nota 4,9 e mais de 50 mil vendidos. O Disk 1 TB custava R$ 4.844,90 no Pix, também com nota 4,9. Quem joga só no digital economiza com o Slim Digital. Quem usa disco ou quer mais espaço vai de Disk."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_789138-MLA92968175729_092025-O.webp",
+    "imagemAlt": "Console PlayStation 5 Slim Digital branco com controle DualSense",
+    "linkAfiliado": "https://meli.la/21BqLfs",
+    "marca": "Sony",
+    "nome": "Console PlayStation 5 Slim Digital Pacote Astro Bot e Gran Turismo 7 Branco",
+    "nota": 8.9,
+    "palavrasChave": [
+      "playstation 5 slim digital",
+      "ps5 slim preço",
+      "ps5 mercado livre",
+      "console mais vendido",
+      "ps5 astro bot gran turismo 7"
+    ],
+    "paraQuem": "Para quem quer entrar na geração atual da Sony pagando menos; para quem compra os jogos na loja digital e não liga para disco; para quem quer começar já com dois jogos na caixa, Astro Bot e Gran Turismo 7.",
+    "paraQuemNao": "Para quem coleciona ou revende jogos em disco, porque esta versão é só digital; para quem quer o máximo de espaço interno sem apagar jogo, porque são 825 GB; para quem joga em dupla em casa e já conta com dois controles na caixa, porque vem um só.",
+    "precoAntigoBRL": 4599.9,
+    "precoBRL": 4369.9,
+    "precoVerificadoEm": "2026-12-14",
+    "pros": [
+      "1º em Consoles no Mercado Livre, com mais de 50 mil vendidos e nota 4,9",
+      "Dois jogos inclusos no pacote: Astro Bot e Gran Turismo 7",
+      "Loja oficial PlayStation, com garantia de fábrica de 12 meses informada no anúncio",
+      "Wi-Fi e HDMI, com controle DualSense, cabos e suporte horizontal na caixa",
+      "Preço no Pix abaixo da versão Disk do mesmo pacote"
+    ],
+    "slug": "playstation-5-slim-digital",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "PlayStation 5 Slim Digital, CFI-2014B01X"
+      },
+      {
+        "rotulo": "Armazenamento",
+        "valor": "825 GB"
+      },
+      {
+        "rotulo": "Formato dos jogos",
+        "valor": "Digital, com vouchers de Astro Bot e Gran Turismo 7"
+      },
+      {
+        "rotulo": "Controle",
+        "valor": "1 controle DualSense incluso"
+      },
+      {
+        "rotulo": "Conexões",
+        "valor": "Wi-Fi e HDMI"
+      },
+      {
+        "rotulo": "Cor",
+        "valor": "Branco"
+      },
+      {
+        "rotulo": "Peso",
+        "valor": "4,1 kg"
+      },
+      {
+        "rotulo": "Dimensões",
+        "valor": "35,9 x 43,1 x 13,1 cm segundo a ficha do anúncio"
+      },
+      {
+        "rotulo": "Garantia",
+        "valor": "12 meses de garantia de fábrica, segundo o anúncio"
+      },
+      {
+        "rotulo": "Preço no Pix",
+        "valor": "R$ 4.369,90 (verificado em 14/12/2026); R$ 4.599,90 em 18x de R$ 255,55 sem juros no cartão Mercado Pago"
+      }
+    ],
+    "totalAvaliacoesML": 12861,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/console-playstation-5-slim-digital-pacote-astro-bot-e-gran-turismo-7-branco/p/MLB57081243",
+    "vendidos": "+50 mil vendidos",
+    "veredito": "O PS5 Slim Digital é a porta de entrada mais direta para a biblioteca da Sony hoje: é o console mais vendido do Mercado Livre, vem com dois jogos fortes na caixa e custa menos que a versão com disco. A troca é clara, você abre mão da mídia física e fica com 825 GB. Para quem já compra tudo no digital, essa troca vale o desconto."
   }
 ]
