@@ -3034,5 +3034,169 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/console-playstation-5-slim-digital-pacote-astro-bot-e-gran-turismo-7-branco/p/MLB57081243",
     "vendidos": "+50 mil vendidos",
     "veredito": "O PS5 Slim Digital é a porta de entrada mais direta para a biblioteca da Sony hoje: é o console mais vendido do Mercado Livre, vem com dois jogos fortes na caixa e custa menos que a versão com disco. A troca é clara, você abre mão da mídia física e fica com 825 GB. Para quem já compra tudo no digital, essa troca vale o desconto."
+  },
+  {
+    "atualizadoEm": "2026-12-14",
+    "avaliacaoML": 4.6,
+    "categoria": "Projetores portáteis",
+    "comparativo": {
+      "colunas": [
+        "DUOSEG HY300",
+        "Magcubic HY-320"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 179,90 (14/12/2026), sem indicação de preço no Pix",
+          "b": "R$ 474,99 (14/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "4,6 com 40.569 opiniões",
+          "b": "4,7 com 862 opiniões",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "+100 mil vendidos, 1º em Projetores",
+          "b": "+5 mil vendidos",
+          "rotulo": "Vendidos"
+        },
+        {
+          "a": "1920 x 1080 na ficha, sem comprovação de 4K nativo no anúncio",
+          "b": "1920 x 1080 nativo, segundo o anúncio",
+          "rotulo": "Resolução"
+        },
+        {
+          "a": "200 ANSI na descrição e 8000 lm na ficha",
+          "b": "390 ANSI nos destaques e 10.000 lm na ficha",
+          "rotulo": "Brilho informado"
+        },
+        {
+          "a": "40 a 200 polegadas",
+          "b": "35 a 150 polegadas",
+          "rotulo": "Tamanho da imagem"
+        },
+        {
+          "a": "Android 11, Wi-Fi e Bluetooth, com divergência sobre a geração do Wi-Fi",
+          "b": "Android 11, Wi-Fi 6 e Bluetooth 5.0",
+          "rotulo": "Sistema e conexões"
+        },
+        {
+          "a": "3 meses do vendedor",
+          "b": "30 dias do vendedor",
+          "rotulo": "Garantia"
+        }
+      ],
+      "resumo": "O HY300 custa bem menos, vende muito mais e tem garantia do vendedor mais longa. O HY-320 custa mais que o dobro e devolve com resolução nativa Full HD declarada com clareza, brilho ANSI maior nos destaques e Wi-Fi 6. Para gastar pouco e montar um cinema simples em quarto escuro, o HY300 faz sentido. Para quem quer a ficha mais clara e mais brilho, o HY-320 é o passo seguinte.",
+      "titulo": "DUOSEG HY300 vs Magcubic HY-320"
+    },
+    "contras": [
+      "O título fala em 4K, mas a ficha informa resolução máxima de 1920 x 1080, então não conte com imagem 4K nativa",
+      "Brilho baixo para ambiente claro: a descrição cita 200 ANSI, enquanto a ficha fala em 8000 lm, métricas diferentes no mesmo anúncio",
+      "Só 1 GB de RAM e 8 GB de armazenamento segundo a descrição, pouco para muitos apps",
+      "O título diz Wi-Fi 5G e a descrição cita Wi-Fi 6 e também Wi-Fi 5G e 2,4G, sem deixar a geração clara",
+      "Foco manual e alto-falante embutido de apenas 3 W segundo a descrição",
+      "Garantia do vendedor de 3 meses, curta para um eletrônico"
+    ],
+    "dataPublicacao": "2026-12-14",
+    "descricaoCurta": "O projetor portátil mais vendido do Mercado Livre: Android 11, Wi-Fi, Bluetooth e imagem de até 200 polegadas por R$ 179,90, com ressalvas importantes na ficha.",
+    "faq": [
+      {
+        "pergunta": "O projetor HY300 é 4K de verdade?",
+        "resposta": "Pelo anúncio, não dá para afirmar isso. O título fala em 4K e a descrição cita decodificação de vídeo 4K, mas a ficha informa resolução máxima de 1920 x 1080 e formatos até 1080p. Considere a imagem como Full HD."
+      },
+      {
+        "pergunta": "O HY300 funciona em ambiente claro?",
+        "resposta": "Ele rende melhor em quarto escuro. A descrição cita brilho de 200 ANSI, que é baixo para sala com muita luz, embora a ficha fale em 8000 lm. São métricas diferentes dentro do mesmo anúncio."
+      },
+      {
+        "pergunta": "Precisa de TV Box para usar o HY300?",
+        "resposta": "Não necessariamente. O anúncio informa Android 11, Wi-Fi e Bluetooth, além de entradas HDMI e USB para ligar outros aparelhos. Só lembre que são 1 GB de RAM e 8 GB de armazenamento segundo a descrição."
+      },
+      {
+        "pergunta": "Vale mais o HY300 ou o Magcubic HY-320?",
+        "resposta": "Em 14/12/2026, o HY300 custava R$ 179,90, com nota 4,6, 40.569 opiniões e mais de 100 mil vendidos. O HY-320 custava R$ 474,99, com nota 4,7, 862 opiniões e mais de 5 mil vendidos, além de brilho de 390 ANSI nos destaques. O HY300 ganha no preço e na popularidade. O HY-320 ganha em brilho informado e clareza da ficha."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_871326-MLU78209196883_082024-F.webp",
+    "imagemAlt": "Projetor portátil DUOSEG HY300 branco",
+    "linkAfiliado": "https://meli.la/2WMZQes",
+    "marca": "DUOSEG",
+    "nome": "Projetor Portátil DUOSEG HY300 Android 11 Wi-Fi Bluetooth Branco",
+    "nota": 7.9,
+    "palavrasChave": [
+      "projetor portátil hy300",
+      "projetor hy300 preço",
+      "projetor mais vendido mercado livre",
+      "projetor android 11 barato",
+      "projetor portátil wi-fi bluetooth"
+    ],
+    "paraQuem": "Para quem quer um cinema simples no quarto ou na sala escura gastando pouco; para quem quer projetar filme, série e jogo casual em tela grande sem comprar uma TV maior; para quem valoriza Android, Wi-Fi e Bluetooth no próprio projetor.",
+    "paraQuemNao": "Para quem espera imagem 4K nativa, porque a ficha informa 1920 x 1080; para quem vai usar em ambiente claro durante o dia, porque o brilho informado na descrição é de 200 ANSI; para quem quer som forte sem caixa externa, porque o alto-falante citado é de 3 W.",
+    "precoAntigoBRL": 349.9,
+    "precoBRL": 179.9,
+    "precoVerificadoEm": "2026-12-14",
+    "pros": [
+      "Preço baixo para um projetor com Android 11, Wi-Fi e Bluetooth",
+      "Imagem de 40 a 200 polegadas segundo o anúncio, com rotação de 180 graus",
+      "Correção trapezoidal automática e controle remoto incluso",
+      "Entradas HDMI e USB, além de saída P2 de 3,5 mm segundo a descrição",
+      "Nota 4,6 no Mercado Livre, com 40.569 opiniões e mais de 100 mil vendidos",
+      "Selo de mais vendido e primeiro lugar em Projetores no anúncio"
+    ],
+    "slug": "projetor-portatil-duoseg-hy300",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "DUOSEG HY300, cor branca"
+      },
+      {
+        "rotulo": "Resolução",
+        "valor": "Máxima de 1920 x 1080 segundo a ficha, com formatos HDTV 720p, 1080i e 1080p; o título cita 4K, mas a ficha não comprova 4K nativo"
+      },
+      {
+        "rotulo": "Brilho",
+        "valor": "200 ANSI segundo a descrição; a ficha informa 8000 lm, métrica diferente"
+      },
+      {
+        "rotulo": "Tamanho da imagem",
+        "valor": "40 a 200 polegadas segundo o anúncio"
+      },
+      {
+        "rotulo": "Sistema e memória",
+        "valor": "Android 11, 1 GB de RAM e 8 GB de armazenamento segundo a descrição"
+      },
+      {
+        "rotulo": "Processador",
+        "valor": "Allwinner H713 quad-core ARM Cortex-A53, GPU Mali-G31, segundo a descrição"
+      },
+      {
+        "rotulo": "Conexões",
+        "valor": "Wi-Fi e Bluetooth; HDMI, USB e P2 de 3,5 mm segundo a descrição; a geração do Wi-Fi aparece de formas diferentes no anúncio"
+      },
+      {
+        "rotulo": "Ajustes",
+        "valor": "Foco manual, correção trapezoidal automática e rotação de 180 graus segundo a descrição"
+      },
+      {
+        "rotulo": "Som",
+        "valor": "Alto-falante embutido de 3 W segundo a descrição"
+      },
+      {
+        "rotulo": "Voltagem",
+        "valor": "127/220V no título e na ficha; a descrição também cita fonte de 110 a 220V e AC 90 a 260V"
+      },
+      {
+        "rotulo": "Na caixa e garantia",
+        "valor": "Controle remoto, cabo de alimentação e manual; garantia do vendedor de 3 meses"
+      },
+      {
+        "rotulo": "Preço verificado",
+        "valor": "R$ 179,90 em 14/12/2026, sem indicação de preço no Pix no anúncio; antes R$ 349,90; 18x de R$ 12,15 com cartão Mercado Pago, sem a expressão sem juros nessa condição"
+      }
+    ],
+    "totalAvaliacoesML": 40569,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/projetor-portatil-4k-hd-android-110-smart-wifi-5g-bluetooth/up/MLBU767944712",
+    "vendidos": "+100 mil vendidos",
+    "veredito": "O HY300 é o projetor que muita gente compra pelo preço, e os números mostram isso: mais de 100 mil vendidos, nota 4,6 e primeiro lugar em Projetores. Por R$ 179,90, ele entrega Android 11, Wi-Fi, Bluetooth e tela grande para um quarto escuro. O ponto de atenção é a ficha: o título fala em 4K, mas a resolução informada é 1920 x 1080, e o brilho aparece em métricas diferentes. Comprando com essa expectativa, como um projetor Full HD simples e barato, ele faz sentido. Esperando 4K nativo e imagem forte em ambiente claro, não faz."
   }
 ]
