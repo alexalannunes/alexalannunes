@@ -216,13 +216,13 @@ export default function LojaReviews({
           </button>
         </div>
       ) : (
-        <ul className="mt-4 columns-2 gap-3 sm:gap-6 lg:columns-3">
+        <ul className="mt-4 columns-2 gap-2 sm:gap-4 lg:columns-3">
           {filtrados.map((p) => {
             const off = desconto(p);
             return (
               <li
                 key={p.slug}
-                className="mb-3 flex break-inside-avoid flex-col overflow-hidden rounded-xl bg-[#1e2329] transition-colors hover:bg-[#232a31] sm:mb-6"
+                className="mb-2 flex break-inside-avoid flex-col overflow-hidden rounded-xl bg-[#1e2329] transition-colors hover:bg-[#232a31] sm:mb-4"
               >
                 <Link href={`/loja/mercado-livre/${p.slug}`} className="block p-2 pb-0 sm:p-3 sm:pb-0">
                   <span className="block overflow-hidden rounded-lg bg-white">
@@ -260,24 +260,25 @@ export default function LojaReviews({
                   <p className="mt-2 hidden text-sm leading-relaxed text-[#929aa5] sm:line-clamp-2">
                     {p.descricaoCurta}
                   </p>
-                  <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#707a8a]">
-                    {p.vendidos && <span>{p.vendidos} no ML</span>}
-                    {p.avaliacaoML && (
-                      <span>
-                        {p.avaliacaoML.toFixed(1).replace(".", ",")} ★ no Mercado Livre
-                        {p.totalAvaliacoesML
-                          ? ` (${p.totalAvaliacoesML.toLocaleString("pt-BR")} avaliações)`
-                          : ""}
-                      </span>
-                    )}
-                  </div>
-                  <div className="mt-4 flex items-baseline gap-2">
+                  {(p.vendidos || p.avaliacaoML) && (
+                    <p className="mt-3 text-xs leading-relaxed text-[#707a8a]">
+                      {p.vendidos}
+                      {p.vendidos && p.avaliacaoML ? " • " : ""}
+                      {p.avaliacaoML
+                        ? `${p.avaliacaoML.toFixed(1).replace(".", ",")} ⭐`
+                        : ""}
+                      {p.totalAvaliacoesML
+                        ? ` (${p.totalAvaliacoesML.toLocaleString("pt-BR")} avaliações)`
+                        : ""}
+                    </p>
+                  )}
+                  <div className="mt-4 flex flex-col items-start gap-0.5">
                     {p.precoAntigoBRL && (
                       <span className={`${NUM} text-sm text-[#707a8a] line-through`}>
                         {formatBRL(p.precoAntigoBRL)}
                       </span>
                     )}
-                    <span className={`${NUM} text-lg font-bold text-white sm:text-2xl`}>
+                    <span className={`${NUM} text-lg font-bold leading-tight text-white sm:text-2xl`}>
                       {formatBRL(p.precoBRL)}
                     </span>
                   </div>
@@ -287,7 +288,7 @@ export default function LojaReviews({
                   <div className="mt-5 flex flex-col gap-2 sm:flex-row">
                     <Link
                       href={`/loja/mercado-livre/${p.slug}`}
-                      className="flex h-11 flex-1 items-center justify-center rounded-md bg-[#2b3139] px-4 text-sm font-semibold text-white hover:bg-[#363f4a]"
+                      className="flex min-h-11 flex-1 shrink-0 items-center justify-center rounded-md bg-[#2b3139] px-4 py-2.5 text-center text-sm font-semibold leading-tight text-white hover:bg-[#363f4a]"
                     >
                       Ler review
                     </Link>
@@ -296,14 +297,14 @@ export default function LojaReviews({
                         href={getUrlCompra(p)!}
                         target="_blank"
                         rel="sponsored nofollow noopener"
-                        className="flex h-11 flex-1 items-center justify-center rounded-md bg-[#fcd535] px-4 text-center text-sm font-semibold text-[#181a20] hover:bg-[#f0b90b]"
+                        className="flex min-h-11 flex-1 shrink-0 items-center justify-center rounded-md bg-[#fcd535] px-4 py-2.5 text-center text-sm font-semibold leading-tight text-[#181a20] hover:bg-[#f0b90b]"
                       >
                         Ver no Mercado Livre
                       </a>
                     ) : (
                       <span
                         title="O link de afiliado deste produto ainda está sendo gerado"
-                        className="flex h-11 flex-1 cursor-not-allowed items-center justify-center rounded-md bg-[#3a3a1f] px-4 text-center text-sm font-semibold text-[#707a8a]"
+                        className="flex min-h-11 flex-1 shrink-0 cursor-not-allowed items-center justify-center rounded-md bg-[#3a3a1f] px-4 py-2.5 text-center text-sm font-semibold leading-tight text-[#707a8a]"
                       >
                         Link em breve
                       </span>
@@ -321,9 +322,6 @@ export default function LojaReviews({
 
 function formatDataBR(iso: string): string {
   const [ano, mes, dia] = iso.split("-").map(Number);
-  return new Date(ano, mes - 1, dia).toLocaleDateString("pt-BR", {
-    day: "2-digit",
-    month: "2-digit",
-    year: "numeric",
-  });
+  const meses = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+  return `${String(dia).padStart(2, "0")} ${meses[mes - 1]} ${ano}`;
 }
