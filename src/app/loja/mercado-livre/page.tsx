@@ -28,6 +28,8 @@ export const metadata: Metadata = {
 
 export default function ReviewsPage() {
   const categorias = getCategorias();
+  const notaMedia =
+    products.reduce((soma, p) => soma + p.nota, 0) / Math.max(products.length, 1);
 
   const itemListLd = {
     "@context": "https://schema.org",
@@ -41,51 +43,105 @@ export default function ReviewsPage() {
     })),
   };
 
+  const num =
+    "[font-family:'IBM_Plex_Mono',ui-monospace,SFMono-Regular,Menlo,monospace] [font-variant-numeric:tabular-nums]";
+
   return (
     <main
-      className="min-h-screen bg-[#f6f3ef] text-[#1b1b1f]"
-      style={{ colorScheme: "light" }}
+      className="min-h-screen bg-[#0b0e11] text-[#eaecef] [font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe_UI',Roboto,sans-serif]"
+      style={{ colorScheme: "dark" }}
     >
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListLd) }}
       />
-      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
-        <header className="max-w-3xl">
-          <p className="text-sm font-medium text-[#0b57d0]">
-            <Link href="/" className="hover:underline">
-              Alex Alan Nunes
+
+      {/* Barra superior */}
+      <div className="border-b border-[#2b3139]">
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
+          <Link href="/" className="text-base font-bold tracking-wide text-[#fcd535]">
+            ALEX ALAN NUNES
+          </Link>
+          <nav className="flex items-center gap-5 text-sm font-medium text-[#929aa5]">
+            <span className="text-white">Reviews</span>
+            <span className="hidden sm:inline">Mercado Livre</span>
+            <Link
+              href="/"
+              className="rounded-md bg-[#fcd535] px-4 py-2 text-sm font-semibold text-[#181a20] hover:bg-[#f0b90b]"
+            >
+              Portfólio
             </Link>
-            {" / Reviews"}
+          </nav>
+        </div>
+      </div>
+
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-20">
+        <header className="max-w-3xl">
+          <p className="text-sm font-semibold uppercase tracking-widest text-[#707a8a]">
+            Reviews tech · Mercado Livre
           </p>
-          <h1 className="mt-2 text-3xl font-medium leading-tight sm:text-4xl">
-            Reviews: o que vale comprar no Mercado Livre
+          <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-[-0.5px] text-white sm:text-5xl">
+            O que vale comprar, <span className="text-[#fcd535]">sem enrolação</span>
           </h1>
-          <p className="mt-3 text-base leading-relaxed text-[#44474e]">
+          <p className="mt-5 text-base leading-relaxed text-[#929aa5]">
             Só produto tech que vende de verdade e que eu compraria ou indicaria para
             alguém montar o setup de trabalho. Cada review tem preço verificado no
             Mercado Livre, prós e contras de verdade, comparativo e um veredito curto.
           </p>
-          <p className="mt-3 text-sm text-[#44474e]">
-            Os preços mudam todo dia. A data da verificação está em cada produto, então confira
-            no anúncio antes de fechar a compra.
+          <p className="mt-3 text-sm leading-relaxed text-[#707a8a]">
+            Os preços mudam todo dia. A data da verificação está em cada produto, então
+            confira no anúncio antes de fechar a compra.
           </p>
+
+          {/* Números da lojinha */}
+          <dl className="mt-10 grid grid-cols-3 gap-6 border-t border-[#2b3139] pt-8">
+            <div>
+              <dt className="order-2 mt-1 block text-xs font-medium uppercase tracking-wide text-[#707a8a]">
+                Reviews publicados
+              </dt>
+              <dd className={`${num} text-3xl font-bold text-[#fcd535] sm:text-4xl`}>
+                {products.length}
+              </dd>
+            </div>
+            <div>
+              <dt className="order-2 mt-1 block text-xs font-medium uppercase tracking-wide text-[#707a8a]">
+                Categorias
+              </dt>
+              <dd className={`${num} text-3xl font-bold text-[#fcd535] sm:text-4xl`}>
+                {categorias.length}
+              </dd>
+            </div>
+            <div>
+              <dt className="order-2 mt-1 block text-xs font-medium uppercase tracking-wide text-[#707a8a]">
+                Nota média editorial
+              </dt>
+              <dd className={`${num} text-3xl font-bold text-[#fcd535] sm:text-4xl`}>
+                {notaMedia.toFixed(1).replace(".", ",")}
+              </dd>
+            </div>
+          </dl>
         </header>
 
-        <div className="mt-8">
+        <div className="mt-12">
           <LojaReviews produtos={products} categorias={categorias} />
         </div>
+      </div>
 
-        <footer className="mt-12 rounded-3xl border border-[#e0e3e7] bg-white p-6 text-sm leading-relaxed text-[#44474e] shadow-sm">
-          <h2 className="text-base font-medium text-[#1b1b1f]">Como funciona esta página</h2>
-          <p className="mt-2">
+      {/* Rodapé claro, inversão deliberada sobre o corpo escuro */}
+      <footer className="bg-[#fafafa] text-[#181a20]">
+        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
+          <h2 className="text-base font-semibold">Como funciona esta página</h2>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#707a8a]">
             Os reviews são baseados em especificações do fabricante e em avaliações de
             quem comprou no Mercado Livre. A nota de 0 a 10 é editorial, minha. A
             avaliação com estrelas é a média do Mercado Livre, quando o anúncio
-            informa.
+            informa. Novos reviews entram todos os dias, às 8h, 14h e 20h.
           </p>
-        </footer>
-      </div>
+          <p className="mt-6 text-sm font-bold tracking-wide text-[#181a20]">
+            ALEX ALAN NUNES
+          </p>
+        </div>
+      </footer>
     </main>
   );
 }

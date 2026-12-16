@@ -16,11 +16,11 @@ export function GaleriaProduto({ imagens, alt }: GaleriaProdutoProps) {
 
   return (
     <div className="mt-6">
-      <div className="overflow-hidden rounded-3xl border border-[#e0e3e7] bg-white shadow-sm">
+      <div className="overflow-hidden rounded-xl bg-[#1e2329] p-3">
         <img
           src={fotos[indice]}
           alt={alt}
-          className="aspect-[4/3] w-full bg-[#f2f0ed] object-contain p-6"
+          className="aspect-[4/3] w-full rounded-lg bg-white object-contain p-6"
         />
       </div>
       {fotos.length > 1 && (
@@ -32,10 +32,10 @@ export function GaleriaProduto({ imagens, alt }: GaleriaProdutoProps) {
               onClick={() => setAtiva(i)}
               aria-label={`Ver foto ${i + 1} de ${fotos.length}`}
               aria-pressed={i === indice}
-              className={`h-20 w-20 shrink-0 overflow-hidden rounded-2xl border-2 bg-white shadow-sm transition ${
+              className={`h-20 w-20 shrink-0 overflow-hidden rounded-lg border-2 bg-white transition ${
                 i === indice
-                  ? "border-[#0b57d0]"
-                  : "border-[#e0e3e7] hover:border-[#b8c7dd]"
+                  ? "border-[#fcd535]"
+                  : "border-[#2b3139] hover:border-[#707a8a]"
               }`}
             >
               <img

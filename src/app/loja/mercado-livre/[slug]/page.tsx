@@ -103,26 +103,26 @@ export default async function ReviewProdutoPage({
 
   return (
     <main
-      className="min-h-screen bg-[#f6f3ef] pb-28 text-[#1b1b1f]"
-      style={{ colorScheme: "light" }}
+      className="min-h-screen bg-[#0b0e11] pb-28 text-[#eaecef] [font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe_UI',Roboto,sans-serif]"
+      style={{ colorScheme: "dark" }}
     >
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <article className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
-        <p className="text-sm font-medium text-[#0b57d0]">
-          <Link href="/loja/mercado-livre" className="hover:underline">
+        <p className="text-sm font-semibold text-[#707a8a]">
+          <Link href="/loja/mercado-livre" className="text-[#fcd535] hover:underline">
             Reviews
           </Link>
           {" / "}
           {p.categoria}
         </p>
 
-        <h1 className="mt-3 text-3xl font-medium leading-tight sm:text-4xl">
+        <h1 className="mt-3 text-3xl font-bold leading-[1.15] tracking-[-0.3px] text-white sm:text-[40px]">
           {p.nome}: vale a pena?
         </h1>
-        <p className="mt-3 text-sm text-[#44474e]">
+        <p className="mt-3 text-sm text-[#707a8a]">
           Publicado em {formatDataBR(p.dataPublicacao)} · Atualizado em{" "}
           {formatDataBR(p.atualizadoEm)} · Nota editorial{" "}
           {p.nota.toFixed(1).replace(".", ",")} / 10
@@ -135,33 +135,38 @@ export default async function ReviewProdutoPage({
 
         <GaleriaProduto imagens={getImagens(p)} alt={p.imagemAlt} />
 
-        <div className="mt-6 rounded-3xl border border-[#e0e3e7] bg-white p-6 shadow-sm">
-          <p className="text-lg font-medium">
+        <div className="mt-6 rounded-xl bg-[#1e2329] p-6">
+          <p className="text-lg font-semibold text-white">
             Veredito: {p.nota.toFixed(1).replace(".", ",")} / 10
           </p>
-          <p className="mt-2 leading-relaxed text-[#44474e]">{p.veredito}</p>
+          <p className="mt-2 leading-relaxed text-[#929aa5]">{p.veredito}</p>
           <div className="mt-4 flex flex-wrap items-baseline gap-2">
             {p.precoAntigoBRL && (
-              <span className="text-base text-[#74777f] line-through">
+              <span className="text-base text-[#707a8a] line-through [font-family:'IBM_Plex_Mono',ui-monospace,monospace] [font-variant-numeric:tabular-nums]">
                 {formatBRL(p.precoAntigoBRL)}
               </span>
             )}
-            <span className="text-3xl font-medium">{formatBRL(p.precoBRL)}</span>
-            <span className="text-sm text-[#44474e]">no Mercado Livre</span>
+            {p.precoAntigoBRL && p.precoAntigoBRL > p.precoBRL && (
+              <span className="text-sm font-semibold text-[#0ecb81] [font-family:'IBM_Plex_Mono',ui-monospace,monospace] [font-variant-numeric:tabular-nums]">
+                ▼ {Math.round((1 - p.precoBRL / p.precoAntigoBRL) * 100)}%
+              </span>
+            )}
+            <span className="text-[32px] font-bold leading-none text-[#fcd535] [font-family:'IBM_Plex_Mono',ui-monospace,monospace] [font-variant-numeric:tabular-nums]">{formatBRL(p.precoBRL)}</span>
+            <span className="text-sm text-[#929aa5]">no Mercado Livre</span>
           </div>
-          <p className="mt-1 text-xs text-[#74777f]">
+          <p className="mt-1 text-xs text-[#707a8a]">
             Preço verificado em {formatDataBR(p.precoVerificadoEm)} e pode mudar.
             Confira no anúncio antes de comprar.
           </p>
         </div>
 
-        <p className="mt-6 text-sm leading-relaxed text-[#44474e]">
+        <p className="mt-6 text-sm leading-relaxed text-[#707a8a]">
           Este review é baseado em especificações do fabricante e em avaliações de
           quem comprou no Mercado Livre. Preços verificados em
           {formatDataBR(p.precoVerificadoEm)} e podem mudar.
         </p>
 
-        <h2 className="mt-10 text-2xl font-medium">Para quem é e para quem não é</h2>
+        <h2 className="mt-12 text-2xl font-semibold text-white">Para quem é e para quem não é</h2>
         <p className="mt-3 leading-relaxed">
           <strong>Vale a pena se:</strong> {p.paraQuem}
         </p>
@@ -169,35 +174,35 @@ export default async function ReviewProdutoPage({
           <strong>Pode não valer se:</strong> {p.paraQuemNao}
         </p>
 
-        <h2 className="mt-10 text-2xl font-medium">Ficha técnica</h2>
-        <div className="mt-4 overflow-hidden rounded-3xl border border-[#e0e3e7] bg-white shadow-sm">
+        <h2 className="mt-12 text-2xl font-semibold text-white">Ficha técnica</h2>
+        <div className="mt-4 overflow-hidden rounded-xl bg-[#1e2329]">
           <table className="w-full text-left text-sm">
             <tbody>
               {p.specs.map((s) => (
-                <tr key={s.rotulo} className="border-b border-[#e0e3e7] last:border-0">
-                  <th className="w-40 px-5 py-3 align-top font-medium text-[#44474e]">
+                <tr key={s.rotulo} className="border-b border-[#2b3139] last:border-0">
+                  <th className="w-40 px-5 py-3 align-top font-medium text-[#707a8a]">
                     {s.rotulo}
                   </th>
-                  <td className="px-5 py-3">{s.valor}</td>
+                  <td className="px-5 py-3 text-[#eaecef]">{s.valor}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
 
-        <h2 className="mt-10 text-2xl font-medium">Prós e contras</h2>
+        <h2 className="mt-12 text-2xl font-semibold text-white">Prós e contras</h2>
         <div className="mt-4 grid gap-5 md:grid-cols-2">
-          <div className="rounded-3xl border border-[#e0e3e7] bg-white p-6 shadow-sm">
-            <h3 className="font-medium text-[#0b57d0]">Prós</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#44474e]">
+          <div className="rounded-xl bg-[#1e2329] p-6">
+            <h3 className="font-semibold text-[#0ecb81]">Prós</h3>
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#929aa5]">
               {p.pros.map((pro) => (
                 <li key={pro}>{pro}</li>
               ))}
             </ul>
           </div>
-          <div className="rounded-3xl border border-[#e0e3e7] bg-white p-6 shadow-sm">
-            <h3 className="font-medium">Contras</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#44474e]">
+          <div className="rounded-xl bg-[#1e2329] p-6">
+            <h3 className="font-semibold text-[#f6465d]">Contras</h3>
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#929aa5]">
               {p.contras.map((con) => (
                 <li key={con}>{con}</li>
               ))}
@@ -207,22 +212,22 @@ export default async function ReviewProdutoPage({
 
         {p.comparativo && (
           <>
-            <h2 className="mt-10 text-2xl font-medium">{p.comparativo.titulo}</h2>
-            <div className="mt-4 overflow-x-auto rounded-3xl border border-[#e0e3e7] bg-white shadow-sm">
+            <h2 className="mt-12 text-2xl font-semibold text-white">{p.comparativo.titulo}</h2>
+            <div className="mt-4 overflow-x-auto rounded-xl bg-[#1e2329]">
               <table className="w-full min-w-[480px] text-left text-sm">
                 <thead>
-                  <tr className="border-b border-[#e0e3e7] bg-[#f2f0ed]">
-                    <th className="px-5 py-3 font-medium"></th>
-                    <th className="px-5 py-3 font-medium">{p.comparativo.colunas[0]}</th>
-                    <th className="px-5 py-3 font-medium">{p.comparativo.colunas[1]}</th>
+                  <tr className="border-b border-[#2b3139] bg-[#2b3139]">
+                    <th className="px-5 py-3 font-semibold text-white"></th>
+                    <th className="px-5 py-3 font-semibold text-white">{p.comparativo.colunas[0]}</th>
+                    <th className="px-5 py-3 font-semibold text-white">{p.comparativo.colunas[1]}</th>
                   </tr>
                 </thead>
                 <tbody>
                   {p.comparativo.linhas.map((l) => (
-                    <tr key={l.rotulo} className="border-b border-[#e0e3e7] last:border-0">
-                      <th className="px-5 py-3 align-top font-medium text-[#44474e]">{l.rotulo}</th>
-                      <td className="px-5 py-3 align-top">{l.a}</td>
-                      <td className="px-5 py-3 align-top">{l.b}</td>
+                    <tr key={l.rotulo} className="border-b border-[#2b3139] last:border-0">
+                      <th className="px-5 py-3 align-top font-medium text-[#707a8a]">{l.rotulo}</th>
+                      <td className="px-5 py-3 align-top text-[#eaecef]">{l.a}</td>
+                      <td className="px-5 py-3 align-top text-[#eaecef]">{l.b}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -234,39 +239,39 @@ export default async function ReviewProdutoPage({
           </>
         )}
 
-        <h2 className="mt-10 text-2xl font-medium">Perguntas frequentes</h2>
+        <h2 className="mt-12 text-2xl font-semibold text-white">Perguntas frequentes</h2>
         <div className="mt-4 space-y-4">
           {p.faq.map((f) => (
             <div
               key={f.pergunta}
-              className="rounded-3xl border border-[#e0e3e7] bg-white p-6 shadow-sm"
+              className="rounded-xl bg-[#1e2329] p-6"
             >
-              <h3 className="font-medium">{f.pergunta}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#44474e]">{f.resposta}</p>
+              <h3 className="font-semibold text-white">{f.pergunta}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-[#929aa5]">{f.resposta}</p>
             </div>
           ))}
         </div>
 
-        <h2 className="mt-10 text-2xl font-medium">Veredito final</h2>
+        <h2 className="mt-12 text-2xl font-semibold text-white">Veredito final</h2>
         <p className="mt-3 leading-relaxed">
           <strong>Nota: {p.nota.toFixed(1).replace(".", ",")} / 10.</strong> {p.veredito}
         </p>
 
         <p className="mt-8">
-          <Link href="/loja/mercado-livre" className="font-medium text-[#0b57d0] hover:underline">
+          <Link href="/loja/mercado-livre" className="font-semibold text-[#fcd535] hover:underline">
             ← Voltar para todos os reviews
           </Link>
         </p>
       </article>
 
       {/* Barra fixa no rodapé */}
-      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-[#e0e3e7] bg-white/95 shadow-[0_-4px_16px_rgba(0,0,0,0.10)] backdrop-blur">
+      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-[#2b3139] bg-[#1e2329]/95 backdrop-blur">
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="min-w-0">
-            <p className="truncate text-sm font-medium">{p.nome}</p>
-            <p className="text-lg font-medium leading-tight">
+            <p className="truncate text-sm font-semibold text-white">{p.nome}</p>
+            <p className="text-lg font-bold leading-tight text-[#fcd535] [font-family:'IBM_Plex_Mono',ui-monospace,monospace] [font-variant-numeric:tabular-nums]">
               {formatBRL(p.precoBRL)}
-              <span className="ml-2 text-xs font-normal text-[#74777f]">
+              <span className="ml-2 text-xs font-normal text-[#707a8a]">
                 verificado em {formatDataBR(p.precoVerificadoEm)}
               </span>
             </p>
@@ -276,14 +281,14 @@ export default async function ReviewProdutoPage({
               href={urlCompra}
               target="_blank"
               rel="sponsored nofollow noopener"
-              className="flex h-12 shrink-0 items-center justify-center rounded-full bg-[#0b57d0] px-5 text-sm font-medium text-white shadow-md hover:bg-[#0842a0] sm:px-8"
+              className="flex h-12 shrink-0 items-center justify-center rounded-md bg-[#fcd535] px-5 text-sm font-semibold text-[#181a20] hover:bg-[#f0b90b] sm:px-8"
             >
               Ver no Mercado Livre
             </a>
           ) : (
             <span
               title="O link de afiliado deste produto ainda está sendo gerado"
-              className="flex h-12 shrink-0 cursor-not-allowed items-center justify-center rounded-full bg-[#e0e3e7] px-5 text-sm font-medium text-[#74777f] sm:px-8"
+              className="flex h-12 shrink-0 cursor-not-allowed items-center justify-center rounded-md bg-[#3a3a1f] px-5 text-sm font-semibold text-[#707a8a] sm:px-8"
             >
               Link em breve
             </span>

@@ -23,6 +23,9 @@ const FAIXAS: { value: FaixaPreco; label: string }[] = [
   { value: "acima-1000", label: "Acima de R$ 1.000" },
 ];
 
+const NUM =
+  "[font-family:'IBM_Plex_Mono',ui-monospace,SFMono-Regular,Menlo,monospace] [font-variant-numeric:tabular-nums]";
+
 function passaNaFaixa(preco: number, faixa: FaixaPreco): boolean {
   switch (faixa) {
     case "ate-200":
@@ -36,6 +39,11 @@ function passaNaFaixa(preco: number, faixa: FaixaPreco): boolean {
     default:
       return true;
   }
+}
+
+function desconto(p: Produto): number | null {
+  if (!p.precoAntigoBRL || p.precoAntigoBRL <= p.precoBRL) return null;
+  return Math.round((1 - p.precoBRL / p.precoAntigoBRL) * 100);
 }
 
 export default function LojaReviews({
@@ -88,13 +96,19 @@ export default function LojaReviews({
     setOrdem("relevancia");
   };
 
+  const selectCls =
+    "h-10 rounded-md border border-[#2b3139] bg-[#1e2329] px-3 text-sm text-[#eaecef] outline-none focus:border-[#fcd535] focus:ring-2 focus:ring-[#fcd535]/30";
+
   return (
     <div>
       {/* Busca + ordenação */}
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
         <label className="relative flex-1">
           <span className="sr-only">Buscar produtos</span>
-          <span aria-hidden className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-lg text-[#44474e]">
+          <span
+            aria-hidden
+            className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-lg text-[#707a8a]"
+          >
             ⌕
           </span>
           <input
@@ -102,15 +116,15 @@ export default function LojaReviews({
             value={busca}
             onChange={(e) => setBusca(e.target.value)}
             placeholder="Buscar por produto ou marca…"
-            className="h-14 w-full rounded-full border border-[#74777f] bg-white pl-11 pr-4 text-base text-[#1b1b1f] placeholder:text-[#44474e] shadow-sm outline-none focus:border-[#0b57d0] focus:ring-2 focus:ring-[#0b57d0]/20"
+            className="h-12 w-full rounded-lg border border-[#2b3139] bg-[#1e2329] pl-11 pr-4 text-base text-[#eaecef] placeholder:text-[#707a8a] outline-none focus:border-[#fcd535] focus:ring-2 focus:ring-[#fcd535]/30"
           />
         </label>
-        <label className="flex items-center gap-2 text-sm font-medium text-[#44474e]">
+        <label className="flex items-center gap-2 text-sm font-medium text-[#929aa5]">
           Ordenar
           <select
             value={ordem}
             onChange={(e) => setOrdem(e.target.value as Ordem)}
-            className="h-11 rounded-full border border-[#74777f] bg-white px-3 text-sm text-[#1b1b1f] shadow-sm outline-none focus:border-[#0b57d0]"
+            className={selectCls}
           >
             {ORDENS.map((o) => (
               <option key={o.value} value={o.value}>
@@ -131,10 +145,10 @@ export default function LojaReviews({
               type="button"
               onClick={() => setCategoria(c)}
               aria-pressed={ativo}
-              className={`h-9 shrink-0 rounded-lg border px-4 text-sm font-medium transition-colors ${
+              className={`h-9 shrink-0 rounded-md px-4 text-sm font-semibold transition-colors ${
                 ativo
-                  ? "border-transparent bg-[#0b57d0] text-white shadow-md"
-                  : "border-[#74777f] bg-white text-[#1b1b1f] hover:bg-[#e8eef7]"
+                  ? "bg-[#fcd535] text-[#181a20] hover:bg-[#f0b90b]"
+                  : "bg-[#1e2329] text-[#eaecef] hover:bg-[#2b3139]"
               }`}
             >
               {c}
@@ -145,12 +159,12 @@ export default function LojaReviews({
 
       {/* Filtros */}
       <div className="mt-3 flex flex-wrap items-center gap-3">
-        <label className="flex items-center gap-2 text-sm text-[#44474e]">
+        <label className="flex items-center gap-2 text-sm text-[#929aa5]">
           Preço
           <select
             value={faixa}
             onChange={(e) => setFaixa(e.target.value as FaixaPreco)}
-            className="h-10 rounded-full border border-[#74777f] bg-white px-3 text-sm text-[#1b1b1f] shadow-sm outline-none focus:border-[#0b57d0]"
+            className={selectCls}
           >
             {FAIXAS.map((f) => (
               <option key={f.value} value={f.value}>
@@ -159,12 +173,12 @@ export default function LojaReviews({
             ))}
           </select>
         </label>
-        <label className="flex items-center gap-2 text-sm text-[#44474e]">
+        <label className="flex items-center gap-2 text-sm text-[#929aa5]">
           Nota mínima
           <select
             value={notaMinima}
             onChange={(e) => setNotaMinima(Number(e.target.value))}
-            className="h-10 rounded-full border border-[#74777f] bg-white px-3 text-sm text-[#1b1b1f] shadow-sm outline-none focus:border-[#0b57d0]"
+            className={selectCls}
           >
             <option value={0}>Qualquer nota</option>
             <option value={8.5}>8,5 ou mais</option>
@@ -175,114 +189,130 @@ export default function LojaReviews({
           <button
             type="button"
             onClick={limpar}
-            className="h-10 rounded-full px-4 text-sm font-medium text-[#0b57d0] hover:bg-[#e8eef7]"
+            className="h-10 rounded-md px-4 text-sm font-semibold text-[#fcd535] hover:bg-[#1e2329]"
           >
             Limpar filtros
           </button>
         )}
       </div>
 
-      <p className="mt-6 text-sm text-[#44474e]" aria-live="polite">
-        {filtrados.length === 1
-          ? "1 produto encontrado"
-          : `${filtrados.length} produtos encontrados`}
+      <p className="mt-6 text-sm text-[#707a8a]" aria-live="polite">
+        <span className={`${NUM} font-semibold text-[#eaecef]`}>{filtrados.length}</span>{" "}
+        {filtrados.length === 1 ? "produto encontrado" : "produtos encontrados"}
       </p>
 
       {filtrados.length === 0 ? (
-        <div className="mt-6 rounded-3xl border border-[#e0e3e7] bg-white p-10 text-center shadow-sm">
-          <p className="text-lg font-medium text-[#1b1b1f]">Nada por aqui com esses filtros.</p>
-          <p className="mt-2 text-sm text-[#44474e]">
+        <div className="mt-6 rounded-xl bg-[#1e2329] p-10 text-center">
+          <p className="text-lg font-semibold text-white">Nada por aqui com esses filtros.</p>
+          <p className="mt-2 text-sm text-[#929aa5]">
             Tenta outra busca ou limpa os filtros para ver a lista completa.
           </p>
           <button
             type="button"
             onClick={limpar}
-            className="mt-6 h-11 rounded-full bg-[#0b57d0] px-6 text-sm font-medium text-white shadow-md hover:bg-[#0842a0]"
+            className="mt-6 h-11 rounded-md bg-[#fcd535] px-6 text-sm font-semibold text-[#181a20] hover:bg-[#f0b90b]"
           >
             Ver todos os produtos
           </button>
         </div>
       ) : (
-        <ul className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {filtrados.map((p) => (
-            <li
-              key={p.slug}
-              className="flex flex-col overflow-hidden rounded-3xl border border-[#e0e3e7] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.12),0_2px_8px_rgba(0,0,0,0.08)] transition-shadow hover:shadow-[0_2px_4px_rgba(0,0,0,0.14),0_8px_20px_rgba(0,0,0,0.12)]"
-            >
-              <Link href={`/loja/mercado-livre/${p.slug}`} className="block bg-[#f2f0ed]">
-                <img
-                  src={p.imagem}
-                  alt={p.imagemAlt}
-                  loading="lazy"
-                  className="aspect-[4/3] w-full object-contain p-4"
-                />
-              </Link>
-              <div className="flex flex-1 flex-col p-5">
-                <div className="flex items-center gap-2">
-                  <span className="rounded-md bg-[#e8eef7] px-2 py-1 text-xs font-medium text-[#0b57d0]">
-                    {p.categoria}
+        <ul className="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {filtrados.map((p) => {
+            const off = desconto(p);
+            return (
+              <li
+                key={p.slug}
+                className="flex flex-col overflow-hidden rounded-xl bg-[#1e2329] transition-colors hover:bg-[#232a31]"
+              >
+                <Link href={`/loja/mercado-livre/${p.slug}`} className="block p-3 pb-0">
+                  <span className="block overflow-hidden rounded-lg bg-white">
+                    <img
+                      src={p.imagem}
+                      alt={p.imagemAlt}
+                      loading="lazy"
+                      className="aspect-[4/3] w-full object-contain p-4"
+                    />
                   </span>
-                  <span className="text-sm font-medium text-[#44474e]">
-                    ★ {p.nota.toFixed(1).replace(".", ",")} / 10
-                  </span>
-                </div>
-                <h2 className="mt-3 text-lg font-medium leading-snug text-[#1b1b1f]">
-                  <Link href={`/loja/mercado-livre/${p.slug}`} className="hover:text-[#0b57d0] hover:underline">
-                    {p.nome}
-                  </Link>
-                </h2>
-                <p className="mt-1 text-sm text-[#44474e]">{p.marca}</p>
-                <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-[#44474e]">
-                  {p.descricaoCurta}
-                </p>
-                <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#44474e]">
-                  {p.vendidos && <span>{p.vendidos} no ML</span>}
-                  {p.avaliacaoML && (
-                    <span>
-                      {p.avaliacaoML.toFixed(1).replace(".", ",")} ★ no Mercado Livre
-                      {p.totalAvaliacoesML ? ` (${p.totalAvaliacoesML.toLocaleString("pt-BR")} avaliações)` : ""}
+                </Link>
+                <div className="flex flex-1 flex-col p-5">
+                  <div className="flex items-center gap-2">
+                    <span className="rounded bg-[#2b3139] px-2 py-1 text-xs font-semibold text-[#fcd535]">
+                      {p.categoria}
                     </span>
-                  )}
-                </div>
-                <div className="mt-4 flex items-baseline gap-2">
-                  {p.precoAntigoBRL && (
-                    <span className="text-sm text-[#74777f] line-through">
-                      {formatBRL(p.precoAntigoBRL)}
+                    <span className={`${NUM} text-sm font-semibold text-[#eaecef]`}>
+                      ★ {p.nota.toFixed(1).replace(".", ",")} / 10
                     </span>
-                  )}
-                  <span className="text-2xl font-medium text-[#1b1b1f]">{formatBRL(p.precoBRL)}</span>
-                </div>
-                <p className="mt-1 text-xs text-[#74777f]">
-                  Preço verificado em {formatDataBR(p.precoVerificadoEm)} · pode mudar
-                </p>
-                <div className="mt-5 flex gap-2">
-                  <Link
-                    href={`/loja/mercado-livre/${p.slug}`}
-                    className="flex h-11 flex-1 items-center justify-center rounded-full border border-[#0b57d0] px-4 text-sm font-medium text-[#0b57d0] hover:bg-[#e8eef7]"
-                  >
-                    Ler review
-                  </Link>
-                  {getUrlCompra(p) ? (
-                    <a
-                      href={getUrlCompra(p)!}
-                      target="_blank"
-                      rel="sponsored nofollow noopener"
-                      className="flex h-11 flex-1 items-center justify-center rounded-full bg-[#0b57d0] px-4 text-center text-sm font-medium text-white shadow-md hover:bg-[#0842a0]"
+                    {off && (
+                      <span className={`${NUM} ml-auto text-sm font-semibold text-[#0ecb81]`}>
+                        ▼ {off}%
+                      </span>
+                    )}
+                  </div>
+                  <h2 className="mt-3 text-lg font-semibold leading-snug text-white">
+                    <Link
+                      href={`/loja/mercado-livre/${p.slug}`}
+                      className="hover:text-[#fcd535]"
                     >
-                      Ver no Mercado Livre
-                    </a>
-                  ) : (
-                    <span
-                      title="O link de afiliado deste produto ainda está sendo gerado"
-                      className="flex h-11 flex-1 cursor-not-allowed items-center justify-center rounded-full bg-[#e0e3e7] px-4 text-center text-sm font-medium text-[#74777f]"
-                    >
-                      Link em breve
+                      {p.nome}
+                    </Link>
+                  </h2>
+                  <p className="mt-1 text-sm text-[#707a8a]">{p.marca}</p>
+                  <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-[#929aa5]">
+                    {p.descricaoCurta}
+                  </p>
+                  <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#707a8a]">
+                    {p.vendidos && <span>{p.vendidos} no ML</span>}
+                    {p.avaliacaoML && (
+                      <span>
+                        {p.avaliacaoML.toFixed(1).replace(".", ",")} ★ no Mercado Livre
+                        {p.totalAvaliacoesML
+                          ? ` (${p.totalAvaliacoesML.toLocaleString("pt-BR")} avaliações)`
+                          : ""}
+                      </span>
+                    )}
+                  </div>
+                  <div className="mt-4 flex items-baseline gap-2">
+                    {p.precoAntigoBRL && (
+                      <span className={`${NUM} text-sm text-[#707a8a] line-through`}>
+                        {formatBRL(p.precoAntigoBRL)}
+                      </span>
+                    )}
+                    <span className={`${NUM} text-2xl font-bold text-white`}>
+                      {formatBRL(p.precoBRL)}
                     </span>
-                  )}
+                  </div>
+                  <p className="mt-1 text-xs text-[#707a8a]">
+                    Preço verificado em {formatDataBR(p.precoVerificadoEm)} · pode mudar
+                  </p>
+                  <div className="mt-5 flex gap-2">
+                    <Link
+                      href={`/loja/mercado-livre/${p.slug}`}
+                      className="flex h-11 flex-1 items-center justify-center rounded-md bg-[#2b3139] px-4 text-sm font-semibold text-white hover:bg-[#363f4a]"
+                    >
+                      Ler review
+                    </Link>
+                    {getUrlCompra(p) ? (
+                      <a
+                        href={getUrlCompra(p)!}
+                        target="_blank"
+                        rel="sponsored nofollow noopener"
+                        className="flex h-11 flex-1 items-center justify-center rounded-md bg-[#fcd535] px-4 text-center text-sm font-semibold text-[#181a20] hover:bg-[#f0b90b]"
+                      >
+                        Ver no Mercado Livre
+                      </a>
+                    ) : (
+                      <span
+                        title="O link de afiliado deste produto ainda está sendo gerado"
+                        className="flex h-11 flex-1 cursor-not-allowed items-center justify-center rounded-md bg-[#3a3a1f] px-4 text-center text-sm font-semibold text-[#707a8a]"
+                      >
+                        Link em breve
+                      </span>
+                    )}
+                  </div>
                 </div>
-              </div>
-            </li>
-          ))}
+              </li>
+            );
+          })}
         </ul>
       )}
     </div>
