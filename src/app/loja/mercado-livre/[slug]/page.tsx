@@ -71,6 +71,8 @@ export default async function ReviewProdutoPage({
     itemReviewed: {
       "@type": "Product",
       name: p.nome,
+      description: p.veredito,
+      category: p.categoria,
       brand: { "@type": "Brand", name: p.marca },
       image: getImagens(p),
       offers: {
@@ -175,7 +177,7 @@ export default async function ReviewProdutoPage({
 
         <p className="mt-6 text-sm leading-relaxed text-[#707a8a]">
           Este review é baseado em especificações do fabricante e em avaliações de
-          quem comprou no Mercado Livre. Preços verificados em
+          quem comprou no Mercado Livre. Preços verificados em{" "}
           {formatDataBR(p.precoVerificadoEm)} e podem mudar.
         </p>
 

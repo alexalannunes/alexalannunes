@@ -80,9 +80,6 @@ export function formatBRL(valor: number): string {
 
 export function formatDataBR(iso: string): string {
   const [ano, mes, dia] = iso.split("-").map(Number);
-  return new Date(ano, mes - 1, dia).toLocaleDateString("pt-BR", {
-    day: "2-digit",
-    month: "long",
-    year: "numeric",
-  });
+  const meses = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+  return `${String(dia).padStart(2, "0")} ${meses[mes - 1]} ${ano}`;
 }
