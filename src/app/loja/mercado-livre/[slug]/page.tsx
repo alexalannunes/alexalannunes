@@ -115,9 +115,11 @@ export default async function ReviewProdutoPage({
           <Link
             href="/loja/mercado-livre"
             aria-label="Voltar para a loja"
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-[#1e2329] text-lg text-[#fcd535] hover:bg-[#2b3139]"
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#1e2329] text-[#fcd535] hover:bg-[#2b3139]"
           >
-            ←
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+              <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" />
+            </svg>
           </Link>
           <p className="truncate text-sm font-semibold text-[#707a8a]">
             <Link href="/loja/mercado-livre" className="text-[#fcd535] hover:underline">
@@ -269,8 +271,14 @@ export default async function ReviewProdutoPage({
         </p>
 
         <p className="mt-8">
-          <Link href="/loja/mercado-livre" className="font-semibold text-[#fcd535] hover:underline">
-            ← Voltar para todos os reviews
+          <Link
+            href="/loja/mercado-livre"
+            className="inline-flex items-center gap-2 font-semibold text-[#fcd535] hover:underline"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" />
+            </svg>
+            Voltar para todos os reviews
           </Link>
         </p>
       </article>
