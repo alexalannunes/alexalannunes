@@ -4005,5 +4005,193 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/adaptador-hub-usb-c-8-em-1-pdo-cabo-tipo-c-com-hdmi-4k-rj45-ethernet-e-leitor-de-cartao-para-macbook-ipad-notebook-tablet-e-pc/p/MLB78697478?pdp_filters=item_id%3AMLB7413454264",
     "vendidos": "+10 mil vendidos",
     "veredito": "Por R$ 46,42 na verificação de hoje, o hub PDO entrega o pacote que a maioria procura: monitor no HDMI, internet no cabo, pen drive, mouse e cartão de câmera, tudo em uma porta USB-C só, com selo de mais vendido e mais de 10 mil vendidos. O cuidado é com o que o anúncio não declara: potência do carregamento, velocidade da rede e taxa do HDMI ficam sem número, e a ficha diverge da descrição no tamanho do cabo. Para uso comum de home office, é uma compra bem redonda pelo preço."
+  },
+  {
+    "atualizadoEm": "2026-12-16",
+    "avaliacaoML": 4.7,
+    "categoria": "Cadeiras ergonômicas",
+    "comparativo": {
+      "colunas": [
+        "LuvinCo Genebra B500",
+        "Arcanis Marqs Home"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 529,99 (16/12/2026)",
+          "b": "R$ 439,99 (16/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "+50 mil vendidos",
+          "b": "+10 mil vendidos",
+          "rotulo": "Vendidos"
+        },
+        {
+          "a": "4,7 com 14.054 opiniões",
+          "b": "4,7 com 1.690 opiniões",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "2º em Cadeiras para Escritório",
+          "b": "3º em Cadeiras para Escritório",
+          "rotulo": "Ranking da categoria"
+        },
+        {
+          "a": "200 kg",
+          "b": "180 kg",
+          "rotulo": "Peso máximo suportado"
+        },
+        {
+          "a": "13,5 kg",
+          "b": "11,5 kg",
+          "rotulo": "Peso da cadeira"
+        },
+        {
+          "a": "49 cm de largura e 51 cm de profundidade",
+          "b": "50 cm de largura e 51 cm de profundidade",
+          "rotulo": "Assento"
+        },
+        {
+          "a": "60 cm",
+          "b": "60 cm",
+          "rotulo": "Altura do encosto"
+        },
+        {
+          "a": "44 cm a 54 cm",
+          "b": "44 cm a 54 cm",
+          "rotulo": "Altura do chão ao assento"
+        },
+        {
+          "a": "Malha, com enchimento de espuma",
+          "b": "Tecido respirável mesh",
+          "rotulo": "Estofamento"
+        }
+      ],
+      "resumo": "A Arcanis custa R$ 90 a menos na verificação de hoje e empata na nota média, com assento 1 cm mais largo e cadeira mais leve. A LuvinCo B500 responde com bem mais vendas e opiniões, peso suportado maior, de 200 kg contra 180 kg, e a posição logo acima no ranking da categoria. Quem quer gastar o mínimo possível olha a Arcanis com carinho; quem prefere o modelo mais vendido e com mais histórico de compradores vai de B500.",
+      "titulo": "Cadeira LuvinCo Genebra B500 vs Arcanis Marqs Home"
+    },
+    "contras": [
+      "O anúncio não exibe garantia do produto na ficha nem na descrição, só devolução grátis em 30 dias e Compra Garantida",
+      "Requer montagem em casa, embora inclua o manual",
+      "Não tem apoio para os pés, e a ficha ainda diverge: traz material do aro para pés como metal, mas diz que não tem aro para pés",
+      "Divergências do próprio anúncio: o título traz Genebra e NR-17, mas a descrição chama só de B500 e a ficha indica linha Gerencial, sem campo NR-17",
+      "A ficha diz estrutura de plástico com acabamento galvanizado, uma combinação confusa para quem lê a ficha antes de comprar"
+    ],
+    "dataPublicacao": "2026-12-16",
+    "descricaoCurta": "Cadeira ergonômica LuvinCo Genebra B500 preta com suporte lombar dinâmico, encosto em malha respirável, apoio de cabeça e braços ajustáveis, selo de mais vendido e 2º lugar em Cadeiras para Escritório no Mercado Livre, por R$ 529,99 na verificação de 16/12/2026.",
+    "faq": [
+      {
+        "pergunta": "A cadeira LuvinCo Genebra B500 suporta quantos quilos?",
+        "resposta": "Segundo a ficha técnica do anúncio, o peso máximo suportado é de 200 kg. A cadeira em si pesa 13,5 kg."
+      },
+      {
+        "pergunta": "Ela tem ajuste de altura e reclina?",
+        "resposta": "Sim. A altura do chão ao assento vai de 44 cm a 54 cm, o encosto é reclinável com mecanismo basculante e a faixa de inclinação informada vai de 90 graus a 130 graus. Os braços também são ajustáveis e ela tem apoio de cabeça."
+      },
+      {
+        "pergunta": "Precisa montar a cadeira em casa?",
+        "resposta": "Sim. A ficha diz que requer montagem e que inclui o manual de montagem. O anúncio não detalha o conteúdo da caixa além disso."
+      },
+      {
+        "pergunta": "O preço de R$ 529,99 é no Pix?",
+        "resposta": "Na verificação de 16/12/2026, o preço principal de R$ 529,99 não trazia o rótulo de preço no Pix ao lado, e o anúncio também exibia 12x de R$ 44,17 sem juros com cartão Mercado Pago. Preço de anúncio muda com o tempo, então confira o valor atual antes de fechar."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_764756-MLA96570589252_112025-F.webp",
+    "imagemAlt": "Cadeira de escritório ergonômica LuvinCo Genebra B500 preta com encosto em malha, suporte lombar e apoio de cabeça",
+    "imagens": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_764756-MLA96570589252_112025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_749456-MLA90740208111_082025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_661299-MLA90543600298_082025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_774623-MLA90740129127_082025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_762120-MLA90353928588_082025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_847977-MLA90740129141_082025-F.webp"
+    ],
+    "linkAfiliado": "https://meli.la/2srS7gg",
+    "marca": "LuvinCo",
+    "nome": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh",
+    "nota": 8.4,
+    "palavrasChave": [
+      "cadeira ergonomica luvinco b500",
+      "cadeira genebra b500",
+      "cadeira escritorio ergonomica mais vendida",
+      "cadeira home office suporte lombar",
+      "cadeira ergonomica mercado livre"
+    ],
+    "paraQuem": "Para quem passa o dia sentado trabalhando ou estudando e quer suporte lombar, encosto em malha respirável, apoio de cabeça e braços ajustáveis sem ir para a faixa das cadeiras premium; para quem precisa de peso suportado alto, até 200 kg segundo a ficha; para quem prefere comprar o modelo mais vendido da categoria, de loja oficial e com envio pelo Full.",
+    "paraQuemNao": "Para quem quer a cadeira já montada, porque ela requer montagem; para quem faz questão de apoio para os pés, que ela não tem; para quem quer garantia do produto declarada no anúncio, porque ela não aparece na ficha nem na descrição; para quem se incomoda com divergências de ficha, como o NR-17 do título sem campo correspondente.",
+    "precoAntigoBRL": 906.53,
+    "precoBRL": 529.99,
+    "precoVerificadoEm": "2026-12-16",
+    "pros": [
+      "Selo de mais vendido, 2º em Cadeiras para Escritório, com mais de 50 mil vendidos e nota 4,7 em 14.054 opiniões",
+      "Suporte lombar dinâmico, encosto em malha respirável e assento estofado com espuma, combinação boa para jornada longa",
+      "Apoio de cabeça, braços ajustáveis, ajuste de altura do assento e encosto reclinável de 90 graus a 130 graus",
+      "Peso máximo suportado de 200 kg segundo a ficha, acima do comum nessa faixa de preço",
+      "Loja oficial LuvinCo, MercadoLíder Platinum, com envio pelo Full e mais de 50 unidades disponíveis na verificação"
+    ],
+    "slug": "cadeira-ergonomica-luvinco-genebra-b500",
+    "specs": [
+      {
+        "rotulo": "Marca e modelo",
+        "valor": "LuvinCo, linha Gerencial na ficha, modelo B500; o título traz Genebra B500 NR-17"
+      },
+      {
+        "rotulo": "Cor",
+        "valor": "Preto"
+      },
+      {
+        "rotulo": "Estofamento",
+        "valor": "Malha no encosto, enchimento de espuma no assento, segundo a ficha"
+      },
+      {
+        "rotulo": "Estrutura",
+        "valor": "Plástico na ficha, com acabamento galvanizado informado"
+      },
+      {
+        "rotulo": "Suporte lombar",
+        "valor": "Dinâmico, ajustável segundo a descrição"
+      },
+      {
+        "rotulo": "Encosto",
+        "valor": "60 cm de altura e 50 cm de largura, reclinável com mecanismo basculante, inclinação de 90 graus a 130 graus"
+      },
+      {
+        "rotulo": "Assento",
+        "valor": "49 cm de largura e 51 cm de profundidade"
+      },
+      {
+        "rotulo": "Altura",
+        "valor": "Cadeira de 120 cm a 130 cm; do chão ao assento, de 44 cm a 54 cm"
+      },
+      {
+        "rotulo": "Medidas gerais",
+        "valor": "62 cm de largura, 56 cm de profundidade e base com 65 cm de diâmetro"
+      },
+      {
+        "rotulo": "Peso",
+        "valor": "Cadeira com 13,5 kg; peso máximo suportado de 200 kg"
+      },
+      {
+        "rotulo": "Ajustes e extras",
+        "valor": "Giratória, com rodas, altura ajustável, braços ajustáveis e apoio de cabeça; sem apoio para os pés e sem luzes"
+      },
+      {
+        "rotulo": "Montagem",
+        "valor": "Requer montagem e inclui manual; conteúdo da caixa não detalhado no anúncio"
+      },
+      {
+        "rotulo": "Garantia exibida",
+        "valor": "Não exibida na ficha nem na descrição; o anúncio mostra devolução grátis em 30 dias e Compra Garantida"
+      },
+      {
+        "rotulo": "Preço verificado",
+        "valor": "R$ 529,99 em 16/12/2026, de R$ 906,53, com 41% OFF exibidos e sem rótulo de preço no Pix junto ao preço principal; também exibido 12x de R$ 44,17 sem juros com cartão Mercado Pago"
+      }
+    ],
+    "totalAvaliacoesML": 14054,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-genebra-b500-nr-17-luvinco-cor-preto-com-suporte-lombar-estofado-mesh/p/MLB46220740?pdp_filters=item_id:MLB5329836232",
+    "vendidos": "+50 mil vendidos",
+    "veredito": "Por R$ 529,99 na verificação de hoje, a LuvinCo Genebra B500 é a cadeira que a maioria está comprando para o home office: 2º lugar em Cadeiras para Escritório, mais de 50 mil vendidos e nota 4,7 em mais de 14 mil opiniões. O pacote é completo para o preço, com suporte lombar dinâmico, encosto em malha, apoio de cabeça, braços ajustáveis e peso suportado de 200 kg. Os cuidados são a montagem em casa, a falta de apoio para os pés e a garantia que o anúncio não declara. Para quem senta o dia todo e quer sair da cadeira comum sem gastar o dobro, é uma escolha bem segura."
   }
 ]
