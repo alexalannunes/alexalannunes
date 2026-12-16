@@ -3654,5 +3654,153 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/cartao-de-memoria-micro-sd-sandisk-ultra-microsdxc-128gb-sdsqunr-128g-com-adaptador/p/MLB24588020",
     "vendidos": "+100 mil vendidos",
     "veredito": "O SanDisk Ultra de 128 GB é aquele item simples que resolve um problema chato: falta de espaço. Ele lidera a categoria no Mercado Livre, tem nota alta com quase 20 mil opiniões e custa pouco na verificação de hoje. O limite dele é claro: é cartão para celular, tablet e vídeo em Full HD, não para 4K pesado, drone ou câmera de ação. Dentro desse uso, é a compra mais redonda da categoria."
+  },
+  {
+    "atualizadoEm": "2026-12-16",
+    "avaliacaoML": 4.9,
+    "categoria": "Carregadores turbo",
+    "comparativo": {
+      "colunas": [
+        "Basike GaN 67W",
+        "Ice Coorel GaN 65W"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 71,29 (16/12/2026)",
+          "b": "R$ 98,98 (16/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "+1000 vendidos",
+          "b": "+5 mil vendidos",
+          "rotulo": "Vendidos"
+        },
+        {
+          "a": "4,9 com 188 opiniões",
+          "b": "4,9 com 844 opiniões",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "67W, 2 USB-C e 1 USB-A",
+          "b": "65W, 2 USB-C e 1 USB-A",
+          "rotulo": "Potência e portas"
+        },
+        {
+          "a": "Sim",
+          "b": "Sim, cabo de 1 m",
+          "rotulo": "Cabo incluso"
+        },
+        {
+          "a": "A",
+          "b": "B",
+          "rotulo": "Eficiência energética Brasil"
+        }
+      ],
+      "resumo": "Os dois carregam celular, tablet e notebook leve com GaN e três portas. O Ice Coorel vende mais e tem mais opiniões. O Basike custa menos nesta verificação, entrega 67W e tem eficiência A na ficha. Para quem quer o menor preço com cabo incluso, o Basike leva vantagem.",
+      "titulo": "Basike GaN 67W vs Ice Coorel GaN 65W"
+    },
+    "contras": [
+      "A ficha classifica o tipo de uso como celular, mesmo com o título citando MacBook, então confira a potência que o seu notebook pede",
+      "Com as três portas em uso ao mesmo tempo, a potência é dividida entre os aparelhos",
+      "A ficha diz modelo MD-CAR273 e a descrição chama de MD-CAR273C, uma divergência do próprio anúncio",
+      "São 188 opiniões no topo do anúncio, bem menos que os concorrentes mais vendidos",
+      "O preço varia entre vendedores na mesma página, com opções a partir de R$ 67,27, então confira quem vende antes de fechar"
+    ],
+    "dataPublicacao": "2026-12-16",
+    "descricaoCurta": "Carregador GaN de 67W com duas portas USB-C, uma USB-A e cabo incluso, para carregar celular, tablet e notebook leve com uma fonte só, por R$ 71,29 na verificação de 16/12/2026.",
+    "faq": [
+      {
+        "pergunta": "O carregador Basike de 67W serve para notebook?",
+        "resposta": "O título do anúncio cita MacBook e a potência máxima é de 67W na porta USB-C1, o que atende notebooks leves que carregam por USB-C. A ficha, porém, classifica o tipo de uso como celular. Confira quantos watts o seu notebook pede antes de comprar."
+      },
+      {
+        "pergunta": "Dá para carregar três aparelhos ao mesmo tempo?",
+        "resposta": "Sim. São duas portas USB-C e uma USB-A. Com vários aparelhos ligados, a potência total é dividida de forma inteligente, então cada um carrega mais devagar do que sozinho."
+      },
+      {
+        "pergunta": "Acompanha cabo?",
+        "resposta": "Sim. A ficha informa que inclui cabo e o título fala em um cabo USB-C incluso."
+      },
+      {
+        "pergunta": "Ele é bivolt?",
+        "resposta": "Sim. A voltagem de entrada informada é 127/220V, então funciona nas tomadas das duas voltagens comuns no Brasil."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_923673-MLA120047977771_102026-O.webp",
+    "imagemAlt": "Carregador de parede Basike GaN Turbo 67W preto com três portas e cabo USB-C",
+    "linkAfiliado": "https://meli.la/26rqDZA",
+    "marca": "Basike",
+    "nome": "Carregador de Parede Basike GaN Turbo 67W 3 Portas 2 USB-C e 1 USB-A com Cabo USB-C Preto",
+    "nota": 8.4,
+    "palavrasChave": [
+      "carregador basike 67w",
+      "carregador gan 67w",
+      "carregador turbo usb-c",
+      "carregador 67w preço",
+      "carregador basike mercado livre"
+    ],
+    "paraQuem": "Para quem quer uma fonte só para celular, tablet e notebook leve; para quem viaja ou trabalha fora e quer carregar mais de um aparelho na mesma tomada; para quem procura carregamento rápido gastando pouco.",
+    "paraQuemNao": "Para quem tem notebook que pede mais de 67W, porque a potência máxima dele é 67W; para quem quer carregar três aparelhos todos na velocidade máxima ao mesmo tempo; para quem prefere marcas com muito mais opiniões no anúncio.",
+    "precoAntigoBRL": 109,
+    "precoBRL": 71.29,
+    "precoVerificadoEm": "2026-12-16",
+    "pros": [
+      "67W com tecnologia GaN, potência de sobra para celular e tablet e suficiente para notebook leve por USB-C",
+      "Três portas, duas USB-C e uma USB-A, para carregar mais de um aparelho na mesma tomada",
+      "Cabo USB-C incluso, sem precisar comprar separado",
+      "Bivolt 127/220V, com proteção contra sobrecarga e eficiência energética A na ficha",
+      "Nota 4,9 e selo de mais vendido no Mercado Livre, com mais de 1000 vendidos"
+    ],
+    "slug": "carregador-basike-gan-67w",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "MD-CAR273 na ficha técnica; a descrição do anúncio cita MD-CAR273C"
+      },
+      {
+        "rotulo": "Potência máxima",
+        "valor": "67W com tecnologia GaN, até 67W na porta USB-C1"
+      },
+      {
+        "rotulo": "Portas",
+        "valor": "3 portas de carga: 2 USB-C e 1 USB-A"
+      },
+      {
+        "rotulo": "Cabo",
+        "valor": "Cabo USB-C incluso, segundo o título e a ficha"
+      },
+      {
+        "rotulo": "Voltagem",
+        "valor": "Entrada 127/220V, bivolt"
+      },
+      {
+        "rotulo": "Tipo",
+        "valor": "Carregador de parede, velocidade de carga turbo"
+      },
+      {
+        "rotulo": "Cor",
+        "valor": "Preto, com opção branco no anúncio"
+      },
+      {
+        "rotulo": "Proteção",
+        "valor": "Proteção contra sobrecarga, segundo a ficha"
+      },
+      {
+        "rotulo": "Eficiência",
+        "valor": "Eficiência energética Brasil A"
+      },
+      {
+        "rotulo": "Homologação",
+        "valor": "Anatel Nº 1352613686, segundo o anúncio"
+      },
+      {
+        "rotulo": "Preço verificado",
+        "valor": "R$ 71,29 em 16/12/2026, de R$ 109, sem rótulo de preço no Pix no anúncio; 18x de R$ 4,80 com cartão Mercado Pago exibido na página"
+      }
+    ],
+    "totalAvaliacoesML": 188,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/carregador-de-parede-basike-gan-turbo-67w-com-3-portas-2-usb-c-e-1-usb-a-1-cabo-usb-c-para-iphone-macbook-e-samsung-galaxy-bivolt-preto/p/MLB80834481?pdp_filters=item_id:MLB5444519151",
+    "vendidos": "+1000 vendidos",
+    "veredito": "O Basike GaN de 67W resolve a bagunça de fontes na tomada: celular, tablet e um notebook leve carregam com um carregador só, com cabo incluso e preço baixo na verificação de hoje. O cuidado é conferir a potência do seu notebook, porque a ficha classifica o uso como celular mesmo com o título citando MacBook, e lembrar que três aparelhos ao mesmo tempo dividem a potência. Dentro desse uso, é uma compra bem redonda."
   }
 ]
