@@ -3802,5 +3802,171 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/carregador-de-parede-basike-gan-turbo-67w-com-3-portas-2-usb-c-e-1-usb-a-1-cabo-usb-c-para-iphone-macbook-e-samsung-galaxy-bivolt-preto/p/MLB80834481?pdp_filters=item_id:MLB5444519151",
     "vendidos": "+1000 vendidos",
     "veredito": "O Basike GaN de 67W resolve a bagunça de fontes na tomada: celular, tablet e um notebook leve carregam com um carregador só, com cabo incluso e preço baixo na verificação de hoje. O cuidado é conferir a potência do seu notebook, porque a ficha classifica o uso como celular mesmo com o título citando MacBook, e lembrar que três aparelhos ao mesmo tempo dividem a potência. Dentro desse uso, é uma compra bem redonda."
+  },
+  {
+    "atualizadoEm": "2026-12-16",
+    "avaliacaoML": 4.8,
+    "categoria": "Hubs USB-C",
+    "comparativo": {
+      "colunas": [
+        "PDO 8 em 1",
+        "Anker 7 em 1"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 46,42 (16/12/2026)",
+          "b": "R$ 158,97 (16/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "+10 mil vendidos",
+          "b": "+5 mil vendidos",
+          "rotulo": "Vendidos"
+        },
+        {
+          "a": "4,8 com 13.332 opiniões",
+          "b": "4,9 com 1.032 opiniões",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "8, com RJ45 Ethernet",
+          "b": "7, sem RJ45 no título e na ficha",
+          "rotulo": "Portas"
+        },
+        {
+          "a": "4K, sem taxa informada",
+          "b": "4K a 60 Hz",
+          "rotulo": "HDMI"
+        },
+        {
+          "a": "Entrada USB-C Power Delivery, sem potência em watts informada",
+          "b": "Power Delivery de até 85W",
+          "rotulo": "Carregamento do notebook"
+        },
+        {
+          "a": "15 cm na ficha, cerca de 20 cm na descrição",
+          "b": "25 cm",
+          "rotulo": "Cabo"
+        },
+        {
+          "a": "Selo de 1 ano na imagem principal",
+          "b": "18 meses em texto no anúncio",
+          "rotulo": "Garantia exibida"
+        }
+      ],
+      "resumo": "O Anker custa bem mais e devolve em HDMI 4K a 60 Hz declarada, Power Delivery de até 85W e garantia de 18 meses em texto. O PDO custa menos, tem uma porta a mais com internet cabeada e vende mais. Para quem quer gastar pouco e precisa de cabo de rede no notebook, o PDO leva vantagem.",
+      "titulo": "Hub USB-C PDO 8 em 1 vs Anker 7 em 1"
+    },
+    "contras": [
+      "O anúncio não informa a potência em watts do Power Delivery, então não dá para saber com quantos watts ele carrega o notebook",
+      "Também não informa a velocidade da porta RJ45, se é 10/100 ou Gigabit, nem a taxa do HDMI além de 4K",
+      "Divergências do próprio anúncio: o cabo tem 15 cm na ficha e cerca de 20 cm na descrição, e a ficha diz 8 portas enquanto a descrição fala em sete conexões antes de listar oito itens",
+      "A ficha chama o modelo de Régua Extensão USB e Hub Usb 3.0, nomes genéricos que não batem com o título 8 em 1",
+      "Cabo curto, de 15 a 20 cm conforme a parte do anúncio, deixa o hub pendurado perto da lateral do notebook"
+    ],
+    "dataPublicacao": "2026-12-16",
+    "descricaoCurta": "Hub USB-C 8 em 1 com HDMI 4K, internet cabeada, leitores de cartão e entrada para carregar o notebook, com selo de mais vendido e 2º lugar em Hubs USB no Mercado Livre, por R$ 46,42 na verificação de 16/12/2026.",
+    "faq": [
+      {
+        "pergunta": "O hub PDO 8 em 1 funciona em MacBook e notebook Windows?",
+        "resposta": "Sim, segundo o anúncio. A ficha lista Linux, Windows, iOS e macOS, e a descrição cita MacBook Air e Pro, iPad Pro e Air e notebooks Dell, Lenovo, HP, Samsung, Acer e Asus com USB-C. O vendedor avisa que a porta USB-C do aparelho precisa suportar saída de vídeo para o HDMI funcionar."
+      },
+      {
+        "pergunta": "Dá para carregar o notebook enquanto usa o hub?",
+        "resposta": "Sim. Ele tem uma entrada USB-C Power Delivery para ligar o carregador e carregar o notebook durante o uso. O anúncio não informa a potência em watts dessa entrada, então confira se ela atende o seu notebook antes de fechar."
+      },
+      {
+        "pergunta": "A porta de rede do hub PDO é Gigabit?",
+        "resposta": "O anúncio não informa a velocidade da porta RJ45, só diz que ela serve para internet cabeada. Quem precisa de rede Gigabit confirmada deve conferir com o vendedor ou olhar um modelo que declare a velocidade."
+      },
+      {
+        "pergunta": "Quantas portas tem o hub PDO 8 em 1?",
+        "resposta": "O título e a ficha dizem 8 portas: 2 USB-A, 2 USB-C, leitor SD, leitor micro SD, HDMI 4K, RJ45 e a entrada USB-C de carregamento, conforme a lista da descrição. A mesma descrição fala em sete conexões em um trecho, uma divergência do próprio anúncio."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_671426-MLA118816312990_102026-R.webp",
+    "imagemAlt": "Adaptador hub USB-C 8 em 1 PDO prateado com portas HDMI, RJ45 e leitores de cartão",
+    "linkAfiliado": "https://meli.la/2Zav2rQ",
+    "marca": "PDO",
+    "nome": "Adaptador Hub USB-C 8 em 1 PDO Cabo tipo C com HDMI 4K, RJ45 Ethernet e Leitor de Cartão para MacBook, iPad, Notebook, Tablet e PC",
+    "nota": 8.3,
+    "palavrasChave": [
+      "hub usb-c 8 em 1",
+      "hub usb c pdo",
+      "adaptador usb c hdmi 4k",
+      "hub usb c mais vendido",
+      "hub usb c mercado livre"
+    ],
+    "paraQuem": "Para quem tem notebook ou MacBook só com USB-C e precisa ligar monitor, cabo de rede, mouse, pen drive e cartão de câmera ao mesmo tempo; para quem monta o home office gastando pouco e quer carregar o notebook pela mesma peça.",
+    "paraQuemNao": "Para quem precisa de rede Gigabit e Power Delivery com potência declarada, porque o anúncio não informa nenhuma das duas; para quem usa monitor 4K a 60 Hz e quer essa taxa garantida em texto; para quem prefere cabo mais longo e ficha sem divergências.",
+    "precoAntigoBRL": 69.9,
+    "precoBRL": 46.42,
+    "precoVerificadoEm": "2026-12-16",
+    "pros": [
+      "Oito conexões em uma peça só: HDMI 4K, RJ45 para internet cabeada, 2 USB-A, 2 USB-C, leitores SD e micro SD e entrada de carregamento",
+      "Selo de mais vendido, 2º em Hubs USB, com mais de 10 mil vendidos e nota 4,8 em 13.332 opiniões",
+      "Entrada USB-C Power Delivery para carregar o notebook enquanto usa as outras portas",
+      "Corpo em alumínio, compacto, com luz indicadora e proteção contra sobrecarga segundo a ficha",
+      "Loja oficial PDO Store, com envio pelo Full e mais de 50 unidades disponíveis na verificação"
+    ],
+    "slug": "hub-usb-c-pdo-8-em-1",
+    "specs": [
+      {
+        "rotulo": "Marca e fabricante",
+        "valor": "PDO Store na ficha; fabricante PDO"
+      },
+      {
+        "rotulo": "Modelo",
+        "valor": "Régua Extensão USB na ficha; modelo alfanumérico Hub Usb 3.0"
+      },
+      {
+        "rotulo": "Portas",
+        "valor": "8 portas: 2 USB-A, 2 USB-C, leitor SD, leitor micro SD, HDMI 4K, RJ45 Ethernet e entrada USB-C Power Delivery, conforme a descrição"
+      },
+      {
+        "rotulo": "HDMI",
+        "valor": "Saída HDMI 4K para TV, monitor ou projetor; taxa de atualização não informada"
+      },
+      {
+        "rotulo": "Rede",
+        "valor": "Porta RJ45 para internet cabeada; velocidade não informada no anúncio"
+      },
+      {
+        "rotulo": "USB",
+        "valor": "USB 3.0 com retrocompatibilidade na ficha, taxa de transferência de 5 Gbps; a descrição cita compatibilidade com USB 3.1, 3.0 e 2.0"
+      },
+      {
+        "rotulo": "Carregamento",
+        "valor": "Entrada USB-C Power Delivery; potência em watts não informada"
+      },
+      {
+        "rotulo": "Cabo",
+        "valor": "15 cm na ficha técnica; cerca de 20 cm na descrição do vendedor"
+      },
+      {
+        "rotulo": "Compatibilidade",
+        "valor": "Linux, Windows, iOS e macOS na ficha; a descrição cita Windows, Mac OS e Linux"
+      },
+      {
+        "rotulo": "Cor e construção",
+        "valor": "Prateado, corpo em alumínio, luz indicadora de funcionamento, sem botão de ligar e desligar"
+      },
+      {
+        "rotulo": "Proteção e homologação",
+        "valor": "Proteção contra sobrecarga; homologação Anatel Nº 54652214418"
+      },
+      {
+        "rotulo": "Garantia exibida",
+        "valor": "Selo de 1 ano de garantia na imagem principal do anúncio"
+      },
+      {
+        "rotulo": "Preço verificado",
+        "valor": "R$ 46,42 em 16/12/2026, de R$ 69,90, sem rótulo de preço no Pix junto ao preço principal; outras opções na mesma página a partir de R$ 46,42"
+      }
+    ],
+    "totalAvaliacoesML": 13332,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/adaptador-hub-usb-c-8-em-1-pdo-cabo-tipo-c-com-hdmi-4k-rj45-ethernet-e-leitor-de-cartao-para-macbook-ipad-notebook-tablet-e-pc/p/MLB78697478?pdp_filters=item_id%3AMLB7413454264",
+    "vendidos": "+10 mil vendidos",
+    "veredito": "Por R$ 46,42 na verificação de hoje, o hub PDO entrega o pacote que a maioria procura: monitor no HDMI, internet no cabo, pen drive, mouse e cartão de câmera, tudo em uma porta USB-C só, com selo de mais vendido e mais de 10 mil vendidos. O cuidado é com o que o anúncio não declara: potência do carregamento, velocidade da rede e taxa do HDMI ficam sem número, e a ficha diverge da descrição no tamanho do cabo. Para uso comum de home office, é uma compra bem redonda pelo preço."
   }
 ]
