@@ -30,6 +30,7 @@ export interface Produto {
   totalAvaliacoesML: number | null;
   vendidos: string | null;
   imagem: string;
+  imagens?: string[];
   imagemAlt: string;
   urlMercadoLivre: string | null;
   linkAfiliado: string | null;
@@ -57,6 +58,12 @@ export function getCategorias(): string[] {
   return Array.from(new Set(products.map((p) => p.categoria))).sort((a, b) =>
     a.localeCompare(b, "pt-BR"),
   );
+}
+
+/** Fotos do produto: galeria quando existe, senão só a foto principal. */
+export function getImagens(p: Produto): string[] {
+  const fotos = (p.imagens ?? []).filter(Boolean);
+  return fotos.length > 0 ? fotos : [p.imagem].filter(Boolean);
 }
 
 /** URL de compra: link de afiliado quando existe, senão o anúncio do ML. */

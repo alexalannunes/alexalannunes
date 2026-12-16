@@ -5,10 +5,12 @@ import { SITE_URL } from "@/lib/site";
 import {
   formatBRL,
   formatDataBR,
+  getImagens,
   getProduto,
   getUrlCompra,
   products,
 } from "@/lib/products";
+import { GaleriaProduto } from "@/components/reviews/galeria-produto";
 
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
@@ -38,12 +40,10 @@ export async function generateMetadata({
       url: `${SITE_URL}/loja/mercado-livre/${p.slug}`,
       title,
       description,
-      images: [
-        {
-          url: p.imagem,
-          alt: p.imagemAlt,
-        },
-      ],
+      images: getImagens(p).map((url) => ({
+        url,
+        alt: p.imagemAlt,
+      })),
     },
     twitter: {
       card: "summary_large_image",
@@ -72,7 +72,7 @@ export default async function ReviewProdutoPage({
       "@type": "Product",
       name: p.nome,
       brand: { "@type": "Brand", name: p.marca },
-      image: p.imagem,
+      image: getImagens(p),
       offers: {
         "@type": "Offer",
         url: urlCompra ?? `${SITE_URL}/loja/mercado-livre/${p.slug}`,
@@ -133,13 +133,7 @@ export default async function ReviewProdutoPage({
           {p.vendidos ? ` · ${p.vendidos}` : ""}
         </p>
 
-        <div className="mt-6 overflow-hidden rounded-3xl border border-[#e0e3e7] bg-white shadow-sm">
-          <img
-            src={p.imagem}
-            alt={p.imagemAlt}
-            className="aspect-[4/3] w-full bg-[#f2f0ed] object-contain p-6"
-          />
-        </div>
+        <GaleriaProduto imagens={getImagens(p)} alt={p.imagemAlt} />
 
         <div className="mt-6 rounded-3xl border border-[#e0e3e7] bg-white p-6 shadow-sm">
           <p className="text-lg font-medium">
