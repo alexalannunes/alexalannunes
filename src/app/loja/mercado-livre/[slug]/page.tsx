@@ -103,21 +103,32 @@ export default async function ReviewProdutoPage({
 
   return (
     <main
-      className="min-h-screen bg-[#0b0e11] pb-28 text-[#eaecef] [font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe_UI',Roboto,sans-serif]"
+      className="min-h-screen bg-[#0b0e11] pb-44 text-[#eaecef] [font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe_UI',Roboto,sans-serif]"
       style={{ colorScheme: "dark" }}
     >
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <article className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
-        <p className="text-sm font-semibold text-[#707a8a]">
-          <Link href="/loja/mercado-livre" className="text-[#fcd535] hover:underline">
-            Reviews
+      <header className="border-b border-[#2b3139]">
+        <div className="mx-auto flex h-16 max-w-3xl items-center gap-3 px-4 sm:px-6">
+          <Link
+            href="/loja/mercado-livre"
+            aria-label="Voltar para a loja"
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-[#1e2329] text-lg text-[#fcd535] hover:bg-[#2b3139]"
+          >
+            ←
           </Link>
-          {" / "}
-          {p.categoria}
-        </p>
+          <p className="truncate text-sm font-semibold text-[#707a8a]">
+            <Link href="/loja/mercado-livre" className="text-[#fcd535] hover:underline">
+              Reviews
+            </Link>
+            {" / "}
+            {p.categoria}
+          </p>
+        </div>
+      </header>
+      <article className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
 
         <h1 className="mt-3 text-3xl font-bold leading-[1.15] tracking-[-0.3px] text-white sm:text-[40px]">
           {p.nome}: vale a pena?
@@ -142,16 +153,16 @@ export default async function ReviewProdutoPage({
           <p className="mt-2 leading-relaxed text-[#929aa5]">{p.veredito}</p>
           <div className="mt-4 flex flex-wrap items-baseline gap-2">
             {p.precoAntigoBRL && (
-              <span className="text-base text-[#707a8a] line-through [font-family:'IBM_Plex_Mono',ui-monospace,monospace] [font-variant-numeric:tabular-nums]">
+              <span className="text-base text-[#707a8a] line-through [font-family:'IBM_Plex_Sans',Inter,-apple-system,sans-serif] [font-variant-numeric:tabular-nums]">
                 {formatBRL(p.precoAntigoBRL)}
               </span>
             )}
             {p.precoAntigoBRL && p.precoAntigoBRL > p.precoBRL && (
-              <span className="text-sm font-semibold text-[#0ecb81] [font-family:'IBM_Plex_Mono',ui-monospace,monospace] [font-variant-numeric:tabular-nums]">
+              <span className="text-sm font-semibold text-[#0ecb81] [font-family:'IBM_Plex_Sans',Inter,-apple-system,sans-serif] [font-variant-numeric:tabular-nums]">
                 ▼ {Math.round((1 - p.precoBRL / p.precoAntigoBRL) * 100)}%
               </span>
             )}
-            <span className="text-[32px] font-bold leading-none text-[#fcd535] [font-family:'IBM_Plex_Mono',ui-monospace,monospace] [font-variant-numeric:tabular-nums]">{formatBRL(p.precoBRL)}</span>
+            <span className="text-[32px] font-bold leading-none text-[#fcd535] [font-family:'IBM_Plex_Sans',Inter,-apple-system,sans-serif] [font-variant-numeric:tabular-nums]">{formatBRL(p.precoBRL)}</span>
             <span className="text-sm text-[#929aa5]">no Mercado Livre</span>
           </div>
           <p className="mt-1 text-xs text-[#707a8a]">
@@ -266,33 +277,29 @@ export default async function ReviewProdutoPage({
 
       {/* Barra fixa no rodapé */}
       <div className="fixed inset-x-0 bottom-0 z-50 border-t border-[#2b3139] bg-[#1e2329]/95 backdrop-blur">
-        <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
-          <div className="min-w-0">
-            <p className="truncate text-sm font-semibold text-white">{p.nome}</p>
-            <p className="text-lg font-bold leading-tight text-[#fcd535] [font-family:'IBM_Plex_Mono',ui-monospace,monospace] [font-variant-numeric:tabular-nums]">
-              {formatBRL(p.precoBRL)}
-              <span className="ml-2 text-xs font-normal text-[#707a8a]">
-                verificado em {formatDataBR(p.precoVerificadoEm)}
-              </span>
-            </p>
-          </div>
+        <div className="mx-auto flex max-w-3xl flex-col gap-2 px-4 py-3 sm:px-6">
+          <p className="truncate text-sm font-semibold text-white">{p.nome}</p>
           {urlCompra ? (
             <a
               href={urlCompra}
               target="_blank"
               rel="sponsored nofollow noopener"
-              className="flex h-12 shrink-0 items-center justify-center rounded-md bg-[#fcd535] px-5 text-sm font-semibold text-[#181a20] hover:bg-[#f0b90b] sm:px-8"
+              className="flex h-12 w-full items-center justify-center rounded-md bg-[#fcd535] px-5 text-base font-semibold text-[#181a20] hover:bg-[#f0b90b]"
             >
-              Ver no Mercado Livre
+              Ver no Mercado Livre por {formatBRL(p.precoBRL)}
             </a>
           ) : (
             <span
               title="O link de afiliado deste produto ainda está sendo gerado"
-              className="flex h-12 shrink-0 cursor-not-allowed items-center justify-center rounded-md bg-[#3a3a1f] px-5 text-sm font-semibold text-[#707a8a] sm:px-8"
+              className="flex h-12 w-full cursor-not-allowed items-center justify-center rounded-md bg-[#3a3a1f] px-5 text-base font-semibold text-[#707a8a]"
             >
               Link em breve
             </span>
           )}
+          <p className="text-center text-xs text-[#707a8a]">
+            Preço verificado em {formatDataBR(p.precoVerificadoEm)} · pode mudar, confira
+            no anúncio
+          </p>
         </div>
       </div>
     </main>

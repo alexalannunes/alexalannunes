@@ -24,7 +24,7 @@ const FAIXAS: { value: FaixaPreco; label: string }[] = [
 ];
 
 const NUM =
-  "[font-family:'IBM_Plex_Mono',ui-monospace,SFMono-Regular,Menlo,monospace] [font-variant-numeric:tabular-nums]";
+  "[font-family:'IBM_Plex_Sans',Inter,-apple-system,sans-serif] [font-variant-numeric:tabular-nums]";
 
 function passaNaFaixa(preco: number, faixa: FaixaPreco): boolean {
   switch (faixa) {
@@ -216,27 +216,27 @@ export default function LojaReviews({
           </button>
         </div>
       ) : (
-        <ul className="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-4 columns-2 gap-3 sm:gap-6 lg:columns-3">
           {filtrados.map((p) => {
             const off = desconto(p);
             return (
               <li
                 key={p.slug}
-                className="flex flex-col overflow-hidden rounded-xl bg-[#1e2329] transition-colors hover:bg-[#232a31]"
+                className="mb-3 flex break-inside-avoid flex-col overflow-hidden rounded-xl bg-[#1e2329] transition-colors hover:bg-[#232a31] sm:mb-6"
               >
-                <Link href={`/loja/mercado-livre/${p.slug}`} className="block p-3 pb-0">
+                <Link href={`/loja/mercado-livre/${p.slug}`} className="block p-2 pb-0 sm:p-3 sm:pb-0">
                   <span className="block overflow-hidden rounded-lg bg-white">
                     <img
                       src={p.imagem}
                       alt={p.imagemAlt}
                       loading="lazy"
-                      className="aspect-[4/3] w-full object-contain p-4"
+                      className="max-h-[420px] w-full object-contain p-3 sm:p-4"
                     />
                   </span>
                 </Link>
-                <div className="flex flex-1 flex-col p-5">
+                <div className="flex flex-1 flex-col p-3 sm:p-5">
                   <div className="flex items-center gap-2">
-                    <span className="rounded bg-[#2b3139] px-2 py-1 text-xs font-semibold text-[#fcd535]">
+                    <span className="hidden rounded bg-[#2b3139] px-2 py-1 text-xs font-semibold text-[#fcd535] sm:inline">
                       {p.categoria}
                     </span>
                     <span className={`${NUM} text-sm font-semibold text-[#eaecef]`}>
@@ -248,7 +248,7 @@ export default function LojaReviews({
                       </span>
                     )}
                   </div>
-                  <h2 className="mt-3 text-lg font-semibold leading-snug text-white">
+                  <h2 className="mt-3 text-sm font-semibold leading-snug text-white sm:text-lg">
                     <Link
                       href={`/loja/mercado-livre/${p.slug}`}
                       className="hover:text-[#fcd535]"
@@ -257,7 +257,7 @@ export default function LojaReviews({
                     </Link>
                   </h2>
                   <p className="mt-1 text-sm text-[#707a8a]">{p.marca}</p>
-                  <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-[#929aa5]">
+                  <p className="mt-2 hidden text-sm leading-relaxed text-[#929aa5] sm:line-clamp-2">
                     {p.descricaoCurta}
                   </p>
                   <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#707a8a]">
@@ -277,14 +277,14 @@ export default function LojaReviews({
                         {formatBRL(p.precoAntigoBRL)}
                       </span>
                     )}
-                    <span className={`${NUM} text-2xl font-bold text-white`}>
+                    <span className={`${NUM} text-lg font-bold text-white sm:text-2xl`}>
                       {formatBRL(p.precoBRL)}
                     </span>
                   </div>
                   <p className="mt-1 text-xs text-[#707a8a]">
                     Preço verificado em {formatDataBR(p.precoVerificadoEm)} · pode mudar
                   </p>
-                  <div className="mt-5 flex gap-2">
+                  <div className="mt-5 flex flex-col gap-2 sm:flex-row">
                     <Link
                       href={`/loja/mercado-livre/${p.slug}`}
                       className="flex h-11 flex-1 items-center justify-center rounded-md bg-[#2b3139] px-4 text-sm font-semibold text-white hover:bg-[#363f4a]"

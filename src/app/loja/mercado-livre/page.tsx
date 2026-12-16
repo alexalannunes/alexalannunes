@@ -44,7 +44,7 @@ export default function ReviewsPage() {
   };
 
   const num =
-    "[font-family:'IBM_Plex_Mono',ui-monospace,SFMono-Regular,Menlo,monospace] [font-variant-numeric:tabular-nums]";
+    "[font-family:'IBM_Plex_Sans',Inter,-apple-system,sans-serif] [font-variant-numeric:tabular-nums]";
 
   return (
     <main
@@ -59,18 +59,12 @@ export default function ReviewsPage() {
       {/* Barra superior */}
       <div className="border-b border-[#2b3139]">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
-          <Link href="/" className="text-base font-bold tracking-wide text-[#fcd535]">
-            ALEX ALAN NUNES
-          </Link>
+          <span className="text-base font-bold tracking-wide text-[#fcd535]">
+            REVIEWS TECH
+          </span>
           <nav className="flex items-center gap-5 text-sm font-medium text-[#929aa5]">
             <span className="text-white">Reviews</span>
             <span className="hidden sm:inline">Mercado Livre</span>
-            <Link
-              href="/"
-              className="rounded-md bg-[#fcd535] px-4 py-2 text-sm font-semibold text-[#181a20] hover:bg-[#f0b90b]"
-            >
-              Portfólio
-            </Link>
           </nav>
         </div>
       </div>
@@ -137,8 +131,11 @@ export default function ReviewsPage() {
             avaliação com estrelas é a média do Mercado Livre, quando o anúncio
             informa. Novos reviews entram todos os dias, às 8h, 14h e 20h.
           </p>
-          <p className="mt-6 text-sm font-bold tracking-wide text-[#181a20]">
-            ALEX ALAN NUNES
+          <p className="mt-6 text-sm text-[#707a8a]">
+            Reviews por{" "}
+            <Link href="/" className="font-bold tracking-wide text-[#181a20] hover:underline">
+              ALEX ALAN NUNES
+            </Link>
           </p>
         </div>
       </footer>
