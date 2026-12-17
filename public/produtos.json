@@ -4547,5 +4547,168 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/lampada-led-10w-rgb-inteligente-wifi-smart-color-elgin/p/MLB21619136?pdp_filters=item_id%3AMLB6717961268",
     "vendidos": "+100 mil vendidos",
     "veredito": "Por pouco mais de R$ 30, a Elgin Smart Color é o jeito mais barato de colocar cor e comando de voz na luz de casa: soquete comum, bivolt, app próprio e mais de 100 mil vendidos com nota 4,8. Ela não é a mais brilhante da faixa e o anúncio tropeça em alguns detalhes da ficha, como temperatura de cor e Google Home. Para quarto, abajur e luminária, entrega o que promete por um preço difícil de bater."
+  },
+  {
+    "atualizadoEm": "2026-12-17",
+    "avaliacaoML": 4.8,
+    "categoria": "HDs externos",
+    "comparativo": {
+      "colunas": [
+        "Seagate Expansion 1 TB",
+        "Toshiba Canvio Basics 1 TB"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 648,79, antes R$ 730, 11% OFF (17/12/2026)",
+          "b": "R$ 748, antes R$ 1.081,90, 30% OFF (17/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "MAIS VENDIDO, 5º em HDs e SSDs Seagate",
+          "b": "MAIS VENDIDO, 16º em HDs",
+          "rotulo": "Selo e ranking"
+        },
+        {
+          "a": "+100 mil vendidos",
+          "b": "+10 mil vendidos",
+          "rotulo": "Vendidos"
+        },
+        {
+          "a": "4,8 com 3.222 opiniões",
+          "b": "4,8 com 9.637 opiniões",
+          "rotulo": "Avaliação no ML"
+        },
+        {
+          "a": "1 TB, 2,5 polegadas, 5.400 rpm, USB 3.0",
+          "b": "1 TB, 2,5 polegadas, 5.400 rpm, USB 3.0",
+          "rotulo": "Capacidade e conexão"
+        },
+        {
+          "a": "170 g na ficha e 181,44 g na descrição",
+          "b": "149 g",
+          "rotulo": "Peso"
+        },
+        {
+          "a": "Windows 8 e 7 na ficha; Windows e macOS na descrição",
+          "b": "Windows 10 no resumo do anúncio",
+          "rotulo": "Compatibilidade exibida"
+        },
+        {
+          "a": "Prazo de garantia não exibido no anúncio",
+          "b": "12 meses de garantia de fábrica",
+          "rotulo": "Garantia exibida"
+        }
+      ],
+      "resumo": "Os dois têm 1 TB, USB 3.0, nota 4,8 e selo de mais vendido. O Seagate custa cerca de R$ 100 a menos e passou de 100 mil vendidos. O Toshiba é mais leve, tem mais opiniões e exibe 12 meses de garantia de fábrica, ponto que o anúncio do Seagate não mostra. Para pagar menos pelo mesmo espaço, o Seagate leva. Se a garantia escrita no anúncio pesar mais, o Toshiba compensa a diferença.",
+      "titulo": "Seagate Expansion 1 TB vs Toshiba Canvio Basics 1 TB"
+    },
+    "contras": [
+      "É HDD de 5.400 rpm: copia bem arquivos grandes, mas não tem a velocidade de um SSD externo",
+      "Sem resistência a água, poeira ou choques, segundo a ficha técnica",
+      "O anúncio não exibiu prazo de garantia do produto, só devolução grátis em 30 dias e Compra Garantida",
+      "Divergências no anúncio: modelo STEA1000400 no título e na ficha e STKM1000400 na descrição; peso de 170 g na ficha e 181,44 g na descrição",
+      "A ficha lista Windows 8 e 7 e a descrição fala em Windows e macOS, então quem usa Mac vale confirmar com o vendedor antes de fechar"
+    ],
+    "dataPublicacao": "2026-12-17",
+    "descricaoCurta": "HD externo portátil Seagate Expansion de 1 TB, USB 3.0, com selo de mais vendido e mais de 100 mil vendidos no Mercado Livre, por R$ 648,79 na verificação de 17/12/2026.",
+    "faq": [
+      {
+        "pergunta": "O HD externo Seagate Expansion de 1 TB precisa de fonte de energia?",
+        "resposta": "Pelo anúncio, ele é um modelo portátil de 2,5 polegadas com cabo USB 3.0 incluso, pensado para plugar e usar em notebook e PC. O anúncio não lista fonte de energia entre os acessórios."
+      },
+      {
+        "pergunta": "O Seagate Expansion funciona no Mac?",
+        "resposta": "A descrição do anúncio diz que ele é compatível com a maioria dos sistemas Windows e macOS, mas a ficha técnica lista só Windows 8 e Windows 7. Como os dois trechos divergem, quem usa Mac vale confirmar com o vendedor antes de comprar."
+      },
+      {
+        "pergunta": "Quanto cabe em 1 TB de HD externo?",
+        "resposta": "Cabe muita foto, vídeo e documento: é espaço de sobra para cópia de segurança do notebook, biblioteca de fotos da família e arquivos de trabalho. Para quem guarda vídeo em 4K em grande volume, um modelo de 2 TB ou mais dura mais tempo."
+      },
+      {
+        "pergunta": "Vale mais o Seagate Expansion ou o Toshiba Canvio Basics?",
+        "resposta": "Os dois têm 1 TB, USB 3.0 e nota 4,8. Na verificação de 17/12/2026, o Seagate custava R$ 648,79 e o Toshiba R$ 748, com 12 meses de garantia exibidos no anúncio. O Seagate vence no preço e em vendas; o Toshiba, na garantia escrita e no peso menor."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_833722-MLA109761116835_032026-F.webp",
+    "imagemAlt": "HD externo portátil Seagate Expansion de 1 TB preto ao lado da caixa",
+    "imagens": [
+      "https://http2.mlstatic.com/D_NQ_NP_833722-MLA109761116835_032026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_804939-MLA95667929234_102025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_795236-MLA83755730285_042025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_628913-MLA83462961774_042025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_638580-MLA83755570721_042025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_864128-MLU75358701565_032024-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_716159-MLA91572487916_092025-F.webp"
+    ],
+    "linkAfiliado": "https://meli.la/311daSU",
+    "marca": "Seagate",
+    "nome": "Hd Externo Portátil Seagate Expansion STEA1000400 1tb Usb 3.0 Preto",
+    "nota": 8.0,
+    "palavrasChave": [
+      "hd externo seagate 1tb",
+      "seagate expansion preço",
+      "hd externo mais vendido mercado livre",
+      "hd externo portátil usb 3.0",
+      "hd externo para notebook"
+    ],
+    "paraQuem": "Para quem precisa de espaço extra para cópia de segurança, fotos, vídeos e documentos, quer plugar no notebook ou no PC e usar, e prefere uma marca conhecida com mais de 100 mil vendidos no Mercado Livre.",
+    "paraQuemNao": "Para quem quer velocidade de SSD, porque este é um HDD de 5.400 rpm; para quem leva o HD para todo lado sem cuidado, porque ele não tem resistência a água, poeira ou choques; e para quem faz questão de garantia longa escrita no anúncio.",
+    "precoAntigoBRL": 730,
+    "precoBRL": 648.79,
+    "precoVerificadoEm": "2026-12-17",
+    "pros": [
+      "Selo de mais vendido no Mercado Livre, com mais de 100 mil vendidos e nota 4,8 em 3.222 opiniões",
+      "1 TB de espaço em corpo portátil de 2,5 polegadas, fácil de levar na mochila",
+      "USB 3.0 com cabo incluso, e compatibilidade também com USB 2.0",
+      "Preço de R$ 648,79 na verificação de 17/12/2026, abaixo dos R$ 730 exibidos como preço anterior",
+      "Acompanha cabo USB 3.0 e manual, segundo a ficha do anúncio"
+    ],
+    "slug": "hd-externo-seagate-expansion-1tb",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "Seagate Expansion STEA1000400 no título e na ficha; a descrição cita STKM1000400"
+      },
+      {
+        "rotulo": "Capacidade",
+        "valor": "1 TB"
+      },
+      {
+        "rotulo": "Tipo",
+        "valor": "HDD externo portátil de 2,5 polegadas, 5.400 rpm, cache de 32 MB"
+      },
+      {
+        "rotulo": "Conexão",
+        "valor": "USB 3.0, com compatibilidade com USB 2.0; a descrição cita 5 Gb/s"
+      },
+      {
+        "rotulo": "Compatibilidade",
+        "valor": "Windows 8 e Windows 7 na ficha; a descrição fala em maioria dos sistemas Windows e macOS"
+      },
+      {
+        "rotulo": "Resistência",
+        "valor": "Sem resistência a água, poeira ou choques, segundo a ficha"
+      },
+      {
+        "rotulo": "Dimensões e peso",
+        "valor": "11,7 x 8 x 1,48 cm e 170 g na ficha; a descrição cita 11,7 x 8 x 1,5 cm e 181,44 g"
+      },
+      {
+        "rotulo": "Acessórios incluídos",
+        "valor": "Cabo USB 3.0 e manual"
+      },
+      {
+        "rotulo": "Garantia",
+        "valor": "Prazo de garantia não exibido no anúncio; devolução grátis em 30 dias"
+      },
+      {
+        "rotulo": "Preço verificado",
+        "valor": "R$ 648,79 em 17/12/2026, sem rótulo de preço no Pix no anúncio; antes R$ 730, 11% OFF; parcelamento exibido de 18x R$ 42,88 no cartão Mercado Pago"
+      }
+    ],
+    "totalAvaliacoesML": 3222,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/hd-externo-portatil-seagate-expansion-stea1000400-1tb-usb-30-preto/p/MLB6085395?pdp_filters=item_id%3AMLB7912781018",
+    "vendidos": "+100 mil vendidos",
+    "veredito": "O Expansion de 1 TB é o HD externo clássico de quem só quer espaço e simplicidade: pluga no USB 3.0, copia os arquivos e guarda na gaveta ou na mochila. Ele não é rápido como um SSD, não tem proteção contra queda ou água e o anúncio nem exibe prazo de garantia, com divergências de modelo e peso entre ficha e descrição. Mesmo assim, com selo de mais vendido, mais de 100 mil vendidos e preço abaixo do Toshiba concorrente na verificação de 17/12/2026, ele segue sendo a compra direta para cópia de segurança e arquivo pessoal."
   }
 ]
