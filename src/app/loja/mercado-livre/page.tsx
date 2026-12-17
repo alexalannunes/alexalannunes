@@ -3,6 +3,7 @@ import Link from "next/link";
 import { SITE_URL } from "@/lib/site";
 import { getCategorias, products } from "@/lib/products";
 import LojaReviews from "@/components/reviews/loja-reviews";
+import { guias } from "@/lib/guias";
 
 export const metadata: Metadata = {
   title: "Reviews de produtos: os mais vendidos do Mercado Livre",
@@ -64,6 +65,9 @@ export default function ReviewsPage() {
           </span>
           <nav className="flex items-center gap-5 text-sm font-medium text-[#929aa5]">
             <span className="text-white">Reviews</span>
+            <Link href="/loja/mercado-livre/guias" className="hover:text-[#fcd535]">
+              Guias
+            </Link>
             <span className="hidden sm:inline">Mercado Livre</span>
           </nav>
         </div>
@@ -119,6 +123,31 @@ export default function ReviewsPage() {
         <div className="mt-12">
           <LojaReviews produtos={products} categorias={categorias} />
         </div>
+
+        <section className="mt-20">
+          <h2 className="text-2xl font-semibold text-white">
+            Guias de compra <span className="text-[#fcd535]">e comparativos</span>
+          </h2>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#929aa5]">
+            Não sabe por onde começar? Os guias juntam os produtos da lojinha por
+            objetivo e orçamento, com tabela comparativa de preço, nota e vendas.
+          </p>
+          <ul className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {guias.map((g) => (
+              <li key={g.slug} className="rounded-xl bg-[#1e2329] p-6">
+                <h3 className="text-lg font-semibold leading-snug text-white">
+                  <Link
+                    href={`/loja/mercado-livre/guias/${g.slug}`}
+                    className="hover:text-[#fcd535]"
+                  >
+                    {g.titulo}
+                  </Link>
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#929aa5]">{g.descricao}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
 
       {/* Rodapé claro, inversão deliberada sobre o corpo escuro */}

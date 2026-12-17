@@ -10,6 +10,7 @@ import {
   getUrlCompra,
   products,
 } from "@/lib/products";
+import { guias } from "@/lib/guias";
 import { GaleriaProduto } from "@/components/reviews/galeria-produto";
 
 export function generateStaticParams() {
@@ -271,6 +272,26 @@ export default async function ReviewProdutoPage({
         <p className="mt-3 leading-relaxed">
           <strong>Nota: {p.nota.toFixed(1).replace(".", ",")} / 10.</strong> {p.veredito}
         </p>
+
+        {guias.some((g) => g.itens.some((item) => item.slug === p.slug)) && (
+          <>
+            <h2 className="mt-12 text-2xl font-semibold text-white">Veja também</h2>
+            <ul className="mt-4 space-y-2">
+              {guias
+                .filter((g) => g.itens.some((item) => item.slug === p.slug))
+                .map((g) => (
+                  <li key={g.slug}>
+                    <Link
+                      href={`/loja/mercado-livre/guias/${g.slug}`}
+                      className="font-semibold text-[#fcd535] hover:underline"
+                    >
+                      {g.titulo}
+                    </Link>
+                  </li>
+                ))}
+            </ul>
+          </>
+        )}
 
         <p className="mt-8">
           <Link
