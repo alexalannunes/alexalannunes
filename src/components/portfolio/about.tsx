@@ -1,58 +1,134 @@
+"use client";
+
+import { useRef } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useGSAP } from "@gsap/react";
+
+gsap.registerPlugin(ScrollTrigger, useGSAP);
+
+const PILLARS = [
+  "Desenvolvimento web",
+  "Sistemas e aplicações",
+  "Performance e experiência",
+  "SEO e presença digital",
+  "Tráfego pago",
+];
+
 export function About() {
+  const root = useRef<HTMLElement>(null);
+
+  useGSAP(
+    () => {
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce) return;
+      gsap.from(".about-heading-line", {
+        immediateRender: false,
+        yPercent: 110, autoAlpha: 0, duration: 1, stagger: 0.12, ease: "power3.out",
+        scrollTrigger: { trigger: root.current, start: "top 75%", once: true },
+      });
+      gsap.from(".about-pillar", {
+        immediateRender: false,
+        y: 20, autoAlpha: 0, duration: 0.6, stagger: 0.06, ease: "power3.out",
+        scrollTrigger: { trigger: ".about-pillars", start: "top 85%", once: true },
+      });
+      gsap.to(".about-parallax", {
+        yPercent: -14, ease: "none",
+        scrollTrigger: { trigger: root.current, start: "top bottom", end: "bottom top", scrub: true },
+      });
+    },
+    { scope: root }
+  );
+
   return (
-    <section
-      id="sobre"
-      className="relative border-t border-pf-line px-5 py-20 sm:px-8 lg:py-28"
-    >
+    <section ref={root} id="sobre" className="relative overflow-hidden border-b border-pf-line px-5 py-24 sm:px-8 lg:py-32">
+      <div aria-hidden="true" className="about-parallax pointer-events-none absolute right-[8%] top-16 font-display text-[18vw] font-semibold leading-none tracking-tighter text-white/[0.018]">
+        9+
+      </div>
+
       <div className="mx-auto max-w-6xl">
-        <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
-          <div data-reveal>
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-pf-accent">
+        <div className="grid gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+          <div>
+            <p className="about-label mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-pf-accent">
               Sobre mim
             </p>
-            <h2 className="font-display text-balance text-3xl font-semibold leading-tight tracking-tight text-pf-content sm:text-4xl">
-              Tecnologia com propósito. Presença digital com estratégia.
+            <h2 className="font-display text-balance text-3xl font-semibold leading-[1.08] tracking-tight text-pf-content sm:text-4xl lg:text-[3.2rem]">
+              <span className="block overflow-hidden pb-[0.06em]">
+                <span className="about-heading-line block">Experiência técnica.</span>
+              </span>
+              <span className="block overflow-hidden pb-[0.06em]">
+                <span className="about-heading-line block text-pf-muted">Visão de negócio.</span>
+              </span>
             </h2>
-          </div>
 
-          <div className="space-y-6" data-reveal style={{ "--reveal-delay": "120ms" } as React.CSSProperties}>
-            <p className="text-base leading-relaxed text-pf-muted sm:text-lg">
-              Sou desenvolvedor front-end com mais de nove anos de experiência
-              construindo aplicações web escaláveis. Ao longo da carreira,
-              otimizei dashboards que processam grandes volumes de dados,
-              migrei sistemas legados para React e TypeScript e entreguei
-              interfaces que precisam sustentar carga real de uso.
-            </p>
-            <p className="text-base leading-relaxed text-pf-muted sm:text-lg">
-              Trabalho com React, Next.js e TypeScript, sempre pensando em
-              performance, acessibilidade e manutenibilidade. Gosto de
-              entender o problema antes de escolher a tecnologia, e de medir o
-              resultado depois de entregar.
-            </p>
-            <p className="text-base leading-relaxed text-pf-muted sm:text-lg">
-              Hoje aplico essa mesma bagagem técnica em projetos próprios,
-              onde cada detalhe do site — do carregamento ao posicionamento no
-              Google — existe para apoiar um objetivo de negócio.
-            </p>
+            <div className="about-body-wrap mt-8 space-y-5">
+              <p className="about-body text-base leading-relaxed text-pf-muted sm:text-lg">
+                Sou Alex Alan Nunes, desenvolvedor web com mais de 9 anos de
+                experiência. Já construí interfaces, aplicações e sistemas que
+                precisam funcionar bem de verdade — com desempenho, clareza e
+                espaço para crescer.
+              </p>
+              <p className="about-body text-base leading-relaxed text-pf-muted sm:text-lg">
+                Além do desenvolvimento, também atuo com marketing digital e
+                tráfego pago. Isso me permite conectar a parte técnica com o que
+                realmente importa para o negócio: ser encontrado, gerar confiança
+                e trazer oportunidades.
+              </p>
+              <p className="about-body text-base font-medium leading-relaxed text-pf-content sm:text-lg">
+                Não entrego apenas uma página ou uma ferramenta. Entendo o
+                problema, identifico o que precisa ser feito e construo a solução.
+              </p>
+            </div>
 
-            <ul className="flex flex-wrap gap-2 pt-2">
-              {[
-                "React",
-                "Next.js",
-                "TypeScript",
-                "Node.js",
-                "Performance",
-                "SEO técnico",
-                "Acessibilidade",
-              ].map((tag) => (
+            <ul className="about-pillars mt-9 flex flex-wrap gap-2.5">
+              {PILLARS.map((pillar) => (
                 <li
-                  key={tag}
-                  className="rounded-full border border-pf-line bg-pf-surface/50 px-3 py-1.5 text-xs font-medium text-pf-muted"
+                  key={pillar}
+                  className="about-pillar rounded-full border border-pf-line bg-pf-surface/40 px-4 py-2 text-xs font-medium tracking-wide text-pf-muted"
                 >
-                  {tag}
+                  {pillar}
                 </li>
               ))}
             </ul>
+          </div>
+
+          <div className="about-aside relative">
+            <div className="relative overflow-hidden rounded-3xl border border-pf-line bg-gradient-to-b from-pf-surface/70 to-pf-bg p-8 sm:p-10">
+              <div aria-hidden="true" className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-[radial-gradient(circle,rgba(75,107,255,0.25),transparent_70%)] blur-2xl" />
+              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-pf-muted">Como eu trabalho</p>
+
+              <div className="mt-8 space-y-8">
+                {[
+                  {
+                    title: "Clareza antes de código",
+                    text: "Antes de construir, entendo o objetivo do negócio e o que realmente precisa ser resolvido.",
+                  },
+                  {
+                    title: "Execução com padrão alto",
+                    text: "Desenvolvimento cuidadoso, com atenção a desempenho, experiência e manutenção.",
+                  },
+                  {
+                    title: "Visão de ponta a ponta",
+                    text: "Do site à captação de clientes, as peças precisam trabalhar juntas.",
+                  },
+                ].map((item, i) => (
+                  <div key={item.title} className="flex gap-5">
+                    <span className="font-display text-sm font-semibold text-pf-accent">0{i + 1}</span>
+                    <div>
+                      <h3 className="font-display text-lg font-semibold text-pf-content">{item.title}</h3>
+                      <p className="mt-2 text-sm leading-relaxed text-pf-muted">{item.text}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-10 border-t border-pf-line pt-6">
+                <p className="font-display text-2xl font-semibold tracking-tight text-pf-content">
+                  Um parceiro técnico
+                  <span className="text-pf-muted"> para o seu negócio.</span>
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>

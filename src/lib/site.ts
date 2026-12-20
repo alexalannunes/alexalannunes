@@ -3,12 +3,13 @@ export const SITE_URL =
   "https://alexalannunes.com";
 
 export const WHATSAPP_URL =
-  "https://wa.me/5588982217760?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20p%C3%A1gina%20profissional";
+  "https://wa.me/5588982217760?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20digital";
 
 export const NAV_LINKS = [
   { label: "Início", href: "#inicio" },
-  { label: "Sobre mim", href: "#sobre" },
+  { label: "Sobre", href: "#sobre" },
   { label: "Serviços", href: "#servicos" },
+  { label: "Processo", href: "#processo" },
   { label: "Contato", href: "#contato" },
 ] as const;
 
@@ -36,4 +37,4 @@ export const SOCIAL_LINKS = [
 ] as const;
 
 export const SITE_DESCRIPTION =
-  "Desenvolvedor web com foco em performance, escalabilidade e presença digital. Sites profissionais, landing pages e visibilidade no Google para negócios que querem crescer.";
+  "Sites, sistemas e estratégias digitais para empresas que querem crescer. Desenvolvimento web, presença digital, SEO e tráfego pago com foco em resultado.";

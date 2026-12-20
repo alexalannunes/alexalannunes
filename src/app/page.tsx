@@ -3,7 +3,9 @@ import localFont from "next/font/local";
 import { About } from "@/components/portfolio/about";
 import { Contact } from "@/components/portfolio/contact";
 import { Hero } from "@/components/portfolio/hero";
-import { RevealObserver } from "@/components/portfolio/reveal-observer";
+import { Manifesto } from "@/components/portfolio/manifesto";
+import { Process } from "@/components/portfolio/process";
+import { ScrollProgress } from "@/components/portfolio/scroll-progress";
 import { Services } from "@/components/portfolio/services";
 import { SiteFooter } from "@/components/portfolio/site-footer";
 import { SiteHeader } from "@/components/portfolio/site-header";
@@ -23,7 +25,7 @@ const spaceGrotesk = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Alex Alan Nunes | Desenvolvedor Web",
+  title: "Alex Alan Nunes | Sites, sistemas e estratégias digitais",
   description: SITE_DESCRIPTION,
   alternates: {
     canonical: "/",
@@ -32,12 +34,12 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     url: `${SITE_URL}/`,
-    title: "Alex Alan Nunes | Desenvolvedor Web",
+    title: "Alex Alan Nunes | Sites, sistemas e estratégias digitais",
     description: SITE_DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alex Alan Nunes | Desenvolvedor Web",
+    title: "Alex Alan Nunes | Sites, sistemas e estratégias digitais",
     description: SITE_DESCRIPTION,
   },
 };
@@ -51,13 +53,15 @@ export default function HomePage() {
         spaceGrotesk.variable
       )}
     >
-      <RevealObserver />
+      <ScrollProgress />
       <StructuredData />
       <SiteHeader />
-      <main>
+      <main className="overflow-x-clip">
         <Hero />
         <About />
         <Services />
+        <Manifesto />
+        <Process />
         <Contact />
       </main>
       <SiteFooter />
