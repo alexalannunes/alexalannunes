@@ -5903,5 +5903,177 @@
     "urlMercadoLivre": "https://www.mercadolivre.com.br/cafeteira-eletrica-electrolux-15-xicaras-efficient-ecm10/p/MLB18927374",
     "vendidos": "+50 mil vendidos",
     "veredito": "A ECM10 é a cafeteira de filtro que o Brasil mais compra no Mercado Livre por um motivo simples: ela faz o básico bem, custa pouco e não ocupa a bancada. O antigotejamento e o filtro permanente resolvem o uso de todo dia, e a garantia de 12 meses dá segurança. Só confira a voltagem antes de comprar, porque ela não é bivolt, e não espere 15 canecas grandes de uma jarra de 600 mL. Para café passado em casa, pelo preço verificado, é a compra mais segura da categoria."
+  },
+  {
+    "atualizadoEm": "2026-12-20",
+    "avaliacaoML": 4.8,
+    "categoria": "Ares-condicionados",
+    "comparativo": {
+      "colunas": [
+        "LG Inverter Smart AI 12.000 BTUs",
+        "Elgin Eco Inverter II Wi-Fi 12.000 BTUs"
+      ],
+      "linhas": [
+        {
+          "a": "R$ 3.055, antes R$ 4.225,79, sem rótulo de preço no Pix (20/12/2026)",
+          "b": "R$ 2.315,69, antes R$ 2.490, sem rótulo de preço no Pix (20/12/2026)",
+          "rotulo": "Preço no ML"
+        },
+        {
+          "a": "+10 mil vendidos, 4,8 com 1.165 opiniões, 1º em Ares Condicionados",
+          "b": "+10 mil vendidos, 4,9 com 1.330 opiniões",
+          "rotulo": "Vendidos e avaliação"
+        },
+        {
+          "a": "12.000 BTU, só frio, inverter, 220V",
+          "b": "12.000 BTU, só frio, inverter, 220V",
+          "rotulo": "Capacidade e ciclo"
+        },
+        {
+          "a": "Wi-Fi, LG ThinQ, Amazon Alexa e Google Assistant",
+          "b": "Wi-Fi, AC Elgin, Amazon Alexa e Google Assistant",
+          "rotulo": "Wi-Fi e assistentes"
+        },
+        {
+          "a": "Classe A, IDRS 6,5 segundo a descrição",
+          "b": "Classe A, SEER 7 segundo o anúncio",
+          "rotulo": "Eficiência informada"
+        },
+        {
+          "a": "R-32",
+          "b": "R-32",
+          "rotulo": "Gás refrigerante"
+        },
+        {
+          "a": "83,7 x 18,9 x 30,8 cm, 8,7 kg",
+          "b": "75,5 x 20 x 29,5 cm, 7,65 kg",
+          "rotulo": "Unidade interna"
+        }
+      ],
+      "resumo": "Os dois são split inverter de 12.000 BTU, só frio, 220V, com Wi-Fi e gás R-32, e os dois passaram de 10 mil vendidos. A diferença está no preço: na verificação de 20/12/2026, o Elgin Eco Inverter II custava R$ 2.315,69, ou seja, R$ 739,31 a menos que o LG, e ainda tinha nota 4,9 contra 4,8 do LG. O LG é o 1º em Ares Condicionados no Mercado Livre e traz o ecossistema LG ThinQ e a garantia de 10 anos do compressor informada na descrição. Para quem quer gastar menos na mesma capacidade, o Elgin leva vantagem. Para quem prefere a marca LG e o app ThinQ, o modelo da LG é o mais vendido da categoria.",
+      "titulo": "LG Inverter Smart AI 12.000 BTUs vs Elgin Eco Inverter II Wi-Fi 12.000 BTUs"
+    },
+    "contras": [
+      "Só frio: não tem ciclo quente, então não serve para aquecer o ambiente no inverno",
+      "Voltagem única de 220V na opção verificada, sem versão bivolt",
+      "Custa bem mais que o Elgin Eco Inverter II de mesma capacidade, que estava R$ 739,31 mais barato na verificação de 20/12/2026",
+      "A ficha traz divergências: um campo diz que não é compatível com módulo Wi-Fi, mas outro diz que tem Wi-Fi, e o filtro aparece como não lavável na ficha e como lavável na descrição",
+      "A ficha visível não informa a garantia geral do produto nem o consumo em kWh por mês; a descrição cita só os 10 anos de garantia do compressor"
+    ],
+    "dataPublicacao": "2026-12-20",
+    "descricaoCurta": "Ar-condicionado split LG Inverter Smart AI de 12.000 BTUs, só frio, com Wi-Fi, Alexa e Google Assistant, o mais vendido da categoria no Mercado Livre, por R$ 3.055 na verificação de 20/12/2026.",
+    "faq": [
+      {
+        "pergunta": "O ar-condicionado LG Inverter Smart AI 12.000 BTUs é bivolt?",
+        "resposta": "Não. Na verificação de 20/12/2026, a única opção de voltagem exibida era 220V. Confira a voltagem da instalação antes de comprar, porque ele não troca sozinho."
+      },
+      {
+        "pergunta": "Ele é quente e frio?",
+        "resposta": "Não. Este modelo é só frio. Ele tem funções de desumidificação, ventilação, dormir e temporizador, mas não aquece o ambiente."
+      },
+      {
+        "pergunta": "Dá para controlar pelo celular e pela Alexa?",
+        "resposta": "Segundo o anúncio, sim: ele tem Wi-Fi e é compatível com LG ThinQ, Amazon Alexa e Google Assistant. Vale um cuidado: um campo da ficha diz que não é compatível com módulo Wi-Fi, enquanto outro campo e a descrição falam em Wi-Fi integrado, então confirme com o vendedor se esse recurso for decisivo para você."
+      },
+      {
+        "pergunta": "Qual é a diferença para o Elgin Eco Inverter II Wi-Fi?",
+        "resposta": "Na verificação de 20/12/2026, o Elgin custava R$ 2.315,69, com nota 4,9 e 1.330 opiniões, também com 12.000 BTU, só frio, inverter, Wi-Fi, gás R-32 e 220V. O LG custava R$ 3.055, com nota 4,8, 1.165 opiniões e o selo de 1º em Ares Condicionados. Na mesma capacidade, o Elgin estava R$ 739,31 mais barato."
+      }
+    ],
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_796559-MLA105174696619_012026-F.webp",
+    "imagemAlt": "Ar-condicionado split LG Inverter Smart AI branco de 12.000 BTUs",
+    "imagens": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_796559-MLA105174696619_012026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_755014-MLA105174441477_012026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_716491-MLA104615756924_012026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_875002-MLA105174959285_012026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_951522-MLA123907986701_122026-F.webp"
+    ],
+    "linkAfiliado": "https://meli.la/2FTCevB",
+    "marca": "LG",
+    "nome": "Ar Condicionado Split LG Inverter Smart AI 12.000 BTUs Frio Branco",
+    "nota": 8.5,
+    "palavrasChave": [
+      "ar condicionado lg inverter 12000 btus",
+      "lg dual inverter smart ai preço",
+      "ar condicionado split mais vendido mercado livre",
+      "ar condicionado 12000 btus wifi",
+      "lg s3-q12jaqal"
+    ],
+    "paraQuem": "Para quem quer um split inverter de 12.000 BTU de marca conhecida para quarto ou sala, com controle pelo celular e por Alexa ou Google Assistant; para quem já usa o ecossistema LG ThinQ em casa; para quem tem instalação 220V e só precisa do ciclo frio.",
+    "paraQuemNao": "Para quem precisa de ciclo quente e frio, porque este modelo é só frio; para quem só tem instalação 127V, porque a opção verificada é 220V; para quem quer gastar o mínimo na mesma capacidade, porque o Elgin Eco Inverter II estava bem mais barato na verificação de 20/12/2026.",
+    "precoAntigoBRL": 4225.79,
+    "precoBRL": 3055,
+    "precoVerificadoEm": "2026-12-20",
+    "pros": [
+      "1º em Ares Condicionados no Mercado Livre, com mais de 10 mil vendidos e nota 4,8",
+      "Tecnologia inverter, classe de eficiência A e IDRS 6,5 informado na descrição",
+      "Wi-Fi com LG ThinQ, Amazon Alexa e Google Assistant, para controlar pelo celular e por voz",
+      "Funções de desumidificação, ventilação, dormir, temporizador e limpeza automática, com controle remoto incluso",
+      "Gás refrigerante R-32 e garantia de 10 anos do compressor Inverter informada na descrição"
+    ],
+    "slug": "ar-condicionado-split-lg-inverter-smart-ai-12000-btus",
+    "specs": [
+      {
+        "rotulo": "Modelo",
+        "valor": "LG Dual Inverter Smart AI S3-Q12JAQAL (S3-Q12JAQAL.EB1GAMZ)"
+      },
+      {
+        "rotulo": "Capacidade",
+        "valor": "12.000 BTU, só frio, split de parede"
+      },
+      {
+        "rotulo": "Tecnologia",
+        "valor": "Inverter, alimentação monofásica"
+      },
+      {
+        "rotulo": "Voltagem",
+        "valor": "220V, única opção exibida na verificação"
+      },
+      {
+        "rotulo": "Wi-Fi e assistentes",
+        "valor": "Wi-Fi segundo a ficha e a descrição; LG ThinQ, Amazon Alexa e Google Assistant"
+      },
+      {
+        "rotulo": "Eficiência",
+        "valor": "Classe A no Brasil; IDRS 6,5 segundo a descrição do anúncio"
+      },
+      {
+        "rotulo": "Gás refrigerante",
+        "valor": "R-32"
+      },
+      {
+        "rotulo": "Potência",
+        "valor": "Refrigeração de 3,6 kW e potência nominal de 3,8 kW, os dois valores constam na ficha"
+      },
+      {
+        "rotulo": "Funções",
+        "valor": "Desumidificação, ventilação, dormir, temporizador, tela digital, painel eletrônico, controle remoto e limpeza automática"
+      },
+      {
+        "rotulo": "Unidade interna",
+        "valor": "83,7 x 18,9 x 30,8 cm; 8,7 kg"
+      },
+      {
+        "rotulo": "Unidade externa",
+        "valor": "71,7 x 23 x 48,3 cm; 21,4 kg"
+      },
+      {
+        "rotulo": "Cor",
+        "valor": "Branco"
+      },
+      {
+        "rotulo": "Garantia",
+        "valor": "10 anos do compressor Inverter segundo a descrição; garantia geral não informada na ficha visível"
+      },
+      {
+        "rotulo": "Preço verificado",
+        "valor": "R$ 3.055 em 20/12/2026, antes R$ 4.225,79, sem rótulo de preço no Pix; 15x de R$ 203,67 sem juros com cartão Mercado Pago"
+      }
+    ],
+    "totalAvaliacoesML": 1165,
+    "urlMercadoLivre": "https://www.mercadolivre.com.br/ar-condicionado-split-lg-inverter-smart-ai-12000-btus-frio-branco/p/MLB64486812",
+    "vendidos": "+10 mil vendidos",
+    "veredito": "O LG Inverter Smart AI de 12.000 BTUs é o ar-condicionado mais vendido do Mercado Livre por entregar o pacote que a maioria procura: inverter econômico, Wi-Fi com Alexa e Google Assistant e a confiança da marca LG, com 10 anos de garantia do compressor informados na descrição. Ele é só frio, só 220V e custa bem mais que o Elgin de mesma capacidade. Se a marca e o ecossistema ThinQ pesam para você, ele faz sentido. Se o bolso manda, compare com o Elgin antes de fechar."
   }
 ]
