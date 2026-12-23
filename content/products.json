@@ -144,7 +144,7 @@
     "veredito": "O Air M5 não reinventa o Air. Ele corrige a maior fraqueza do modelo anterior, o armazenamento base, e soma velocidade, IA e conectividade para seguir sendo o notebook padrão para a maioria em 2026."
   },
   {
-    "atualizadoEm": "2026-12-16",
+    "atualizadoEm": "2026-12-23",
     "avaliacaoML": 4.9,
     "categoria": "Fones de ouvido",
     "comparativo": {
@@ -154,7 +154,7 @@
       ],
       "linhas": [
         {
-          "a": "R$ 120,00 (02/12/2026)",
+          "a": "R$ 149,00 (23/12/2026)",
           "b": "R$ 78,99 (23/11/2026)",
           "rotulo": "Preço no ML"
         },
@@ -189,7 +189,7 @@
       "Sem carregamento sem fio no estojo"
     ],
     "dataPublicacao": "2026-12-07",
-    "descricaoCurta": "O fone sem fio mais vendido do Mercado Livre: grave forte, 30 horas de bateria com o estojo e app com equalizador, por pouco mais de R$ 100.",
+    "descricaoCurta": "O fone sem fio mais vendido do Mercado Livre: grave forte, 30 horas de bateria com o estojo e app com equalizador, por menos de R$ 150.",
     "faq": [
       {
         "pergunta": "O Soundcore P20i tem cancelamento de ruído?",
@@ -224,8 +224,8 @@
     "paraQuem": "Para quem quer um fone sem fio barato para música, ônibus, treino leve e chamadas; gosta de grave reforçado; quer bateria longa sem ficar carregando o estojo toda hora.",
     "paraQuemNao": "Para quem precisa isolar o barulho do ambiente, porque ele não tem cancelamento ativo de ruído, e para quem quer codecs avançados ou microfone de nível profissional.",
     "precoAntigoBRL": 299,
-    "precoBRL": 120,
-    "precoVerificadoEm": "2026-12-07",
+    "precoBRL": 149,
+    "precoVerificadoEm": "2026-12-23",
     "pros": [
       "Grave forte com drivers de 10 mm e BassUp",
       "Até 10 h no fone e 30 h com o estojo; 10 min de carga dão 2 h de uso",
