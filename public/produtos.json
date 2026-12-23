@@ -416,7 +416,7 @@
     "veredito": "O MX Master 3S continua sendo o mouse de produtividade a bater em 2026. O formato, a roda MagSpeed e os 8.000 DPI fazem diferença real em sessões longas de código e planilha. Não é mouse gamer e nem tenta ser."
   },
   {
-    "atualizadoEm": "2026-12-16",
+    "atualizadoEm": "2026-12-23",
     "avaliacaoML": 4.9,
     "categoria": "Monitores",
     "comparativo": {
@@ -426,7 +426,7 @@
       ],
       "linhas": [
         {
-          "a": "R$ 649,00 (27/11/2026)",
+          "a": "R$ 591,85 no Pix (23/12/2026)",
           "b": "R$ 483,17 (27/11/2026, Black Friday)",
           "rotulo": "Preço no ML"
         },
@@ -495,9 +495,9 @@
     ],
     "paraQuem": "Para quem monta o home office ou o setup de estudos; quer uma segunda tela para o notebook; trabalha com texto, planilhas e chamadas o dia todo.",
     "paraQuemNao": "Para quem joga competitivo e precisa de 144 Hz ou mais; para quem edita foto e vídeo e precisa de cobertura de cor calibrada; para quem quer ajustar a altura sem comprar um suporte.",
-    "precoAntigoBRL": 790,
-    "precoBRL": 624.1,
-    "precoVerificadoEm": "2026-12-07",
+    "precoAntigoBRL": 623,
+    "precoBRL": 591.85,
+    "precoVerificadoEm": "2026-12-23",
     "pros": [
       "Painel IPS Full HD com cores fiéis e bom ângulo de visão",
       "100 Hz: rolagem e movimento mais fluidos que os 60 Hz comuns",
@@ -507,6 +507,10 @@
     ],
     "slug": "monitor-lg-24ms500-b",
     "specs": [
+      {
+        "rotulo": "Preço no Pix",
+        "valor": "R$ 591,85 (verificado em 23/12/2026); R$ 623 em outros meios"
+      },
       {
         "rotulo": "Tela",
         "valor": "23,8 polegadas (vendida como 24\"), painel IPS"
