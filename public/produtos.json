@@ -546,7 +546,7 @@
     "veredito": "Para trabalho e estudo, o 24MS500-B entrega o que a maioria precisa: tela IPS com cores fiéis, 100 Hz que deixam a rolagem mais fluida e um preço bem abaixo dos monitores gamer. Não tem ajuste de altura nem DisplayPort e, por esse preço, está tudo bem."
   },
   {
-    "atualizadoEm": "2026-12-16",
+    "atualizadoEm": "2026-12-23",
     "avaliacaoML": 4.9,
     "categoria": "Smartphones",
     "comparativo": {
@@ -556,7 +556,7 @@
       ],
       "linhas": [
         {
-          "a": "R$ 1.349,10 no Pix (08/12/2026)",
+          "a": "R$ 1.280,70 no Pix (23/12/2026)",
           "b": "R$ 1.269,20 (10/11/2026)",
           "rotulo": "Preço no ML"
         },
@@ -586,7 +586,7 @@
           "rotulo": "Bateria"
         }
       ],
-      "resumo": "O A16 5G leva o 5G e o chip da Samsung. O A17 4G devolve com o dobro de armazenamento e o preço menor no Pix. Se o 5G não pesar na sua decisão, o A17 4G entrega mais pelo que custa.",
+      "resumo": "O A16 5G leva o 5G e o chip da Samsung. O A17 4G devolve com o dobro de armazenamento e preço próximo no Pix. Se o 5G não pesar na sua decisão, o A17 4G entrega mais pelo que custa.",
       "titulo": "Galaxy A17 4G vs Galaxy A16 5G"
     },
     "contras": [
@@ -597,7 +597,7 @@
       "O anúncio traz informações divergentes sobre a RAM: o título diz 8 GB e a ficha técnica lista 4 GB"
     ],
     "dataPublicacao": "2026-12-08",
-    "descricaoCurta": "O celular mais vendido da Samsung no Mercado Livre: tela AMOLED de 6,7 polegadas com 90 Hz, 256 GB de espaço e bateria de 5.000 mAh, por menos de R$ 1.400 no Pix.",
+    "descricaoCurta": "O celular mais vendido da Samsung no Mercado Livre: tela AMOLED de 6,7 polegadas com 90 Hz, 256 GB de espaço e bateria de 5.000 mAh, por menos de R$ 1.300 no Pix.",
     "faq": [
       {
         "pergunta": "O Galaxy A17 4G tem 5G?",
@@ -632,8 +632,8 @@
     "paraQuem": "Para quem quer um celular Samsung com tela grande, muito armazenamento e bateria longa, sem pagar preço de intermediário premium; para uso diário com redes sociais, fotos, vídeos e jogos leves.",
     "paraQuemNao": "Para quem faz questão de 5G, porque este modelo é 4G; para quem joga pesado e quer o chip mais forte da faixa; para quem prefere celular compacto, porque a tela de 6,7 polegadas é grande.",
     "precoAntigoBRL": 2099,
-    "precoBRL": 1349.1,
-    "precoVerificadoEm": "2026-12-08",
+    "precoBRL": 1280.7,
+    "precoVerificadoEm": "2026-12-23",
     "pros": [
       "Tela Super AMOLED de 6,7 polegadas com 90 Hz, brilho e cores fortes",
       "256 GB de armazenamento, com cartão microSD de até 2 TB",
@@ -685,7 +685,7 @@
       },
       {
         "rotulo": "Preço no Pix",
-        "valor": "R$ 1.349,10 (verificado em 08/12/2026); R$ 1.499 em 18x sem juros no cartão"
+        "valor": "R$ 1.280,70 (verificado em 23/12/2026); R$ 1.423 em 15x de R$ 94,87 sem juros com cartão Mercado Pago"
       }
     ],
     "totalAvaliacoesML": 125976,
