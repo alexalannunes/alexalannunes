@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { formatBRL, getUrlCompra, type Produto } from "@/lib/products";
 
@@ -22,6 +22,8 @@ const FAIXAS: { value: FaixaPreco; label: string }[] = [
   { value: "500-1000", label: "R$ 500 a R$ 1.000" },
   { value: "acima-1000", label: "Acima de R$ 1.000" },
 ];
+
+const PAGINA = 12;
 
 const NUM =
   "[font-family:'IBM_Plex_Sans',Inter,-apple-system,sans-serif] [font-variant-numeric:tabular-nums]";
@@ -58,6 +60,13 @@ export default function LojaReviews({
   const [faixa, setFaixa] = useState<FaixaPreco>("todas");
   const [notaMinima, setNotaMinima] = useState(0);
   const [ordem, setOrdem] = useState<Ordem>("relevancia");
+  const [visiveis, setVisiveis] = useState(PAGINA);
+  const sentinelaRef = useRef<HTMLDivElement>(null);
+
+  // Qualquer mudança de filtro, busca ou ordem volta para a primeira página.
+  useEffect(() => {
+    setVisiveis(PAGINA);
+  }, [busca, categoria, faixa, notaMinima, ordem]);
 
   const filtrados = useMemo(() => {
     const termo = busca.trim().toLowerCase();
@@ -87,6 +96,24 @@ export default function LojaReviews({
         return lista;
     }
   }, [produtos, busca, categoria, faixa, notaMinima, ordem]);
+
+  const temMais = visiveis < filtrados.length;
+
+  // Scroll infinito: quando a sentinela entra na tela, revela a próxima página.
+  useEffect(() => {
+    const alvo = sentinelaRef.current;
+    if (!alvo || !temMais) return;
+    const observador = new IntersectionObserver(
+      (entradas) => {
+        if (entradas[0].isIntersecting) {
+          setVisiveis((v) => v + PAGINA);
+        }
+      },
+      { rootMargin: "600px 0px" },
+    );
+    observador.observe(alvo);
+    return () => observador.disconnect();
+  }, [temMais, filtrados.length]);
 
   const limpar = () => {
     setBusca("");
@@ -217,7 +244,7 @@ export default function LojaReviews({
         </div>
       ) : (
         <ul className="mt-4 columns-2 gap-2 sm:gap-4 lg:columns-3">
-          {filtrados.map((p) => {
+          {filtrados.slice(0, visiveis).map((p) => {
             const off = desconto(p);
             return (
               <li
@@ -315,6 +342,25 @@ export default function LojaReviews({
             );
           })}
         </ul>
+      )}
+
+      {temMais && (
+        <div ref={sentinelaRef} className="mt-10 flex flex-col items-center gap-4">
+          <p className="text-sm text-[#707a8a]" aria-live="polite">
+            Mostrando{" "}
+            <span className={`${NUM} font-semibold text-[#eaecef]`}>
+              {Math.min(visiveis, filtrados.length)}
+            </span>{" "}
+            de {filtrados.length} produtos
+          </p>
+          <button
+            type="button"
+            onClick={() => setVisiveis((v) => v + PAGINA)}
+            className="min-h-11 rounded-md bg-[#2b3139] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#363f4a]"
+          >
+            Carregar mais produtos
+          </button>
+        </div>
       )}
     </div>
   );
