@@ -1421,7 +1421,7 @@
     "veredito": "O Echo Dot 5 é a Alexa que virou padrão no Brasil por um motivo simples: ele faz tudo o que a maioria precisa, música, rotinas, controle da casa e respostas rápidas, em um formato pequeno e por um preço que cabe no bolso. Ele não tem tela nem bateria, e o som é modesto para festa. Para a primeira Alexa da casa, continua sendo a compra mais segura da categoria."
   },
   {
-    "atualizadoEm": "2026-12-16",
+    "atualizadoEm": "2026-12-24",
     "avaliacaoML": 4.9,
     "categoria": "TVs",
     "comparativo": {
@@ -1431,7 +1431,7 @@
       ],
       "linhas": [
         {
-          "a": "R$ 1.599 no Pix (11/12/2026)",
+          "a": "R$ 2.499 (24/12/2026)",
           "b": "R$ 1.649 (11/12/2026)",
           "rotulo": "Preço no ML"
         },
@@ -1461,17 +1461,17 @@
           "rotulo": "Avaliação no ML"
         }
       ],
-      "resumo": "A TCL leva a tela QLED, o Google TV e o Bluetooth. A Philco devolve com preço menor no Pix, mais entradas HDMI e USB e nota um pouco maior. Para quarto e sala pequena, a Philco resolve bem gastando menos.",
+      "resumo": "A TCL leva a tela QLED, o Google TV e o Bluetooth. A Philco devolve com mais entradas HDMI e USB e nota um pouco maior. Para quarto e sala pequena, ela resolve bem no uso, mas o preço atual pede uma conferida antes de fechar.",
       "titulo": "Philco P43VIK vs TCL 43S5K"
     },
     "contras": [
       "Resolução Full HD, não 4K, então não é a TV para quem faz questão de 4K",
       "Sem Bluetooth, o que limita fone e caixa de som sem fio direto na TV",
       "Tela de 60 Hz, padrão da faixa, sem os 120 Hz das TVs mais caras",
-      "O preço de R$ 1.599 é no Pix, no cartão o parcelado sai mais caro no total"
+      "O preço subiu para R$ 2.499 na verificação de 24/12/2026, sem preço específico no Pix junto ao valor principal"
     ],
     "dataPublicacao": "2026-12-11",
-    "descricaoCurta": "Smart TV de 43 polegadas com Roku, Full HD e HDR por R$ 1.599 no Pix, com nota 4,9 e mais de 10 mil vendidos no Mercado Livre.",
+    "descricaoCurta": "Smart TV de 43 polegadas com Roku, Full HD e HDR por R$ 2.499, com nota 4,9 e mais de 10 mil vendidos no Mercado Livre.",
     "faq": [
       {
         "pergunta": "A Philco P43VIK é 4K?",
@@ -1508,11 +1508,11 @@
       "smart tv roku",
       "philco p43vik preço"
     ],
-    "paraQuem": "Para quem quer uma TV de 43 polegadas para quarto, sala pequena ou escritório, com streaming direto no Roku e preço abaixo das TVs 4K; para quem liga videogame, TV box e pendrive ao mesmo tempo, porque são 3 HDMI e 2 USB.",
+    "paraQuem": "Para quem quer uma TV de 43 polegadas para quarto, sala pequena ou escritório, com streaming direto no Roku; para quem liga videogame, TV box e pendrive ao mesmo tempo, porque são 3 HDMI e 2 USB.",
     "paraQuemNao": "Para quem faz questão de resolução 4K ou de tela de 120 Hz para jogos, e para quem quer conectar fone Bluetooth direto na TV, porque ela não tem Bluetooth.",
-    "precoAntigoBRL": 1799,
-    "precoBRL": 1599,
-    "precoVerificadoEm": "2026-12-11",
+    "precoAntigoBRL": null,
+    "precoBRL": 2499,
+    "precoVerificadoEm": "2026-12-24",
     "pros": [
       "Roku TV simples de usar, com os aplicativos de streaming direto na TV",
       "3 entradas HDMI e 2 USB, mais que muita TV da mesma faixa",
@@ -1559,14 +1559,14 @@
         "valor": "Controle remoto, manual, cabo de força e pés da TV"
       },
       {
-        "rotulo": "Preço no Pix",
-        "valor": "R$ 1.599 (verificado em 11/12/2026); 12x de R$ 148,25 sem juros no cartão Mercado Pago"
+        "rotulo": "Preço",
+        "valor": "R$ 2.499 (verificado em 24/12/2026); 18x de R$ 164,20 com cartão Mercado Pago"
       }
     ],
     "totalAvaliacoesML": 11541,
     "urlMercadoLivre": "https://www.mercadolivre.com.br/smart-tv-43-philco-p43vik-roku-led-dolby-audio-wi-fi-hdmi-hdr-full-hd-110220v/p/MLB63040715",
     "vendidos": "+10 mil vendidos",
-    "veredito": "A P43VIK é a TV de entrada que acerta no uso real: 43 polegadas, Roku fácil de mexer, entradas de sobra e um preço no Pix abaixo das rivais 4K. Ela não é 4K e não tem Bluetooth, e é bom saber disso antes. Para quarto, sala pequena e streaming do dia a dia, pelo preço verificado, é uma compra bem redonda."
+    "veredito": "A P43VIK é a TV de entrada que acerta no uso real: 43 polegadas, Roku fácil de mexer e entradas de sobra. Ela não é 4K e não tem Bluetooth, e é bom saber disso antes. Para quarto, sala pequena e streaming do dia a dia, ela resolve bem, mas pelo preço verificado em 24/12/2026 vale comparar antes de fechar."
   },
   {
     "atualizadoEm": "2026-12-16",
