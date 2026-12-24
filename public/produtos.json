@@ -1121,7 +1121,7 @@
     "veredito": "O Bip 6 é o smartwatch de entrada que mais acerta no básico de quem treina: tela grande e nítida, GPS próprio e bateria que dura semanas. Ele não tem NFC e a navegação não é a mais rápida, mas pelo preço no Pix é difícil achar um pacote tão completo para corrida e uso diário."
   },
   {
-    "atualizadoEm": "2026-12-16",
+    "atualizadoEm": "2026-12-23",
     "avaliacaoML": 4.9,
     "categoria": "Tablets",
     "comparativo": {
@@ -1131,7 +1131,7 @@
       ],
       "linhas": [
         {
-          "a": "R$ 1.613,10 no Pix (09/12/2026)",
+          "a": "R$ 1.571,36 no Pix (23/12/2026)",
           "b": "Consulte o anúncio",
           "rotulo": "Preço no ML"
         },
@@ -1172,7 +1172,7 @@
       "A versão verificada é só Wi-Fi, sem 4G"
     ],
     "dataPublicacao": "2026-12-09",
-    "descricaoCurta": "O tablet mais vendido do Brasil em 2026: tela de 11 polegadas com resolução 2.5K, 8 GB de RAM, 256 GB de espaço e bateria de 9.000 mAh por cerca de R$ 1.600 no Pix.",
+    "descricaoCurta": "O tablet mais vendido do Brasil em 2026: tela de 11 polegadas com resolução 2.5K, 8 GB de RAM, 256 GB de espaço e bateria de 9.000 mAh por cerca de R$ 1.570 no Pix.",
     "faq": [
       {
         "pergunta": "O Redmi Pad 2 é bom para estudar?",
@@ -1206,9 +1206,9 @@
     ],
     "paraQuem": "Para quem quer um tablet grande para vídeo, estudo e leitura sem pagar preço de iPad; para quem precisa de muita bateria e espaço para apps, fotos e arquivos; para quem usa Android e quer tela nítida por um preço justo.",
     "paraQuemNao": "Para quem quer tablet compacto de bolsa, porque a tela de 11 polegadas é grande; para quem precisa de 4G, porque a versão verificada é só Wi-Fi; para quem joga pesado e quer o chip mais forte da faixa.",
-    "precoAntigoBRL": 1698,
-    "precoBRL": 1613.1,
-    "precoVerificadoEm": "2026-12-09",
+    "precoAntigoBRL": 1708,
+    "precoBRL": 1571.36,
+    "precoVerificadoEm": "2026-12-23",
     "pros": [
       "Tela de 11 polegadas com resolução 2.5K, nítida para vídeo e leitura",
       "Bateria de 9.000 mAh, para o dia inteiro longe da tomada",
@@ -1264,7 +1264,7 @@
       },
       {
         "rotulo": "Preço no Pix",
-        "valor": "R$ 1.613,10 (verificado em 09/12/2026); R$ 1.698 em 18x sem juros no cartão"
+        "valor": "R$ 1.571,36 (verificado em 23/12/2026); R$ 1.708 em outros meios"
       }
     ],
     "totalAvaliacoesML": 26928,
