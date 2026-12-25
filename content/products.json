@@ -2777,7 +2777,7 @@
     "veredito": "O EX1500 é o roteador Wi-Fi 6 que a maioria compra, e os números do anúncio mostram o motivo: nota 4,9, mais de 100 mil vendidos e um preço que cabe na troca do roteador antigo. Ele entrega dual band, portas gigabit e cobertura anunciada de até 140 m². Só confira as divergências do anúncio sobre mesh e controle parental antes de fechar, principalmente se esses recursos forem o motivo da compra."
   },
   {
-    "atualizadoEm": "2026-12-16",
+    "atualizadoEm": "2026-12-25",
     "avaliacaoML": 4.9,
     "categoria": "Impressoras",
     "comparativo": {
@@ -2787,7 +2787,7 @@
       ],
       "linhas": [
         {
-          "a": "R$ 1.072,55 no Pix (14/12/2026)",
+          "a": "R$ 1.149 (25/12/2026), sem rótulo de Pix na tela verificada",
           "b": "R$ 769 (14/12/2026), sem rótulo de Pix na tela verificada",
           "rotulo": "Preço no ML"
         },
@@ -2807,7 +2807,7 @@
           "rotulo": "Funções e conexões"
         }
       ],
-      "resumo": "As duas têm nota 4,9 e selo de mais vendido. A HP Smart Tank 584 saiu bem mais barata na verificação de 14/12/2026. A Epson L3250 tem muito mais vendidos e opiniões e aparece em primeiro em Impressoras Epson. Quem quer gastar menos olha a HP. Quem prefere o modelo mais popular da Epson fica com a L3250.",
+      "resumo": "As duas têm nota 4,9 e selo de mais vendido. A HP Smart Tank 584 saiu bem mais barata na verificação dela em 14/12/2026, e a Epson L3250 estava em R$ 1.149 em 25/12/2026. A Epson tem muito mais vendidos e opiniões e aparece em primeiro em Impressoras Epson. Quem quer gastar menos olha a HP. Quem prefere o modelo mais popular da Epson fica com a L3250.",
       "titulo": "Epson EcoTank L3250 vs HP Smart Tank 584"
     },
     "contras": [
@@ -2819,7 +2819,7 @@
       "As dimensões da ficha podem estar com os rótulos trocados, então vale conferir o espaço na mesa antes de fechar"
     ],
     "dataPublicacao": "2026-12-14",
-    "descricaoCurta": "A impressora tanque de tinta mais vendida da Epson no Mercado Livre: imprime, digitaliza e copia com Wi-Fi, por R$ 1.072,55 no Pix.",
+    "descricaoCurta": "A impressora tanque de tinta mais vendida da Epson no Mercado Livre: imprime, digitaliza e copia com Wi-Fi, por R$ 1.149.",
     "faq": [
       {
         "pergunta": "A Epson EcoTank L3250 imprime pelo celular?",
@@ -2835,7 +2835,7 @@
       },
       {
         "pergunta": "Vale mais a pena a Epson L3250 ou a HP Smart Tank 584?",
-        "resposta": "Em 14/12/2026, a L3250 custava R$ 1.072,55 no Pix, com nota 4,9, 70.826 opiniões e mais de 250 mil vendidos. A HP Smart Tank 584 custava R$ 769, também com nota 4,9, mas com 19.636 opiniões e mais de 100 mil vendidos. A HP ganha no preço. A Epson ganha em popularidade."
+        "resposta": "Em 25/12/2026, a L3250 custava R$ 1.149, sem rótulo de preço no Pix junto ao preço principal, com nota 4,9, 70.826 opiniões e mais de 250 mil vendidos. A HP Smart Tank 584 custava R$ 769 em 14/12/2026, também com nota 4,9, mas com 19.636 opiniões e mais de 100 mil vendidos. A HP ganha no preço. A Epson ganha em popularidade."
       }
     ],
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_827740-MLA99943629541_112025-F.webp",
@@ -2853,9 +2853,9 @@
     ],
     "paraQuem": "Para quem imprime bastante em casa, no escritório ou em um pequeno negócio e quer fugir do custo de cartucho; para quem precisa imprimir, digitalizar e copiar no mesmo aparelho; para quem quer mandar a impressão pelo celular usando o Wi-Fi.",
     "paraQuemNao": "Para quem precisa de frente e verso automático em grande volume, porque a dupla face dela é manual; para quem quer conexão Bluetooth, porque ela não tem; para quem imprime em papel bem grosso com frequência, porque a gramatura máxima informada é de 90 g/m².",
-    "precoAntigoBRL": 1712.7,
-    "precoBRL": 1072.55,
-    "precoVerificadoEm": "2026-12-14",
+    "precoAntigoBRL": 1499.9,
+    "precoBRL": 1149,
+    "precoVerificadoEm": "2026-12-25",
     "pros": [
       "Tanque de tinta EcoTank, com garrafas de tinta incluídas segundo o anúncio",
       "Imprime, digitaliza e copia, com Wi-Fi, Wi-Fi direto e USB",
@@ -2911,8 +2911,8 @@
         "valor": "Garrafas de tinta, cabo de alimentação, fio USB e guia de instalação, segundo o anúncio"
       },
       {
-        "rotulo": "Preço no Pix",
-        "valor": "R$ 1.072,55 (verificado em 14/12/2026); antes R$ 1.712,70; ou R$ 1.129 em outros meios no anúncio"
+        "rotulo": "Preço verificado",
+        "valor": "R$ 1.149 em 25/12/2026, com 23% OFF; antes R$ 1.499,90; sem rótulo de preço no Pix junto ao preço principal no anúncio"
       }
     ],
     "totalAvaliacoesML": 70826,
