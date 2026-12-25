@@ -2625,7 +2625,7 @@
     "veredito": "O Fire TV Stick 4K Plus acerta no que um dispositivo de streaming precisa entregar hoje: imagem 4K com Dolby Vision, Wi-Fi 6, Alexa no controle e os principais aplicativos, por um preço bem menor que o do rival da Xiaomi verificado no mesmo dia. O ponto de atenção é a compra internacional deste anúncio, com custos estimados de importação por fora do preço e entrega só a partir do fim de dezembro. Para quem pode esperar e já vive no ecossistema da Amazon, pelo preço verificado em 24/12/2026, ele é a compra mais redonda da categoria."
   },
   {
-    "atualizadoEm": "2026-12-16",
+    "atualizadoEm": "2026-12-24",
     "avaliacaoML": 4.9,
     "categoria": "Roteadores Wi-Fi",
     "comparativo": {
@@ -2635,7 +2635,7 @@
       ],
       "linhas": [
         {
-          "a": "R$ 209,55 (13/12/2026), sem selo de preço no Pix",
+          "a": "R$ 169,23 no Pix (24/12/2026)",
           "b": "R$ 199,40 no Pix (13/12/2026)",
           "rotulo": "Preço no ML"
         },
@@ -2665,7 +2665,7 @@
           "rotulo": "Garantia"
         }
       ],
-      "resumo": "Os dois têm nota 4,9 e Wi-Fi 6 na faixa dos R$ 200. O Intelbras W6-1500 sai um pouco mais barato no Pix. O TP-Link EX1500 tem muito mais vendidos e opiniões, cobertura anunciada de até 140 m² e garantia maior segundo a descrição. Para quem quer a escolha mais popular da categoria, o EX1500 leva vantagem.",
+      "resumo": "Os dois têm nota 4,9 e Wi-Fi 6 na faixa dos R$ 200. Em 24/12/2026, o TP-Link EX1500 sai mais barato no Pix e tem muito mais vendidos e opiniões, cobertura anunciada de até 140 m² e garantia maior segundo a descrição. Para quem quer a escolha mais popular da categoria, o EX1500 leva vantagem.",
       "titulo": "TP-Link EX1500 vs Intelbras W6-1500"
     },
     "contras": [
@@ -2676,7 +2676,7 @@
       "A garantia de 5 anos aparece só na descrição, sem campo de garantia na ficha do catálogo"
     ],
     "dataPublicacao": "2026-12-13",
-    "descricaoCurta": "O roteador Wi-Fi 6 mais vendido do Mercado Livre: AX1500 dual band, 4 portas gigabit e cobertura anunciada de até 140 m² por R$ 209,55.",
+    "descricaoCurta": "O roteador Wi-Fi 6 mais vendido do Mercado Livre: AX1500 dual band, 4 portas gigabit e cobertura anunciada de até 140 m² por R$ 169,23 no Pix.",
     "faq": [
       {
         "pergunta": "O TP-Link EX1500 é Wi-Fi 6 mesmo?",
@@ -2692,7 +2692,7 @@
       },
       {
         "pergunta": "Vale mais a pena o TP-Link EX1500 ou o Intelbras W6-1500?",
-        "resposta": "Em 13/12/2026, o EX1500 custava R$ 209,55, com nota 4,9, 24.002 opiniões e mais de 100 mil vendidos. O Intelbras W6-1500 custava R$ 199,40 no Pix, também com nota 4,9, mas com 4.495 opiniões. Quem quer economizar um pouco pode olhar o Intelbras. Quem prefere o modelo mais vendido da categoria fica com o TP-Link."
+        "resposta": "Em 24/12/2026, o EX1500 custava R$ 169,23 no Pix, com nota 4,9, 24.002 opiniões e mais de 100 mil vendidos. O Intelbras W6-1500 custava R$ 199,40 no Pix em 13/12/2026, também com nota 4,9, mas com 4.495 opiniões. Pelo preço conferido mais recente e pelo modelo mais vendido da categoria, o TP-Link leva vantagem."
       }
     ],
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_628878-MLA114426044122_082026-F.webp",
@@ -2710,9 +2710,9 @@
     ],
     "paraQuem": "Para quem tem internet de fibra em casa ou apartamento e quer trocar o roteador antigo por um Wi-Fi 6 sem gastar muito; para quem conecta celular, televisão, computador e videogame ao mesmo tempo; para quem quer portas gigabit para ligar aparelhos com fio.",
     "paraQuemNao": "Para quem precisa de muitas portas com fio ou de porta USB para impressora e pendrive, porque ele tem só 3 LAN e nenhum USB; para quem quer montar rede mesh e faz questão da tecnologia exata, porque o anúncio diverge entre EasyMesh no título e OneMesh na descrição; para casas muito grandes ou com muitos andares, que pedem mais de um ponto de Wi-Fi.",
-    "precoAntigoBRL": 290.54,
-    "precoBRL": 209.55,
-    "precoVerificadoEm": "2026-12-13",
+    "precoAntigoBRL": 199.1,
+    "precoBRL": 169.23,
+    "precoVerificadoEm": "2026-12-24",
     "pros": [
       "Wi-Fi 6 AX1500 dual band, com 1201 Mbps em 5 GHz e 300 Mbps em 2,4 GHz segundo a descrição",
       "4 portas gigabit, 1 WAN e 3 LAN, para aproveitar planos de fibra mais rápidos",
@@ -2768,7 +2768,7 @@
       },
       {
         "rotulo": "Preço verificado",
-        "valor": "R$ 209,55 em 13/12/2026, sem selo de preço no Pix; antes R$ 290,54; 18x de R$ 14,17 com Mercado Parcelado no anúncio"
+        "valor": "R$ 169,23 no Pix em 24/12/2026, com 15% OFF; antes R$ 199,10; ou R$ 199,10 em 8x de R$ 24,89 sem juros com cartão Mercado Pago no anúncio"
       }
     ],
     "totalAvaliacoesML": 24002,
